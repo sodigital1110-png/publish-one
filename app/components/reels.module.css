@@ -143,6 +143,21 @@ a.client:hover {
   font-size: 14px;
   line-height: 1.4;
   color: rgba(255, 255, 255, 0.62);
+  text-decoration: none;
+}
+
+/* Caption links are stacked: give each a 24px-tall touch target so taps don't hit the wrong one. */
+a.client,
+a.title {
+  display: inline-block;
+  min-height: 24px;
+  padding: 3px 0;
+}
+
+/* the title opens the video's own watch page */
+a.title:hover {
+  color: #fff;
+  text-decoration: underline;
 }
 
 @media (max-width: 960px) {

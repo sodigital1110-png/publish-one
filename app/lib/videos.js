@@ -1,11 +1,37 @@
-// Client videos shown on the site (homepage strip, /works, service pages and case studies).
+// Client videos shown on the site (homepage strip, /works, service pages and case studies). Each one also has its
+// own watch page at /videos/<slug> (app/videos/[slug]/page.jsx): Google only indexes a video on a page whose main
+// content is that video, so the galleries link there and the VideoObject markup lives there.
 // Files: /public/videos/work/<slug>.mp4 (540x960 H.264, compressed for the web) and /public/images/work/<slug>.webp
 // (poster). The homepage strip shows the reels listed in `homepageReels` (bottom of this file). Add new work the same way.
 const UPLOADED = "2026-11-15"; // date these were published on so-digital.in
 
+// Short, unique names for each video's watch page (its <title> and H1).
+const SEO_TITLES = {
+  "so-digital-meme-reel": "Meme Reel: When a Failed Agency Breaks Your Brand",
+  "sc-solar-manufacturing-film": "SC Solar Brand Film: Inside the Factory",
+  "sougato-edutorial-bijoya-2026": "Sougato Edutorial Bijoya Sammilani 2026 Film",
+  "blue-gen-ad-reel": "Blue Gen 10-Second Tea Video Ad",
+  "fortune-indusfood-2026-stall-film": "Fortune IndusFood 2026 Stall Film",
+  "fortune-bib-expo-reel": "Fortune BIB Expo Stall Reel",
+  "fortune-brand-activation-reel": "Fortune Brand Activation and Sampling Reel",
+  "carbonex-founder-reel": "Carbonex Founder Reel: Engine Decarbonisation",
+  "sougato-edutorial-parent-testimonial": "Sougato Edutorial Parent Testimonial Reel",
+  "sc-solar-shoot-behind-the-scenes": "SC Solar Factory Shoot: Behind the Scenes",
+  "carbonex-explainer-reel": "Carbonex Explainer Reel for Car Owners",
+  "sc-solar-product-reel": "SC Solar Product Reel: Inverter Testing",
+  "sougato-edutorial-teaching-reel": "Sougato Edutorial English Grammar Reel",
+  "blue-gen-presenter-ad": "Blue Gen Presenter-Led Tea Video Ad",
+  "so-digital-promo-reel": "SO Digital Web Development Promo Reel",
+  "pre-wedding-shoot-film": "Cinematic Pre-Wedding Film: Heritage and Water",
+  "bengali-wedding-film": "Bengali Wedding Highlights Film",
+};
+
 const reel = (v) => ({
+  watchPath: `/videos/${v.slug}`,
+  seoTitle: SEO_TITLES[v.slug] || v.title,
   src: `/videos/work/${v.slug}.mp4`,
   poster: `/images/work/${v.slug}.webp`,
+  thumb: `/images/work/${v.slug}-thumb.webp`, // 360 px wide (640 for landscape films) for the video grids
   width: 540,
   height: 960,
   uploadDate: UPLOADED,
@@ -206,6 +232,33 @@ export const videos = [
     language: "bn",
   }),
 ];
+
+export const getVideo = (slug) => videos.find((v) => v.slug === slug);
+
+// "PT1M26S" -> 86 seconds, and a reader-friendly "1 min 26 s".
+export const durationSeconds = (iso = "") => {
+  const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(iso) || [];
+  return (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0);
+};
+export const durationLabel = (iso) => {
+  const t = durationSeconds(iso);
+  const min = Math.floor(t / 60), sec = t % 60;
+  return [min ? `${min} min` : "", sec ? `${sec} s` : ""].filter(Boolean).join(" ");
+};
+
+// A meta description from the video's description: the whole thing when it fits, else cut at a word boundary.
+export const videoMetaDescription = (v) => {
+  const d = v.description;
+  if (d.length <= 155) return d;
+  const cut = d.slice(0, 150);
+  return `${cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]$/, "")}…`;
+};
+
+// Other videos for a watch page: same client first, then the same services, then the rest.
+export const relatedVideos = (v, n = 6) => {
+  const score = (o) => (o.caseStudy && o.caseStudy === v.caseStudy ? 2 : 0) + (o.services || []).filter((s) => (v.services || []).includes(s)).length * 0.1;
+  return videos.filter((o) => o.slug !== v.slug).sort((a, b) => score(b) - score(a)).slice(0, n);
+};
 
 export const videosFor = (slugs) => slugs.map((s) => videos.find((v) => v.slug === s)).filter(Boolean);
 

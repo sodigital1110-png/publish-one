@@ -567,7 +567,7 @@ export const growthContent = [
   {
     slug: "ecommerce-website-development",
     name: "E-commerce Website Development",
-    metaTitle: "E-commerce Website Development in Kolkata",
+    metaTitle: "Ecommerce Website Development Company in Kolkata",
     metaDescription:
       "E-commerce website development in Kolkata: online stores with payments, shipping, order tracking, product photos and Meta Ads for sales.",
     h1: "E-commerce Website Development in Kolkata: Online Stores That Sell",

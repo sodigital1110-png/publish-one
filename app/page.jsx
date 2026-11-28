@@ -16,6 +16,8 @@ export default function Home() {
     <>
       {/* React places these in <head>. Written here so the homepage URL keeps its trailing slash (see pageMetadata). */}
       <link rel="canonical" href={HOME_URL} />
+      <link rel="alternate" hrefLang="en-IN" href={HOME_URL} />
+      <link rel="alternate" hrefLang="x-default" href={HOME_URL} />
       <meta property="og:url" content={HOME_URL} />
       <JsonLd
         data={graph(

@@ -11,7 +11,7 @@ import { caseStudies } from "../../lib/caseStudies";
 import { site, absoluteUrl, serviceArea } from "../../lib/site";
 import { CONTENT_UPDATED, longDate } from "../../lib/updated";
 import { responsiveImage, imageSize } from "../../lib/images";
-import { pageMetadata, JsonLd, graph, breadcrumbSchema, faqSchema, videoSchema, creativeSchema, ORG_ID } from "../../lib/seo";
+import { pageMetadata, JsonLd, graph, breadcrumbSchema, faqSchema, creativeSchema, ORG_ID } from "../../lib/seo";
 import { videosForService } from "../../lib/videos";
 import { creativesFor } from "../../lib/portfolio";
 import { CreativeGallery } from "../../components/CreativeGallery";
@@ -21,7 +21,7 @@ import { industries } from "../../lib/industries";
 import { ReelGallery } from "../../components/ReelGallery";
 import { AppShowcase } from "../../components/AppStoreLinks";
 import { FreeAuditBox } from "../../components/FreeAuditBox";
-import { priceFor, inr } from "../../lib/pricing";
+import { priceFor, inr, freeAudit } from "../../lib/pricing";
 import { areas } from "../../lib/areas";
 
 export const dynamicParams = false;
@@ -65,6 +65,8 @@ export default async function ServicePage({ params }) {
         ? prototypes.filter((p) => p.kind === service.showPrototypes)
         : [];
   const price = priceFor(service.slug);
+  // Clients we've done this service for (from the case studies), named in the "at a glance" box.
+  const serviceClients = caseStudies.filter((c) => c.services.includes(service.slug)).slice(0, 5);
   const india = service.geo === "india";
   const areaServed = india ? { "@type": "Country", name: "India" } : serviceArea;
   // Where this service appears on industry pages ("SEO for e-commerce websites", "Meta Ads for solar companies"...)
@@ -102,7 +104,6 @@ export default async function ServicePage({ params }) {
           },
           breadcrumbSchema(crumbs),
           faqSchema(service.faqs),
-          reels.map(videoSchema),
           work.map(creativeSchema)
         )}
       />
@@ -128,6 +129,41 @@ export default async function ServicePage({ params }) {
           <p className={styles.meta}>
             By the <Link href="/about">SO Digital team</Link>, {site.address.locality} · Updated <time dateTime={CONTENT_UPDATED}>{longDate(CONTENT_UPDATED)}</time>
           </p>
+
+          {/* At a glance: what people comparing agencies (directory listings, "top 10" lists) look for first. */}
+          <dl className={styles.glance}>
+            {!service.noAudit && (
+              <div>
+                <dt>Free with every enquiry</dt>
+                <dd>{freeAudit.short.replace(/ with every enquiry$/, "")}</dd>
+              </div>
+            )}
+            <div>
+              <dt>Reply time</dt>
+              <dd>Within 24 hours</dd>
+            </div>
+            <div>
+              <dt>Office</dt>
+              <dd>{site.address.streetLines[1].split(", ").pop()}, {site.address.locality} {site.address.postalCode}</dd>
+            </div>
+            {serviceClients.length > 0 && (
+              <div className={styles.glanceWide}>
+                <dt>{service.name} clients include</dt>
+                <dd>
+                  {serviceClients.map((c, i) => (
+                    <span key={c.slug}>
+                      {i > 0 && ", "}
+                      <Link href={`/works/${c.slug}`}>{c.client}</Link>
+                    </span>
+                  ))}
+                </dd>
+              </div>
+            )}
+          </dl>
+          <div className={styles.ctaRow} style={{ margin: "0 0 36px" }}>
+            <Link href="/contact" className={styles.button}>Get a free quote</Link>
+            <a href={`tel:${site.phone}`} className={styles.buttonGhost}>Call {site.phoneDisplay}</a>
+          </div>
 
           {service.image && (
             <div className={styles.heroImage}>

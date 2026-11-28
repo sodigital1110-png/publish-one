@@ -62,6 +62,8 @@ export const SectionHero = () => {
                 <span className="subheadline-box hero-kicker">
                   <span className="small-description grey">Digital Marketing Agency in Kolkata</span>
                 </span>
+                {/* Without this the H1's text reads "...in KolkataWhere Strategy..." to search engines. */}
+                <span className="visually-hidden">: </span>
                 <span className="hero-titlebox">
                   <span className="hero-titlebox-gradient" />
                   <span className="headline hero-headline white" ref={titleRef}>

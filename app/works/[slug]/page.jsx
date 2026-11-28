@@ -8,7 +8,7 @@ import { caseStudies, getCaseStudy } from "../../lib/caseStudies";
 import { services } from "../../lib/services";
 import { absoluteUrl } from "../../lib/site";
 import { responsiveImage, imageSize } from "../../lib/images";
-import { pageMetadata, JsonLd, graph, breadcrumbSchema, videoSchema, ORG_ID } from "../../lib/seo";
+import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID } from "../../lib/seo";
 import { videosForCaseStudy } from "../../lib/videos";
 import { creativesForCaseStudy } from "../../lib/portfolio";
 import { CreativeGallery } from "../../components/CreativeGallery";
@@ -65,8 +65,7 @@ export default async function CaseStudyPage({ params }) {
             articleSection: "Case Studies",
           },
           cs.app ? appSchema(cs, ORG_ID, absoluteUrl(path)) : [],
-          breadcrumbSchema(crumbs),
-          reels.map(videoSchema)
+          breadcrumbSchema(crumbs)
         )}
       />
       <main id="main-content" className={styles.page}>

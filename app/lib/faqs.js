@@ -30,7 +30,11 @@ export const homeFaqs = [
   },
   {
     q: "Is SO Digital an advertising agency, a creative agency or a digital marketing agency?",
-    a: "All three, under one roof. We are a creative and digital advertising agency in Kolkata: we plan campaigns, create the ads, posts, Reels and videos, and run them on Meta, Google and YouTube as performance marketing measured on leads and sales. We also design print and outdoor creatives such as flex banners, hoardings, brochures and packaging, and we build brands from the logo up.",
+    a: "All three, under one roof. We are a creative, digital (internet) marketing and online advertising agency in Kolkata: we plan campaigns, create the ads, posts, Reels and videos, and run them on Meta, Google and YouTube as performance marketing measured on leads and sales. We also design print and outdoor creatives such as flex banners, hoardings, brochures and packaging, and we build brands from the logo up.",
+  },
+  {
+    q: "Do you do B2B marketing for manufacturers and companies?",
+    a: "Yes. Besides shops and consumer brands we work with B2B companies: for SC Solar, a solar inverter manufacturer, we filmed at the factory, edited a brand film and product reels and ran Meta Ads lead generation, and we produced expo and trade-show films for Fortune (AWL Agri Business). B2B campaigns are measured on qualified leads and enquiries, not likes.",
   },
   {
     q: "Do you work with small businesses in Kolkata?",
@@ -38,7 +42,7 @@ export const homeFaqs = [
   },
   {
     q: "Which areas of Kolkata do you serve?",
-    a: "All of Kolkata and Howrah, including Salt Lake and Sector V, New Town and Rajarhat, Park Street and central Kolkata, Ballygunge, Gariahat, Jadavpur, Behala and Garia, Dum Dum and North Kolkata. We also work with businesses across India online.",
+    a: "All of Kolkata and Howrah, including Salt Lake and Sector V, New Town and Rajarhat, Park Street and central Kolkata, South Kolkata (Ballygunge, Gariahat, Jadavpur, Behala and Garia), Dum Dum and North Kolkata, and our own neighbourhood around Krishnapur and Kestopur. We also work with businesses across India online.",
   },
   {
     q: "Do you plan Durga Puja and festive campaigns?",

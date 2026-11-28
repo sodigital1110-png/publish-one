@@ -397,10 +397,6 @@ export const keywordAdditions = {
     ],
     faqs: [
       {
-        q: "How long should a corporate video be?",
-        a: "For websites and social media, one to two minutes usually works best: long enough to show who you are and what you do, short enough that people finish it. Longer factory or training films suit specific audiences, and we cut short versions for ads and Reels from the same shoot.",
-      },
-      {
         q: "What do I need to prepare for a corporate video shoot?",
         a: "Very little. We agree the key messages and a shot list with you beforehand; on the day you only need access to the location, the people who'll appear on camera and any products or machines to feature. We handle the camera, lighting, sound and direction.",
       },
@@ -422,10 +418,6 @@ export const keywordAdditions = {
       },
     ],
     faqs: [
-      {
-        q: "How much does product photography cost in Kolkata?",
-        a: "It depends on the number of products, the number of angles per product, white-background or lifestyle styling, and whether models or a location are needed. We quote per product or per shoot day after seeing your list of products.",
-      },
     ],
   },
 

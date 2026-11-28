@@ -800,3 +800,133 @@ section.container {
 @media (max-width: 380px) {
   .storeRow li, .storeButton { width: 100%; }
 }
+
+/* Video watch pages (/videos/<slug>): the video is the page's main content, as Google needs to index it. */
+.watch {
+  margin: 8px 0 28px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #000;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+/* The poster also sits underneath as a normal image: Chrome paints a <video> poster several hundred ms late,
+   which made it the page's slowest paint (LCP). The image shows at once; the player covers it when ready. */
+.watch {
+  display: grid;
+}
+.watch > * {
+  grid-area: 1 / 1;
+}
+.watch img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.watch video {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.watchTall {
+  max-width: 420px;
+}
+.watchWide {
+  max-width: 960px;
+}
+
+/* Video library grid (/videos and "More videos" on watch pages) */
+.videoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.videoGrid.wideGrid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+.videoCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-decoration: none;
+  color: #fff;
+}
+.videoThumb {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #0d0d14;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.videoThumb img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+.videoCard:hover .videoThumb img {
+  transform: scale(1.03);
+}
+.videoThumb::after {
+  content: "▶";
+  position: absolute;
+  inset: auto auto 10px 10px;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(5, 5, 7, 0.7);
+  font-size: 13px;
+  color: #fff;
+}
+.videoMeta {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.55);
+}
+.videoName {
+  font-size: 15px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+/* "At a glance" facts under a service page's H1 */
+.glance {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr));
+  gap: 10px;
+  margin: 0 0 20px;
+}
+.glance > div {
+  padding: 10px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.glance dt {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 4px;
+}
+.glance dd {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #fff;
+}
+.glance dd a {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  display: inline-block;
+  min-height: 24px;
+}
+.glanceWide {
+  grid-column: 1 / -1;
+}

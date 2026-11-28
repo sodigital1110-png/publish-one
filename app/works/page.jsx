@@ -1,8 +1,9 @@
+import Link from "next/link";
 import "./works.css";
 import { WorksPageSection } from "./WorksPageSection";
 import { caseStudies } from "../lib/caseStudies";
 import { absoluteUrl } from "../lib/site";
-import { pageMetadata, JsonLd, graph, breadcrumbSchema, videoSchema, ORG_ID } from "../lib/seo";
+import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID } from "../lib/seo";
 import styles from "../components/content.module.css";
 import { ReelGallery } from "../components/ReelGallery";
 import { videos } from "../lib/videos";
@@ -41,8 +42,7 @@ const Works = () => {
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "Works", path: "/works" },
-          ]),
-          videos.map(videoSchema)
+          ])
         )}
       />
       <WorksPageSection caseStudies={caseStudies}>
@@ -51,7 +51,8 @@ const Works = () => {
           <h2 id="reels-title" className={styles.h2}>Reels, shoots and edits for Kolkata brands</h2>
           <p className={styles.text} style={{ marginBottom: 32 }}>
             A selection of the Reels, event films, testimonial edits and on-location shoots SO Digital has produced for clients.
-            Tap the speaker on any video to hear it.
+            Tap the speaker on any video to hear it, or tap its title to open it on its own page.{" "}
+            <Link href="/videos" className={styles.inlineLink}>See all our videos</Link>.
           </p>
           <ReelGallery videos={videos} label="Reels and videos by SO Digital" />
         </section>

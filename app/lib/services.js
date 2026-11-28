@@ -1,6 +1,7 @@
 import { serviceIndex } from "./serviceIndex";
 import { growthContent } from "./servicesGrowth";
 import { keywordAdditions } from "./servicesKeywords";
+import { keywordAdditions2 } from "./servicesKeywords2";
 import { moreContent } from "./servicesMore";
 import { nearMeFaqs } from "./servicesNearMe";
 import { startingPrices, inr } from "./pricing";
@@ -1139,13 +1140,14 @@ export const services = serviceIndex.map(({ slug, name }) => {
   const page = content.find((c) => c.slug === slug);
   if (!page) throw new Error(`app/lib/services.js has no content for the service "${slug}"`);
   const extra = keywordAdditions[slug] || {};
+  const extra2 = keywordAdditions2[slug] || {};
   return {
     ...page,
     slug,
     name,
     group: serviceIndex.find((x) => x.slug === slug).group,
-    sections: [...(page.sections || []), ...(extra.sections || [])],
-    faqs: [...page.faqs, ...(extra.faqs || []), ...(nearMeFaqs[slug] ? [nearMeFaqs[slug]] : []), bengaliFaq],
+    sections: [...(page.sections || []), ...(extra.sections || []), ...(extra2.sections || [])],
+    faqs: [...page.faqs, ...(extra.faqs || []), ...(extra2.faqs || []), ...(nearMeFaqs[slug] ? [nearMeFaqs[slug]] : []), bengaliFaq],
   };
 });
 

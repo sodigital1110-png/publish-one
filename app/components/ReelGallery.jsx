@@ -100,7 +100,7 @@ function Reel({ video }) {
         ) : (
           <span className={styles.client}>{video.client}</span>
         )}
-        <span className={styles.title}>{video.title}</span>
+        <Link href={video.watchPath} className={styles.title}>{video.title}</Link>
       </figcaption>
     </figure>
   );

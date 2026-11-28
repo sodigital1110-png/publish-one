@@ -1,4 +1,5 @@
 import "./globals.css";
+import Script from "next/script";
 import { Navigation } from "./Navigation";
 import { HydrationFlag } from "./HydrationFlag";
 import { site, SITE_URL } from "./lib/site";
@@ -54,6 +55,11 @@ export const viewport = {
   colorScheme: "dark",
 };
 
+// Google tag for Google Analytics (container GTM-WWC3BRX8, set up in Google Analytics on 29 Nov 2026).
+// Started on first interaction or 3.5 s after load (see the <Script> at the end of <body>), so it never slows the page.
+// The privacy policy (app/privacy-policy/page.jsx) describes it; update both together.
+const GOOGLE_TAG_ID = "GTM-WWC3BRX8";
+
 export default function RootLayout({ children }) {
   return (
     // suppressHydrationWarning: the inline script below may add a class to <html> before React hydrates.
@@ -93,6 +99,12 @@ export default function RootLayout({ children }) {
         <Navigation />
         {children}
         <span hidden dangerouslySetInnerHTML={{ __html: "<!--/email_off-->" }} />
+        {/* Starts the Google tag on the visitor's first tap, scroll or key press, or 3.5 s after the page has loaded,
+            whichever comes first: analytics never competes with the page loading (it cost ~200 ms of main-thread
+            time on phones), and almost every real visit is still counted. */}
+        <Script id="google-tag" strategy="afterInteractive">
+          {`(function(){var done=false;function load(){if(done)return;done=true;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}';document.head.appendChild(s);}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});if(document.readyState==='complete'){setTimeout(load,3500);}else{addEventListener('load',function(){setTimeout(load,3500);});}})();`}
+        </Script>
       </body>
     </html>
   );

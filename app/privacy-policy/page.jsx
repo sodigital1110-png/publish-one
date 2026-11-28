@@ -3,7 +3,7 @@ import { pageMetadata } from "../lib/seo";
 import { site } from "../lib/site";
 
 const DESCRIPTION =
-  "How SO Digital handles your information: what the enquiry form collects, how we use it, who helps run the site, and how to ask us to delete it.";
+  "How SO Digital handles your information: what the enquiry form and Google Analytics collect, how we use it, who runs the site and how to delete it.";
 
 export const metadata = pageMetadata({ title: "Privacy Policy", description: DESCRIPTION, path: "/privacy-policy" });
 
@@ -21,14 +21,16 @@ export default function PrivacyPolicyPage() {
           list: [
             "When you send an enquiry through our contact form: your name, email address, phone or WhatsApp number (optional), the service you're interested in, your website address (optional) and your message.",
             "When you email, call or WhatsApp us: whatever you choose to share in that conversation.",
-            "When you visit the site: our hosting provider, Netlify, processes standard technical information such as your IP address, browser type and the pages requested, so the site can be delivered and protected from abuse.",
+            "When you visit the site: our hosting and security providers (Google Cloud and Cloudflare) process standard technical information such as your IP address, browser type and the pages requested, so the site can be delivered and protected from abuse.",
+            "When you visit the site: Google Analytics records how the site is used, such as the pages you view, how long you stay, your device and browser, your approximate location (city or country) and how you found us. It uses cookies to tell a new visit from a returning one. We see this as totals and trends, not as information about you personally.",
           ],
         },
         {
           id: "dont",
           h2: "What we don't do",
           list: [
-            "We don't use analytics, advertising or tracking cookies on this website.",
+            "Apart from Google Analytics, we don't use analytics, advertising or tracking cookies on this website.",
+            "We don't use Google Analytics to find out who you are, and we don't combine it with what you send us through the contact form.",
             "We don't sell or rent your information to anyone.",
             "We don't add you to a mailing list just because you contacted us.",
           ],
@@ -45,7 +47,8 @@ export default function PrivacyPolicyPage() {
           h2: "Who helps us run this website",
           list: [
             "Web3Forms delivers contact form messages to our email inbox.",
-            "Netlify hosts the website and delivers its pages.",
+            "Google Cloud hosts the website, and Cloudflare delivers and protects it.",
+            "Google Analytics measures how visitors use the website.",
             "Google (Gmail) provides our email.",
             "Figma shows the interactive website and app prototypes on some service pages, only when you open one.",
           ],
@@ -53,9 +56,9 @@ export default function PrivacyPolicyPage() {
         },
         {
           id: "storage",
-          h2: "Browser storage and links",
+          h2: "Cookies and links",
           paras: [
-            "The site saves one small setting in your browser's local storage to remember that you've already seen the opening animation, so it doesn't play again. It contains no personal information.",
+            "Google Analytics stores its cookies in your browser. You can block or delete them in your browser's settings, or turn off Google Analytics on every website with Google's opt-out add-on (tools.google.com/dlpage/gaoptout). The site works the same either way.",
             "Our Instagram, LinkedIn and Facebook links only take you to those sites; they don't load any trackers on our pages.",
           ],
         },

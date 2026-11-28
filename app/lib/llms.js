@@ -66,6 +66,7 @@ export function llmsTxt() {
     `- [All services](${url("/services")})`,
     `- [Industries](${url("/industries")})`,
     `- [Client work](${url("/works")})`,
+    `- [Video portfolio](${url("/videos")}): every Reel, video ad, brand film and wedding film, each on its own page`,
     `- [Pricing](${url("/pricing")})`,
     `- [Free SEO audit report](${url("/free-seo-audit")})`,
     `- [Areas we serve in Kolkata and Howrah](${url("/areas-we-serve")}): Salt Lake & Sector V, New Town & Rajarhat, Park Street & central Kolkata, South Kolkata, North Kolkata & Dum Dum, Howrah`,

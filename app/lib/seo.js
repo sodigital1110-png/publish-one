@@ -12,7 +12,8 @@ export function pageMetadata({ title, description, path, type = "website", absol
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    ...(isHome ? {} : { alternates: { canonical: path } }),
+    // hreflang: the site has one version, English for India, which is also the default for everyone else.
+    ...(isHome ? {} : { alternates: { canonical: path, languages: { "en-IN": path, "x-default": path } } }),
     openGraph: {
       type,
       ...(isHome ? {} : { url: path }),
@@ -148,21 +149,25 @@ export function faqSchema(faqs) {
   };
 }
 
-// VideoObject for a reel hosted on the site (lets Google show it in video results and AI answers).
+// VideoObject for a video hosted on the site. It belongs on the video's own watch page (/videos/<slug>), the only
+// page where the video is the main content: Google doesn't index videos from pages where they're one item of many.
 export function videoSchema(v) {
   return {
     "@type": "VideoObject",
-    "@id": `${absoluteUrl(v.src)}#video`,
-    name: `${v.client}: ${v.title}`,
+    "@id": `${absoluteUrl(v.watchPath)}#video`,
+    name: v.seoTitle,
     description: v.description,
-    thumbnailUrl: absoluteUrl(v.poster),
+    thumbnailUrl: [absoluteUrl(v.poster)],
     contentUrl: absoluteUrl(v.src),
-    uploadDate: v.uploadDate,
+    url: absoluteUrl(v.watchPath),
+    uploadDate: `${v.uploadDate}T09:00:00+05:30`,
     duration: v.duration,
     width: v.width,
     height: v.height,
-    inLanguage: v.language,
+    inLanguage: v.language, // only set where we know the spoken language (Bengali films)
+    isFamilyFriendly: true,
     creator: { "@id": ORG_ID },
+    publisher: { "@id": ORG_ID },
   };
 }
 
