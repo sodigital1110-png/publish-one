@@ -23,6 +23,17 @@
   font-display: optional;
 }
 
+/* The same bold file again, declared at its real weight (700). Bold text that isn't a heading uses this family with
+   font-weight: 700, so it looks exactly the same as "Inter Bold", but on a slow first visit (font-display: optional
+   skips a font that arrives late) the backup system font is drawn bold instead of thin. The browser reuses the one
+   download for both faces. Headings keep "Inter Bold" at weight 700, as before. */
+@font-face {
+  font-family: 'Inter Bold 700';
+  src: url('/fonts/inter-700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: optional;
+}
+
 @font-face {
   font-family: 'Inter SemiBold';
   src: url('/fonts/inter-600.woff2') format('woff2');
@@ -1415,7 +1426,8 @@ html.menu-open { overflow: hidden; }
   border-radius: 10px;
   background: #fff;
   color: #050507;
-  font-family: "Inter Bold", sans-serif;
+  font-family: "Inter Bold 700", sans-serif;
+  font-weight: 700;
   font-size: 15px;
   text-decoration: none;
 }

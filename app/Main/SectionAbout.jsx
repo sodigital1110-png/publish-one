@@ -15,7 +15,7 @@ export const SectionAbout = () => (
         A digital marketing agency in Kolkata that builds, ranks and grows brands
       </h2>
       <p className="big-description grey so-about-block-text">
-        SO Digital is a digital marketing agency in {site.address.locality}, {site.address.region}{/* , founded by Diganta Das
+        SO Digital is a full-service (360°) digital marketing agency in {site.address.locality}, {site.address.region}{/* , founded by Diganta Das
         and Swatyik Kundu */}. We work with businesses across Kolkata, from Salt Lake, Sector V and New Town to Park Street,
         Ballygunge and Howrah. We also work with brands across India online. One team builds your website and apps, runs
         your SEO, GEO and AEO, Meta Ads, Google Ads and Google Business Profile, and handles social media, video editing,
@@ -35,6 +35,16 @@ export const SectionAbout = () => (
         sales. Small businesses can start small: banner designs from ₹199, Reels editing from ₹299, SEO from ₹1,999 a month
         and websites from ₹4,999. Every enquiry gets a free SEO audit report. See the{" "}
         <Link href="/areas-we-serve" className="so-about-block-link">areas we serve</Link>.
+      </p>
+      <p className="big-description grey so-about-block-text">
+        Choosing an agency? See why businesses pick us as an{" "}
+        <Link href="/affordable-digital-marketing-company-kolkata" className="so-about-block-link">affordable digital marketing company in Kolkata</Link>,
+        how to check we&apos;re a{" "}
+        <Link href="/trusted-digital-marketing-agency-kolkata" className="so-about-block-link">trusted, genuine agency</Link>, how our{" "}
+        <Link href="/data-driven-digital-marketing-agency-kolkata" className="so-about-block-link">data-driven, ROI-focused marketing</Link>{" "}
+        works, and our{" "}
+        <Link href="/b2b-digital-marketing-agency-kolkata" className="so-about-block-link">B2B digital marketing</Link> for
+        manufacturers and brands.
       </p>
     </div>
   </section>

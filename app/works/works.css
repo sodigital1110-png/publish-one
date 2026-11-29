@@ -616,7 +616,8 @@
     radial-gradient(120% 90% at 85% 90%, rgba(236, 72, 153, 0.3), transparent 55%), #0b0b14;
 }
 .so-cs-textcard-value {
-  font-family: "Inter Bold", sans-serif;
+  font-family: "Inter Bold 700", sans-serif;
+  font-weight: 700;
   font-size: clamp(48px, 6vw, 110px);
   line-height: 1;
   background: linear-gradient(120deg, #2563eb, #7c3aed 45%, #ec4899);

@@ -1,6 +1,7 @@
 // Services added on 15 Nov 2026 after the team confirmed them: wedding and pre-wedding films, drone shoots and
-// website hosting. Proof is the real wedding films in app/lib/videos.js. No prices are published for these
-// (only the four headline prices are public), and nothing here claims clients, numbers or kit we haven't confirmed.
+// website hosting. Proof is the real wedding films in app/lib/videos.js. Wedding videography has a starting price
+// (₹9,999 a day, in app/lib/pricing.js, set 29 Nov 2026 at the owner's request); drone shoots and hosting are quoted.
+// Nothing here claims clients, numbers or kit we haven't confirmed.
 
 const quoteLine =
   "Tell us what you need through the contact form or WhatsApp and we'll reply within 24 hours with a clear, itemised quote.";
@@ -9,9 +10,9 @@ export const moreContent = [
   // ───────────── Wedding and pre-wedding films ─────────────
   {
     slug: "wedding-videography",
-    metaTitle: "Wedding Videography & Pre-Wedding Shoot Kolkata",
+    metaTitle: "Wedding Videography in Kolkata from ₹9,999",
     metaDescription:
-      "Pre-wedding shoots, cinematic Bengali wedding films and wedding video editing in Kolkata by SO Digital. Watch our real wedding films.",
+      "Wedding videography in Kolkata from ₹9,999 a day: cinematic Bengali wedding films, pre-wedding shoots and video editing. Watch our real wedding films.",
     h1: "Wedding Videography, Pre-Wedding Shoots and Wedding Video Editing in Kolkata",
     summary: "Pre-wedding shoots, cinematic wedding films and wedding video editing in Kolkata.",
     intro:
@@ -24,7 +25,7 @@ export const moreContent = [
     image: "/images/work/wedding-films-collage.webp",
     imageAlt:
       "Frames from SO Digital's wedding films: a couple walking past a yellow heritage building and standing by the water in a pre-wedding shoot, a Bengali bride in a white mukut, and the couple at a flower-arch wedding stage",
-    priceName: "wedding videography and a pre-wedding shoot",
+    priceName: "wedding videography",
     reelsTitle: "Our wedding and pre-wedding films",
     deliverables: [
       "Pre-wedding shoots: a short cinematic film of the two of you, planned around places you love",
@@ -92,11 +93,11 @@ export const moreContent = [
       },
       {
         q: "How much does wedding videography cost in Kolkata?",
-        a: "Wedding videography is priced on the number of events (for example gaye holud, the wedding and the reception), the hours of coverage, the crew size and what you'd like to receive. Covering only the wedding night with a highlights film costs much less than several days with a full-length film. We quote every wedding individually within 24 hours.",
+        a: "Wedding videography with SO Digital starts at ₹9,999 for one day. The final price depends on the number of events (for example gaye holud, the wedding and the reception), the hours of coverage, the crew size and what you'd like to receive. Covering only the wedding night with a highlights film costs much less than several days with a full-length film. Tell us your dates and we'll send a clear quote within 24 hours.",
       },
       {
         q: "Where can I find an affordable wedding videographer near me in Kolkata?",
-        a: "SO Digital films weddings and pre-wedding shoots across Kolkata and Howrah, and you can watch our real films on this page before you call. To keep it affordable, choose the events that matter most and a highlights film instead of a long edit. When you compare quotes, check what's included: the number of events, hours, edited films, Reels and how you'll receive the files.",
+        a: "SO Digital films weddings and pre-wedding shoots across Kolkata and Howrah, with wedding videography from ₹9,999 a day, and you can watch our real films on this page before you call. To keep it affordable, choose the events that matter most and a highlights film instead of a long edit. When you compare quotes, check what's included: the number of events, hours, edited films, Reels and how you'll receive the files.",
       },
       {
         q: "What are the best places for a pre-wedding shoot in Kolkata?",

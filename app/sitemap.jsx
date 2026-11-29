@@ -3,6 +3,7 @@ import { services } from "./lib/services";
 import { posts } from "./lib/posts";
 import { caseStudies } from "./lib/caseStudies";
 import { industries } from "./lib/industries";
+import { agencyPages } from "./lib/agencyPages";
 import { videos, durationSeconds } from "./lib/videos";
 
 import { CONTENT_UPDATED } from "./lib/updated";
@@ -34,6 +35,7 @@ export default function sitemap() {
     page("/videos", 0.8),
     ...videos.map((v) => page(v.watchPath, 0.6, "yearly", v.uploadDate, { videos: [videoEntry(v)] })),
     ...caseStudies.map((c) => page(`/works/${c.slug}`, 0.7)),
+    ...agencyPages.map((p) => page(`/${p.slug}`, 0.8)),
     page("/about", 0.7),
     page("/contact", 0.7),
     page("/pricing", 0.8),

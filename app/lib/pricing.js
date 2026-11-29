@@ -47,6 +47,14 @@ export const startingPrices = {
     label: "E-commerce websites",
     note: "Our websites start at ₹4,999. An online store costs more than a starter site because of the product catalogue, payment gateway, shipping and order setup, so we quote it on the number of products and features you need.",
   },
+  // Set 29 Nov 2026 at the owner's request: just under ₹10,000 a day, between Kolkata's freelance listings
+  // (₹4,000–8,000 a day) and studio packages (₹23,000–70,000). Pre-wedding shoots are still quoted on request.
+  "wedding-videography": {
+    price: 9999,
+    unit: "per day",
+    label: "Wedding videography",
+    note: "Starts at ₹9,999 for one day of wedding videography in Kolkata or Howrah. The final price depends on the number of days and events (gaye holud, the wedding, the reception), the hours of coverage, the crew, drone shots, the length of the films and the delivery time. Pre-wedding shoots and editing of footage shot by someone else are quoted separately within 24 hours.",
+  },
   "travel-website-design": {
     price: 4999,
     unit: "starting, one-time",

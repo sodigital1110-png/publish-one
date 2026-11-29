@@ -127,7 +127,8 @@
 }
 
 .client {
-  font-family: "Inter Bold", sans-serif;
+  font-family: "Inter Bold 700", sans-serif;
+  font-weight: 700;
   font-size: 15px;
   color: #fff;
   text-decoration: none;

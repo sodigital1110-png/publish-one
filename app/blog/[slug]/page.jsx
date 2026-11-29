@@ -41,6 +41,14 @@ function renderContent(content) {
         return <h2 key={i} className={postStyles.heading}>{block.text}</h2>;
       case "paragraph":
         return <p key={i} className={postStyles.paragraph}>{block.text}</p>;
+      case "link":
+        // A sentence ending in a link to a page on the site: { type: "link", text, label, href }
+        return (
+          <p key={i} className={postStyles.paragraph}>
+            {block.text}{" "}
+            <Link href={block.href}>{block.label}</Link>.
+          </p>
+        );
       case "callout":
         return <blockquote key={i} className={postStyles.callout}>{block.text}</blockquote>;
       case "list":

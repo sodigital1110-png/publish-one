@@ -243,7 +243,8 @@ section.container {
 }
 
 .stat dt {
-  font-family: "Inter Bold", sans-serif;
+  font-family: "Inter Bold 700", sans-serif;
+  font-weight: 700;
   font-size: clamp(30px, 4vw, 44px);
   color: #fff;
   line-height: 1;
@@ -391,7 +392,8 @@ section.container {
   list-style: none;
   padding: 22px 40px 22px 0;
   position: relative;
-  font-family: "Inter Bold", sans-serif;
+  font-family: "Inter Bold 700", sans-serif;
+  font-weight: 700;
   font-size: clamp(17px, 1.8vw, 20px);
   color: #fff;
   line-height: 1.4;

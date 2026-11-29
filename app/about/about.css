@@ -35,6 +35,8 @@
 
 .about-whyus-subheadline {
     display: inline;
+    font-family: "Inter Bold 700", sans-serif;
+    font-weight: 700;
 }
 
 .about-content-imagebox {

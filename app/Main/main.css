@@ -2351,7 +2351,8 @@
   justify-content: center;
   background: var(--so-gradient-1);
   color: #fff;
-  font-family: "Inter Bold", sans-serif;
+  font-family: "Inter Bold 700", sans-serif;
+  font-weight: 700;
   font-size: clamp(18px, 2.4vw, 34px);
 }
 
@@ -2440,7 +2441,7 @@
 }
 
 /* HERO: rotating "Where ___ Meets ___" headline (HeroRotator.jsx) */
-.hero-headline.headline { font-size: clamp(32px, 4.4vw, 84px); line-height: 1.04; }
+.hero-headline.headline { font-family: "Inter Bold 700", sans-serif; font-weight: 700; font-size: clamp(32px, 4.4vw, 84px); line-height: 1.04; }
 .so-rot { display: inline-grid; justify-items: start; }
 /* Three lines on every screen: "Where ___" / "Meets" / "___" (the second word always gets its own line) */
 .hero-headline .so-l1 { display: inline-block; white-space: nowrap; }

@@ -107,6 +107,13 @@ export default function PricingPage() {
                 </Link>
               ))}
             </div>
+            <p className={styles.text} style={{ marginTop: 20 }}>
+              Comparing agencies on price? Read{" "}
+              <Link href="/affordable-digital-marketing-company-kolkata" className={styles.inlineLink}>
+                what to check before hiring an affordable digital marketing company in Kolkata
+              </Link>
+              .
+            </p>
           </section>
 
           <FreeAuditBox />

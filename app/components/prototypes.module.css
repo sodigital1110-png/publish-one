@@ -58,7 +58,8 @@
   border-radius: 999px;
   background: var(--so-gradient-1);
   color: #fff;
-  font-family: "Inter Bold", sans-serif;
+  font-family: "Inter Bold 700", sans-serif;
+  font-weight: 700;
   font-size: 15px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
   white-space: nowrap;
@@ -152,7 +153,8 @@
 .barTitle {
   flex: 1;
   min-width: 0;
-  font-family: "Inter Bold", sans-serif;
+  font-family: "Inter Bold 700", sans-serif;
+  font-weight: 700;
   font-size: 15px;
   overflow: hidden;
   text-overflow: ellipsis;

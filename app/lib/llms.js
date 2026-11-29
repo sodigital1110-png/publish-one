@@ -4,6 +4,7 @@ import { site, SITE_URL } from "./site";
 import { services } from "./services";
 import { caseStudies } from "./caseStudies";
 import { industries } from "./industries";
+import { agencyPages } from "./agencyPages";
 import { videos } from "./videos";
 import { posts /*, AUTHOR */ } from "./posts";
 import { homeFaqs, contactFaqs, kolkataAreas } from "./faqs";
@@ -47,6 +48,10 @@ export function llmsTxt() {
     "## Industries",
     "",
     ...industries.map((i) => `- [${i.name}](${url(`/industries/${i.slug}`)}): ${i.intro.split(/(?<=\.)\s/)[0]}`),
+    "",
+    "## How we work",
+    "",
+    ...agencyPages.map((p) => `- [${p.metaTitle}](${url(`/${p.slug}`)}): ${p.metaDescription}`),
     "",
     "## Client results",
     "",

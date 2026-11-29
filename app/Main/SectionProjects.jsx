@@ -138,7 +138,9 @@ export const SectionProjects = () => {
         </div>
         <div className="titlebox">
           <div className="titlebox-big-gradient" />
-          <h2 className="subheadline white" ref={titleRef}>Work That <br className="hide-on-mobile" /> Speaks For Itself</h2>
+          {/* The phone layout (SectionProjectsMobile) carries the <h2> with this text; this desktop copy is a heading for
+              screen readers too (role + level) without putting the same <h2> in the page twice. Bold kept as before. */}
+          <p className="subheadline white" ref={titleRef} role="heading" aria-level={2} style={{ fontWeight: 700 }}>Work That <br className="hide-on-mobile" /> Speaks For Itself</p>
         </div>
         <p className="description grey" ref={descriptionRef}>Helping businesses grow through design, <br className="hide-on-desktop" /> strategy, and digital performance.</p>
       </div>

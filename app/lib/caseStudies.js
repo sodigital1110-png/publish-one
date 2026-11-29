@@ -60,11 +60,13 @@ export const caseStudies = [
       "Ran Meta Ads and Google Ads campaigns to reach prospective students.",
       "Revamped the brand's SEO and social media strategy.",
       "Produced video content and graphic design for social channels, end to end.",
+      "Handled SEO for the brand's new website, launched in mid-November 2026: 548 Google impressions and 35 clicks at an average position of 5.1 in its first weeks (Google Search Console, 28 days to 27 November 2026).",
     ],
     results: [
       { value: "4.8x", label: "Consistent return on ad spend from Meta Ads" },
       { value: "3x", label: "Student enquiries" },
       { value: "3x", label: "Organic reach within 60 days" },
+      { value: "5.1", label: "Average Google position for the new website in its first weeks (Search Console, Nov 2026)" },
     ],
     quotes: [
       {

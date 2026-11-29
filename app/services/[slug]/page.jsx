@@ -12,6 +12,7 @@ import { site, absoluteUrl, serviceArea } from "../../lib/site";
 import { CONTENT_UPDATED, longDate } from "../../lib/updated";
 import { responsiveImage, imageSize } from "../../lib/images";
 import { pageMetadata, JsonLd, graph, breadcrumbSchema, faqSchema, creativeSchema, ORG_ID } from "../../lib/seo";
+import { serviceHeadings } from "../../lib/serviceHeadings";
 import { videosForService } from "../../lib/videos";
 import { creativesFor } from "../../lib/portfolio";
 import { CreativeGallery } from "../../components/CreativeGallery";
@@ -68,6 +69,7 @@ export default async function ServicePage({ params }) {
   // Clients we've done this service for (from the case studies), named in the "at a glance" box.
   const serviceClients = caseStudies.filter((c) => c.services.includes(service.slug)).slice(0, 5);
   const india = service.geo === "india";
+  const hd = serviceHeadings(service);
   const areaServed = india ? { "@type": "Country", name: "India" } : serviceArea;
   // Where this service appears on industry pages ("SEO for e-commerce websites", "Meta Ads for solar companies"...)
   const industryLinks = industries.flatMap((ind) =>
@@ -178,7 +180,7 @@ export default async function ServicePage({ params }) {
           )}
 
           <section className={styles.section} aria-labelledby="included">
-            <h2 id="included" className={styles.h2}>What does our {service.name} service include?</h2>
+            <h2 id="included" className={styles.h2}>What&apos;s included in our {hd.noun} service?</h2>
             <ul className={styles.checkList}>
               {service.deliverables.map((d) => (
                 <li key={d}>{d}</li>
@@ -187,7 +189,7 @@ export default async function ServicePage({ params }) {
           </section>
 
           <section className={styles.section} aria-labelledby="process">
-            <h2 id="process" className={styles.h2}>How does our {service.name} process work?</h2>
+            <h2 id="process" className={styles.h2}>How our {hd.noun} process works, step by step</h2>
             <ol className={styles.steps}>
               {service.process.map((step) => (
                 <li key={step.title}>
@@ -204,6 +206,12 @@ export default async function ServicePage({ params }) {
               {(sec.paras || []).map((t, i) => (
                 <p key={i} className={styles.text}>{t}</p>
               ))}
+              {sec.image && (
+                <figure className={styles.heroImage} style={{ margin: "20px 0 0", aspectRatio: `${sec.image.width} / ${sec.image.height}` }}>
+                  <img src={sec.image.src} alt={sec.image.alt} width={sec.image.width} height={sec.image.height} loading="lazy" decoding="async" />
+                </figure>
+              )}
+              {sec.image?.caption && <p className={styles.meta} style={{ margin: "10px 0 0" }}>{sec.image.caption}</p>}
               {sec.list && (
                 <ul className={styles.checkList}>
                   {sec.list.map((li) => (
@@ -378,7 +386,7 @@ export default async function ServicePage({ params }) {
           {!service.noAudit && <FreeAuditBox />}
 
           <section className={styles.section} aria-labelledby="why">
-            <h2 id="why" className={styles.h2}>Why choose SO Digital for {service.name}{india ? "" : ` in ${site.address.locality}`}?</h2>
+            <h2 id="why" className={styles.h2}>Why choose SO Digital for {hd.topic}{india ? " in India" : ` in ${site.address.locality}`}?</h2>
             <ul className={styles.checkList}>
               {service.benefits.map((b) => (
                 <li key={b}>{b}</li>
@@ -388,9 +396,9 @@ export default async function ServicePage({ params }) {
 
           {industryLinks.length > 0 && (
             <section className={styles.section} aria-labelledby="industries">
-              <h2 id="industries" className={styles.h2}>{service.name} for your industry</h2>
+              <h2 id="industries" className={styles.h2}>{hd.Topic} for your industry</h2>
               <p className={styles.text} style={{ marginBottom: 16 }}>
-                We tailor {service.name.toLowerCase()} to how each sector wins customers. See how it works for yours:
+                We tailor {hd.topic} to how each sector wins customers. See how it works for yours:
               </p>
               <ul className={styles.pills}>
                 {industryLinks.map((l) => (
@@ -404,7 +412,7 @@ export default async function ServicePage({ params }) {
 
           {!india && (
             <section className={styles.section} aria-labelledby="areas">
-              <h2 id="areas" className={styles.h2}>{service.name} across Kolkata and Howrah</h2>
+              <h2 id="areas" className={styles.h2}>{hd.Topic} across Kolkata and Howrah</h2>
               <p className={styles.text} style={{ marginBottom: 16 }}>
                 {service.areasText ||
                   "We work with businesses in every part of the city: Salt Lake and Sector V, New Town and Rajarhat, Park Street and central Kolkata, Ballygunge, Gariahat, Jadavpur, Behala and Garia in South Kolkata, Dum Dum and North Kolkata, and Howrah. See what businesses in each area need most:"}
@@ -420,7 +428,7 @@ export default async function ServicePage({ params }) {
           )}
 
           <section className={styles.section} aria-labelledby="faq">
-            <h2 id="faq" className={styles.h2}>{service.name}: frequently asked questions</h2>
+            <h2 id="faq" className={styles.h2}>{hd.Topic}: frequently asked questions</h2>
             <FaqList faqs={service.faqs} />
           </section>
 

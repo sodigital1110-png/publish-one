@@ -18,7 +18,7 @@ export const homeFaqs = [
   },
   {
     q: "How much do your services cost?",
-    a: "Our starting prices are: banner design from ₹199, video editing from ₹299 per video, SEO from ₹1,999 a month and websites from ₹4,999. Other services, such as ads management, apps, custom software, shoots, wedding films, drone shoots and hosting, are quoted on scope within 24 hours. Every enquiry also gets a free SEO audit report of your website.",
+    a: "Our starting prices are: banner design from ₹199, video editing from ₹299 per video, SEO from ₹1,999 a month, websites from ₹4,999 and wedding videography from ₹9,999 a day. Other services, such as ads management, apps, custom software, shoots, drone shoots and hosting, are quoted on scope within 24 hours. Every enquiry also gets a free SEO audit report of your website.",
   },
   {
     q: "Do you offer a free SEO audit?",

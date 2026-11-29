@@ -460,6 +460,12 @@ const blogContent = {
         ]
       },
       {
+        type: "link",
+        text: "Want to run these checks on us first?",
+        label: "See the proof SO Digital gives for each one",
+        href: "/trusted-digital-marketing-agency-kolkata"
+      },
+      {
         type: "heading",
         text: "Should you hire a freelancer or an agency?"
       },
