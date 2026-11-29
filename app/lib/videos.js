@@ -24,6 +24,9 @@ const SEO_TITLES = {
   "so-digital-promo-reel": "SO Digital Web Development Promo Reel",
   "pre-wedding-shoot-film": "Cinematic Pre-Wedding Film: Heritage and Water",
   "bengali-wedding-film": "Bengali Wedding Highlights Film",
+  "sougato-edutorial-10-ka-dum-reel": "Sougato Edutorial 10 Ka Dum Mock Test Reel",
+  "sougato-edutorial-board-exam-reel": "Sougato Edutorial Board Exam Marking Scheme Reel",
+  "shaadi-season-gifting-ad": "Shaadi Season Gifting Ad: Dry Fruits and Seeds",
 };
 
 const reel = (v) => ({
@@ -185,6 +188,32 @@ export const videos = [
     duration: "PT1M43S",
   }),
   reel({
+    slug: "sougato-edutorial-10-ka-dum-reel",
+    services: ["video-editing", "social-media-marketing"],
+    client: "Sougato Edutorial",
+    caseStudy: "sougato-edutorial",
+    title: "10 Ka Dum mock test series admissions reel",
+    type: "Promo reel",
+    description:
+      "A Bengali promo reel SO Digital edited for Sougato Sir's Edutorial's 10 Ka Dum mock test series: Sougato Sir on camera, bold gold titles for the chapter-wise and full-length tests, and an admissions card for classes V–XII (ICSE, CBSE and WBBSE) in Birati and Belgharia.",
+    duration: "PT45S",
+    language: "bn",
+    uploadDate: "2026-11-29",
+  }),
+  reel({
+    slug: "sougato-edutorial-board-exam-reel",
+    services: ["video-editing", "social-media-marketing"],
+    client: "Sougato Edutorial",
+    caseStudy: "sougato-edutorial",
+    title: "Board exam marking scheme reel",
+    type: "Educational reel",
+    description:
+      "A Bengali reel SO Digital edited for Sougato Sir's Edutorial: Sougato Sir explains why a correct answer can still lose marks and how examiners follow the board exam marking scheme, with animated titles for each question type, closing on small batches, personal attention, regular tests and strict copy checking.",
+    duration: "PT51S",
+    language: "bn",
+    uploadDate: "2026-11-29",
+  }),
+  reel({
     slug: "blue-gen-presenter-ad",
     services: ["video-editing", "meta-ads", "social-media-marketing"],
     client: "Blue Gen",
@@ -204,6 +233,19 @@ export const videos = [
     description:
       "A short promotional reel SO Digital made for its own brand, with presenters, motion graphics and a web development message.",
     duration: "PT39S",
+  }),
+  // Video editing work of our own, not made for a client: listed under SO Digital, with no case study.
+  reel({
+    slug: "shaadi-season-gifting-ad",
+    services: ["video-editing"],
+    client: "SO Digital",
+    title: "Shaadi season gifting ad for dry fruits and seeds",
+    type: "Video ad edit",
+    description:
+      "A 63-second wedding-season (shaadi season) gifting ad edited by SO Digital: haldi, mehendi, sangeet, an office party and a family table, cut to a Hinglish voice-over and captions, with slow-motion close-ups of cashews, almonds and walnuts and a closing shot of the gift jars.",
+    duration: "PT1M3S",
+    language: "hi",
+    uploadDate: "2026-11-29",
   }),
   // Wedding films are landscape (16:9); ReelGallery shows them in their own wide grid.
   reel({

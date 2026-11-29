@@ -89,7 +89,7 @@ export const agencyPages = [
     name: "Trusted digital marketing",
     metaTitle: "Trusted Digital Marketing Agency in Kolkata",
     metaDescription:
-      "How to check that a digital marketing agency in Kolkata is genuine, and the proof SO Digital gives you: named clients, real results, published prices and an office address.",
+      "How to check that a digital marketing agency in Kolkata is genuine, and the proof SO Digital gives you: named clients, real results and published prices.",
     h1: "A Trusted Digital Marketing Agency in Kolkata: Proof You Can Check",
     lead:
       "Any agency can call itself the most trusted digital marketing company in Kolkata. Trust should be something you can check for yourself. This page lists what a genuine agency should be able to show you, and the proof SO Digital gives for each.",
@@ -165,7 +165,7 @@ export const agencyPages = [
     name: "Data-driven digital marketing",
     metaTitle: "Data-Driven Digital Marketing Agency in Kolkata",
     metaDescription:
-      "ROI-focused, sales-led digital marketing in Kolkata: conversion tracking, cost per lead and return on ad spend. Results include 4.8x ROAS and a 40% lower cost per lead.",
+      "ROI-focused, sales-led digital marketing in Kolkata: conversion tracking, cost per lead and ROAS. Results include 4.8x ROAS and 40% lower cost per lead.",
     h1: "Data-Driven, ROI-Focused Digital Marketing Agency in Kolkata",
     lead:
       "Likes and impressions don't pay salaries. SO Digital runs sales-focused digital marketing: we track each campaign from the ad to the enquiry or sale, report on cost per lead and return on ad spend, and move your budget to what's working.",

@@ -87,7 +87,31 @@ const industryRows = [
   { name: "Solar & Manufacturing", href: "/industries/solar-renewable-energy", image: "/images/work/sc-solar-hero.webp", alt: "SO Digital's factory shoot and brand film for SC Solar, a solar equipment manufacturer" },
 ];
 
+// Carousel images beyond the first slide are side by side with it, so the browser treats them as "near" and loads
+// them straight away even with loading="lazy", competing with the first slide (the page's LCP image) on slow phones.
+// They get a 1x1 transparent placeholder until the page has loaded and the browser is idle, then their real image.
+// The image boxes have fixed sizes, so nothing shifts when they swap in.
+const BLANK_IMG = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
+function useAfterPageLoad() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let cancelled = false;
+    const go = () => {
+      const idle = window.requestIdleCallback || ((f) => setTimeout(f, 200));
+      idle(() => !cancelled && setReady(true));
+    };
+    if (document.readyState === "complete") go();
+    else window.addEventListener("load", go, { once: true });
+    return () => {
+      cancelled = true;
+      window.removeEventListener("load", go);
+    };
+  }, []);
+  return ready;
+}
+
 export const WorksPageSection = ({ caseStudies = [], children }) => {
+  const afterLoad = useAfterPageLoad();
   const router = useRouter();
 
   // ANIMATIONS
@@ -284,7 +308,7 @@ export const WorksPageSection = ({ caseStudies = [], children }) => {
                           ))}
                         </div>
                       </div>
-                      <img {...(w.imgProps ?? { ...responsiveImage(w.image, "(max-width: 960px) 90vw, 40vw"), ...imageSize(w.image) })} className="works-item-content-image" {...(i === 0 ? { fetchPriority: "high" } : { loading: "lazy" })} decoding="async" alt={w.alt} />
+                      <img {...(w.imgProps ?? { ...responsiveImage(w.image, "(max-width: 960px) 90vw, 40vw"), ...imageSize(w.image) })} {...(i === 0 || afterLoad ? {} : { src: BLANK_IMG, srcSet: undefined, sizes: undefined })} className="works-item-content-image" {...(i === 0 ? { fetchPriority: "high" } : { loading: "lazy" })} decoding="async" alt={w.alt} />
                       <div className="works-item-gradient-overlay" />
                     </div>
                     <div className="works-item-border" />
@@ -390,7 +414,7 @@ export const WorksPageSection = ({ caseStudies = [], children }) => {
                             <ArrowUpRight className="casestudies-item-content-imagebox-button-icon" aria-hidden="true" />
                           </div>
                           {cs.image ? (
-                            <img {...responsiveImage(cs.image, "(max-width: 640px) 82vw, (max-width: 1100px) 44vw, 40vw")} {...imageSize(cs.image)} className="casestudies-item-content-image" alt={cs.imageAlt} loading="lazy" decoding="async" />
+                            <img {...responsiveImage(cs.image, "(max-width: 640px) 82vw, (max-width: 1100px) 44vw, 40vw")} {...imageSize(cs.image)} {...(afterLoad ? {} : { src: BLANK_IMG, srcSet: undefined, sizes: undefined })} className="casestudies-item-content-image" alt={cs.imageAlt} loading="lazy" decoding="async" />
                           ) : (
                             <div className="casestudies-item-content-image so-cs-textcard" aria-hidden="true">
                               <span className="so-cs-textcard-value">{cs.results?.[0]?.value}</span>
