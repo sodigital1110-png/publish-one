@@ -1,0 +1,200 @@
+/* Always-visible Call and WhatsApp buttons (ContactBar.jsx), in frosted glass on every device.
+   Phones and tablets: a floating glass dock along the bottom of the screen with two big buttons under the thumb.
+   Laptops and desktops: a glass card in the bottom-right corner with two equal rows.
+   Both use the site's pill-button look: dark glass, a hairline border that catches the light, round icons and
+   Causten labels.
+   z-index 900 keeps them above the page but under the mobile menu (999) and image viewers (native <dialog>).
+   The fonts are named by weight, so font-weight stays 400 (asking for 700 would fake-bold them). */
+
+.bar {
+  position: fixed;
+  z-index: 900;
+  display: flex;
+  gap: 4px;
+  padding: 6px;
+  background: rgba(16, 16, 24, 0.72);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  backdrop-filter: blur(16px) saturate(160%);
+  box-shadow:
+    0 22px 48px -16px rgba(0, 0, 0, 0.8),
+    0 12px 36px -20px rgba(124, 58, 237, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Hairline border: bright where the light catches the top-left edge, a hint of brand violet bottom-right */
+.bar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.07) 38%, rgba(255, 255, 255, 0.04) 62%, rgba(167, 139, 250, 0.4));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+
+/* Browsers without the blur, or visitors who ask for less transparency: a solid dark panel instead */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .bar {
+    background: rgba(16, 16, 24, 0.95);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .bar {
+    background: rgba(16, 16, 24, 0.97);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 6px 22px 6px 6px;
+  border-radius: 9999px;
+  color: #fff;
+  font-family: "Causten Regular", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+  .btn:hover .icon {
+    transform: scale(1.08);
+  }
+}
+
+.btn:active {
+  background-color: rgba(255, 255, 255, 0.13);
+  transform: scale(0.98);
+}
+
+.btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: #fff;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.icon svg {
+  display: block;
+}
+
+.whatsapp .icon {
+  background: #25d366;
+  box-shadow: 0 4px 14px -4px rgba(37, 211, 102, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.whatsapp .icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.call .icon {
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  box-shadow: 0 4px 14px -4px rgba(124, 58, 237, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+}
+
+.call .icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.short,
+.spacer {
+  display: none;
+}
+
+/* Laptops and desktops: a glass card in the bottom-right corner, two equal rows */
+@media (min-width: 1025px) {
+  .bar {
+    right: 24px;
+    bottom: 24px;
+    flex-direction: column;
+    gap: 2px;
+    border-radius: 30px;
+  }
+}
+
+/* Phones and tablets: a floating glass dock along the bottom, two equal buttons, plus a spacer at the end of the
+   page so the dock never covers the footer */
+@media (max-width: 1024px) {
+  .bar {
+    left: 12px;
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    max-width: 480px;
+    margin: 0 auto;
+    border-radius: 9999px;
+  }
+  .btn {
+    flex: 1 1 0;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 6px 14px 6px 6px;
+    background-color: rgba(255, 255, 255, 0.05);
+  }
+  .spacer {
+    display: block;
+    height: calc(88px + env(safe-area-inset-bottom));
+  }
+}
+
+/* Phones: short labels */
+@media (max-width: 760px) {
+  .short {
+    display: inline;
+  }
+  .long {
+    display: none;
+  }
+}
+
+/* Very narrow phones: slightly smaller icons so both labels fit */
+@media (max-width: 359px) {
+  .btn {
+    gap: 8px;
+    padding-right: 10px;
+  }
+  .icon {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .icon {
+    transition: none;
+  }
+}
+
+@media print {
+  .bar {
+    display: none;
+  }
+}

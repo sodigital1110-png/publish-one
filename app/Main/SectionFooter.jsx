@@ -72,6 +72,8 @@ export const SectionFooter = () => {
             {site.address.locality} {site.address.postalCode}, {site.address.region}, {site.address.countryName}
             <br />
             <a href={`tel:${site.phone}`} className="link-reset hover-text-grey">{site.phoneDisplay}</a>
+            {" · "}
+            <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener" className="link-reset hover-text-grey">WhatsApp</a>
             <br />
             <a href={`mailto:${site.email}`} className="link-reset hover-text-grey">{site.email}</a>
           </address>

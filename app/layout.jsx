@@ -2,6 +2,7 @@ import "./globals.css";
 import Script from "next/script";
 import { Navigation } from "./Navigation";
 import { HydrationFlag } from "./HydrationFlag";
+import { ContactBar } from "./components/ContactBar";
 import { site, SITE_URL } from "./lib/site";
 import { services } from "./lib/services";
 import { JsonLd, graph, organizationSchema, websiteSchema /*, personSchemas */ } from "./lib/seo";
@@ -98,6 +99,7 @@ export default function RootLayout({ children }) {
         <HydrationFlag />
         <Navigation />
         {children}
+        <ContactBar />
         <span hidden dangerouslySetInnerHTML={{ __html: "<!--/email_off-->" }} />
         {/* Starts the Google tag on the visitor's first tap, scroll or key press, or 3.5 s after the page has loaded,
             whichever comes first: analytics never competes with the page loading (it cost ~200 ms of main-thread

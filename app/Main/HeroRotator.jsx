@@ -1,7 +1,8 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 
-// "Where ___ Meets ___": "Where" and "Meets" stay put while the pairs rotate.
+// "Where ___ Meets ___", always on three lines: "Where Trust" / "Meets" / "Honest Pricing".
+// "Where" and "Meets" stay put while the pairs rotate.
 // Each pair speaks to what SO Digital does or why clients trust it.
 // The first pair is server-rendered, so crawlers and no-JS visitors see one clean headline.
 // Every slot reserves the width of its longest word (invisible ::before sizers, which add no text to the page),
@@ -20,9 +21,9 @@ export const HERO_PAIRS = [
 const HOLD_MS = 2800;
 const OUT_MS = 550;
 
-function Slot({ words, index, prev, delay = 0 }) {
+function Slot({ words, index, prev, delay = 0, className }) {
   return (
-    <span className="so-rot" style={{ "--rot-delay": `${delay}ms` }}>
+    <span className={`so-rot ${className}`} style={{ "--rot-delay": `${delay}ms` }}>
       {words.map((w) => (
         <span key={`s-${w}`} className="so-rot-sizer" data-w={w} aria-hidden="true" />
       ))}
@@ -42,6 +43,19 @@ export function HeroRotator({ start = true }) {
   const [index, setIndex] = useState(0);
   const [prev, setPrev] = useState(null);
   const current = useRef(0);
+  const line1 = useRef(null);
+
+  // On phones the headline is centred. Line 1 keeps the width of its longest word (so nothing shifts), which would
+  // leave short words like "Trust" off-centre, so line 1 slides sideways (a transform, not a layout change) to sit
+  // in the middle. Stored in em so it stays right when the screen is resized.
+  useLayoutEffect(() => {
+    const el = line1.current;
+    const slot = el?.querySelector(".so-rot");
+    const word = slot?.querySelector(".so-rot-word:not(.so-rot-out)");
+    if (!slot || !word) return;
+    const fontSize = parseFloat(getComputedStyle(el).fontSize) || 1;
+    el.style.setProperty("--l1-shift", `${((slot.offsetWidth - word.offsetWidth) / 2 / fontSize).toFixed(4)}em`);
+  }, [index]);
 
   useEffect(() => {
     if (!start) return;
@@ -67,8 +81,11 @@ export function HeroRotator({ start = true }) {
   const ys = HERO_PAIRS.map((p) => p[1]);
   return (
     <>
-      Where <Slot words={xs} index={index} prev={prev} /> <br />
-      Meets <Slot words={ys} index={index} prev={prev} delay={90} />
+      <span className="so-l1" ref={line1}>
+        Where <Slot className="so-rot-x" words={xs} index={index} prev={prev} />
+      </span>{" "}
+      <br />
+      Meets <Slot className="so-rot-y" words={ys} index={index} prev={prev} delay={90} />
     </>
   );
 }

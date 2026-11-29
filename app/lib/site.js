@@ -12,6 +12,7 @@ export const site = {
   email: "sodigital1110@gmail.com",
   phone: "+917980954724",
   phoneDisplay: "+91 79809 54724",
+  whatsapp: "917980954724", // WhatsApp number in international format for wa.me links (same as the phone)
   address: {
     // Office address, line by line as shown on the Contact page.
     streetLines: ["Anita Apartment, 2A, 2nd Floor", "AD-271, Rabindra Pally, Krishnapur"],
