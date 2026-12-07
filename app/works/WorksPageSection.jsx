@@ -41,10 +41,10 @@ const featuredWorks = [
   },
   {
     slug: "sougato-edutorial",
-    client: "Sougato Edutorial",
+    client: "Sougata Sir's Edutorial",
     tags: ["Graphic Design", "Video Editing", "Meta & Google Ads"],
     image: "/images/sougata-testimonial.webp",
-    alt: "Sougato Edutorial social media profile managed by SO Digital",
+    alt: "Sougata Sir's Edutorial social media profile managed by SO Digital",
   },
   {
     slug: "kashmiri-assamese-jewellery",

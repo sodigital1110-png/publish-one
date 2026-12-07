@@ -42,20 +42,21 @@ export const caseStudies = [
   },
   {
     slug: "sougato-edutorial",
-    client: "Sougato Edutorial",
+    client: "Sougata Sir's Edutorial",
+    website: "https://sougataedutorial.com/",
     industry: "Education & EdTech",
-    title: "Sougato Edutorial: 4.8x ROAS and Three Times the Student Enquiries",
+    title: "Sougata Sir's Edutorial: 4.8x ROAS and Three Times the Student Enquiries",
     cardTitle: "4.8x ROAS and 3x student enquiries",
-    metaTitle: "Sougato Edutorial: 4.8x ROAS on Meta Ads",
+    metaTitle: "Sougata Sir's Edutorial: 4.8x ROAS on Meta Ads",
     metaDescription:
-      "How SO Digital's Meta Ads, SEO, video and social media helped Sougato Edutorial reach 4.8x ROAS, triple enquiries and grow organic reach 3x.",
+      "How SO Digital's Meta Ads, SEO, video and social media helped Sougata Sir's Edutorial reach 4.8x ROAS, triple enquiries and grow organic reach 3x.",
     summary: "Meta Ads, SEO, video and graphic design for an education brand: a consistent 4.8x ROAS and student enquiries tripled.",
     image: "/images/sougata-testimonial.webp",
-    imageAlt: "Sougato Edutorial social media profile designed and managed by SO Digital",
+    imageAlt: "Sougata Sir's Edutorial social media profile designed and managed by SO Digital",
     services: ["meta-ads", "seo-geo-aeo", "video-editing", "graphic-design", "social-media-marketing", "google-ads"],
     scope: ["Meta & Google Ads", "SEO", "Social media strategy", "Video editing", "Graphic design"],
     brief:
-      "Sougato Edutorial, an education brand led by teacher and founder Sougato Paul, wanted to attract more students online and turn its social media presence into a steady source of enquiries.",
+      "Sougata Sir's Edutorial, an education brand led by teacher and founder Sougata Pal, wanted to attract more students online and turn its social media presence into a steady source of enquiries.",
     approach: [
       "Ran Meta Ads and Google Ads campaigns to reach prospective students.",
       "Revamped the brand's SEO and social media strategy.",
@@ -71,13 +72,13 @@ export const caseStudies = [
     quotes: [
       {
         text: "SO Digital completely transformed our online presence. Our Meta Ads now generate a consistent 4.8x ROAS and our student enquiries tripled since they revamped our SEO and social media strategy. Exceptional work.",
-        name: "Sougato Paul",
-        role: "Teacher & Founder, Sougato Edutorial",
+        name: "Sougata Pal",
+        role: "Teacher & Founder, Sougata Sir's Edutorial",
       },
       {
         text: "From SEO to video content, SO Digital handled everything end to end. Within 60 days our organic reach grew 3x and we started getting student enquiries we never had before. Highly recommended.",
-        name: "Sougato Paul",
-        role: "Teacher & Founder, Sougato Edutorial",
+        name: "Sougata Pal",
+        role: "Teacher & Founder, Sougata Sir's Edutorial",
       },
     ],
   },

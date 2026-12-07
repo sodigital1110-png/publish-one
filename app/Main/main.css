@@ -2377,11 +2377,11 @@
   background: #050507 center / cover no-repeat;
 }
 .so-showreel-video.is-near {
-  background-image: url("/images/showreel-poster.webp");
+  background-image: url("/images/showreel-poster-2.webp");
 }
 @media (max-width: 960px) {
   .so-showreel-video.is-near {
-    background-image: url("/images/showreel-poster-mobile.webp");
+    background-image: url("/images/showreel-poster-mobile-2.webp");
   }
 }
 

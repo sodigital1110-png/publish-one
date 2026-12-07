@@ -16,7 +16,7 @@ const clientIndustries = [
     intro:
       "Digital marketing for coaching institutes means filling batches with the right students: being found when parents and students search, staying visible on Instagram and YouTube between exams, and following up every enquiry fast. SO Digital runs admission campaigns, Reels and websites for coaching centres, tutors and edtech brands in Kolkata.",
     image: "/images/sougata-testimonial.webp",
-    imageAlt: "Sougato Edutorial's Instagram profile, designed and managed by SO Digital",
+    imageAlt: "Instagram profile of Sougata Sir's Edutorial, designed and managed by SO Digital",
     caseStudy: "sougato-edutorial",
     proof: ["Consistent 4.8x return on ad spend from Meta Ads", "Student enquiries tripled", "Organic reach tripled within 60 days"],
     challenges: [
@@ -45,10 +45,10 @@ const clientIndustries = [
     },
     serviceAngles: [
       { service: "seo-geo-aeo", heading: "SEO for coaching institutes and tutors", text: "Course and branch pages that rank for searches like 'English coaching near me' and 'class 10 tuition in Kolkata', plus answers to parents' questions that show up in Google and AI search." },
-      { service: "meta-ads", heading: "Meta Ads for coaching admissions", text: "Admission-season Facebook and Instagram campaigns targeted to parents and students by area and class. Our Meta Ads for Sougato Edutorial delivered a consistent 4.8x return on ad spend." },
-      { service: "video-editing", heading: "Video editing for teachers and coaching classes", text: "Teaching Reels, topper and parent testimonial edits and event films with Bengali captions, like our Bijoya Sammilani and grammar Reels for Sougato Edutorial." },
+      { service: "meta-ads", heading: "Meta Ads for coaching admissions", text: "Admission-season Facebook and Instagram campaigns targeted to parents and students by area and class. Our Meta Ads for Sougata Sir's Edutorial delivered a consistent 4.8x return on ad spend." },
+      { service: "video-editing", heading: "Video editing for teachers and coaching classes", text: "Teaching Reels, topper and parent testimonial edits and event films with Bengali captions, like our Bijoya Sammilani and grammar Reels for Sougata Sir's Edutorial." },
       { service: "graphic-design", heading: "Banner and poster design for coaching institutes", text: "Admission banners, result posters, batch timetables and festival greetings designed for Instagram, WhatsApp, flex and print." },
-      { service: "social-media-marketing", heading: "Social media account handling for coaching institutes", text: "We run your Instagram and Facebook end to end: content calendar, Reels, posts, replies to comments and DMs, and monthly reports. Sougato Edutorial's organic reach tripled within 60 days." },
+      { service: "social-media-marketing", heading: "Social media account handling for coaching institutes", text: "We run your Instagram and Facebook end to end: content calendar, Reels, posts, replies to comments and DMs, and monthly reports. For Sougata Sir's Edutorial, organic reach tripled within 60 days." },
       { service: "web-development", heading: "Website development for coaching institutes", text: "Course pages with fees and timings, demo-class booking, results and testimonials, built fast for mobile." },
       { service: "google-business-profile", heading: "Google My Business for coaching centres", text: "Optimised profiles for every branch so you appear for 'coaching near me' searches on Google Maps." },
     ],
@@ -59,7 +59,7 @@ const clientIndustries = [
       },
       {
         q: "Does social media marketing work for coaching classes?",
-        a: "Yes, when it's planned around admissions. Instagram and YouTube let students see how you teach before they enquire, and Meta lead ads target parents and students by area and age. For Sougato Edutorial, our mix of Meta Ads, social media and video tripled student enquiries.",
+        a: "Yes, when it's planned around admissions. Instagram and YouTube let students see how you teach before they enquire, and Meta lead ads target parents and students by area and age. For Sougata Sir's Edutorial, our mix of Meta Ads, social media and video tripled student enquiries.",
       },
       {
         q: "How do I create a website for my coaching institute?",

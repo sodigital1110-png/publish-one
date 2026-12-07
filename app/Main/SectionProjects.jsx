@@ -51,8 +51,8 @@ export const projects = [
   {
     src: "/images/work/featured/sougato-edutorial.webp",
     mobile: "/images/work/featured/sougato-edutorial-mobile.webp",
-    alt: "Admissions posters and teaching reels SO Digital created for Sougato Edutorial",
-    label: "Sougato Edutorial",
+    alt: "Admissions posters and teaching reels SO Digital created for Sougata Sir's Edutorial",
+    label: "Sougata Sir's Edutorial",
     desc: "4.8x ROAS admissions campaigns",
     href: "/works/sougato-edutorial",
   },

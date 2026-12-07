@@ -84,11 +84,11 @@ export const SectionTestimonials = () => {
                     <div className="testimonials-item" >
                         <div className="testimonials-item-content">
                             <div className="testimonials-item-profile">
-                                <img src="/images/avatar-saugato.webp" alt="Sougato Paul" width={256} height={256} loading="lazy" decoding="async" />
+                                <img src="/images/avatar-saugato.webp" alt="Sougata Pal" width={256} height={256} loading="lazy" decoding="async" />
                             </div>
                             <div className="testimonials-item-center">
-                                <p className="big-description white" >Sougato Paul</p>
-                                <p className="description grey" >Teacher & Founder, Sougato Edutorial</p>
+                                <p className="big-description white" >Sougata Pal</p>
+                                <p className="description grey" >Teacher & Founder, Sougata Sir&apos;s Edutorial</p>
                             </div>
                             <p className="description white" >SO Digital completely transformed our online presence. Our Meta Ads now generate a consistent 4.8x ROAS and our student enquiries tripled since they revamped our SEO and social media strategy. Exceptional work.</p>
                         </div>
@@ -157,11 +157,11 @@ export const SectionTestimonials = () => {
                     <div className="testimonials-item" >
                         <div className="testimonials-item-content">
                             <div className="testimonials-item-profile">
-                                <img src="/images/avatar-saugato.webp" alt="Sougato Paul" width={256} height={256} loading="lazy" decoding="async" />
+                                <img src="/images/avatar-saugato.webp" alt="Sougata Pal" width={256} height={256} loading="lazy" decoding="async" />
                             </div>
                             <div className="testimonials-item-center">
-                                <p className="big-description white" >Sougato Paul</p>
-                                <p className="description grey" >Teacher & Founder, Sougato Edutorial</p>
+                                <p className="big-description white" >Sougata Pal</p>
+                                <p className="description grey" >Teacher & Founder, Sougata Sir&apos;s Edutorial</p>
                             </div>
                             <p className="description white" >From SEO to video content, SO Digital handled everything end to end. Within 60 days our organic reach grew 3x and we started getting student enquiries we never had before. Highly recommended.</p>
                         </div>

@@ -1260,7 +1260,7 @@ export const gapPages = [
         id: "bengali",
         h2: "Marketing in the language your customers use",
         paras: [
-          "A customer in Habra may search in English, read in Bengali and watch Reels in Hindi. So we mix: Google listings in English, posts and captions in Bengali, and ads tested in both to see which brings more calls. For Carbonex, a workshop in South Dumdum, we publish Google posts in English, Hindi and Bengali. For Sougato Edutorial, an education brand whose student enquiries have tripled, we edit reels with Bengali captions.",
+          "A customer in Habra may search in English, read in Bengali and watch Reels in Hindi. So we mix: Google listings in English, posts and captions in Bengali, and ads tested in both to see which brings more calls. For Carbonex, a workshop in South Dumdum, we publish Google posts in English, Hindi and Bengali. For Sougata Sir's Edutorial, an education brand whose student enquiries have tripled, we edit reels with Bengali captions.",
         ],
         cases: ["sougato-edutorial", "carbonex"],
       },

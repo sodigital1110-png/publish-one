@@ -645,9 +645,9 @@ export const growthContent = [
     h1: "Lead Generation Company in Kolkata: Meta Ads, Google Ads and Landing Pages",
     summary: "Qualified enquiries from Meta Ads, Google Ads and landing pages, with follow-up that turns leads into customers.",
     intro:
-      "Lead generation is bringing in enquiries from people who are likely to buy, through ads, landing pages and forms, and making sure they're followed up fast. SO Digital runs lead generation campaigns on Meta (Facebook and Instagram) and Google for Kolkata businesses; our Meta Ads for Sougato Edutorial returned 4.8x the ad spend, and Google Ads for Biswas Retail Group cut the cost per lead by 40%.",
+      "Lead generation is bringing in enquiries from people who are likely to buy, through ads, landing pages and forms, and making sure they're followed up fast. SO Digital runs lead generation campaigns on Meta (Facebook and Instagram) and Google for Kolkata businesses; our Meta Ads for Sougata Sir's Edutorial returned 4.8x the ad spend, and Google Ads for Biswas Retail Group cut the cost per lead by 40%.",
     image: "/images/work/meta-ads-collage.webp",
-    imageAlt: "Real lead generation ad creatives SO Digital designed for SC Solar, Sougato Edutorial and Blue Gen",
+    imageAlt: "Real lead generation ad creatives SO Digital designed for SC Solar, Sougata Sir's Edutorial and Blue Gen",
     priceName: "lead generation",
     reelsTitle: "Lead generation ads and creatives we've made",
     deliverables: [
@@ -672,13 +672,13 @@ export const growthContent = [
         id: "results",
         h2: "Lead generation results for Kolkata businesses",
         list: [
-          "Sougato Edutorial (coaching): 4.8x return on ad spend from Meta Ads, with student enquiries tripled",
+          "Sougata Sir's Edutorial (coaching): 4.8x return on ad spend from Meta Ads, with student enquiries tripled",
           "Biswas Retail Group (retail): 40% lower cost per lead with Google Ads",
           "Sui Dhaga (fashion): growth of almost 12X since May, as reported by the client, from Meta Ads",
           "SC Solar (solar manufacturing): Meta Ads lead generation backed by a factory film and product reels",
         ],
         links: [
-          { href: "/works/sougato-edutorial", label: "Sougato Edutorial case study" },
+          { href: "/works/sougato-edutorial", label: "Sougata Sir's Edutorial case study" },
           { href: "/works/biswas-retail-group", label: "Biswas Retail Group case study" },
           { href: "/works/sc-solar", label: "SC Solar case study" },
         ],
@@ -696,7 +696,7 @@ export const growthContent = [
       },
     ],
     benefits: [
-      "Real results: 4.8x ROAS for Sougato Edutorial and 40% lower cost per lead for Biswas Retail Group.",
+      "Real results: 4.8x ROAS for Sougata Sir's Edutorial and 40% lower cost per lead for Biswas Retail Group.",
       "Creatives, landing pages and ads made by one team.",
       "Every lead tracked to the ad that brought it.",
       "Kolkata team working in English, Bengali and Hindi.",
@@ -716,7 +716,7 @@ export const growthContent = [
       },
       {
         q: "Do you work on lead generation for solar companies and coaching institutes?",
-        a: "Yes. We ran Meta Ads lead generation for SC Solar, and Meta Ads for Sougato Edutorial returned 4.8x the ad spend with student enquiries tripled.",
+        a: "Yes. We ran Meta Ads lead generation for SC Solar, and Meta Ads for Sougata Sir's Edutorial returned 4.8x the ad spend with student enquiries tripled.",
       },
     ],
     relatedPosts: ["how-to-choose-digital-marketing-agency-kolkata"],

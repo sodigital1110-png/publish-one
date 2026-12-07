@@ -266,7 +266,7 @@ export const moreIndustries = [
       "In tuition, the teacher is the brand. Parents ask each other “Who does your child go to?” and then search that name. SO Digital helps teachers and tutors in Kolkata become the name that comes up: teaching reels, posters in Bengali and English, a page on Google, and ads in the weeks when parents decide.",
     caseStudy: "sougato-edutorial",
     proof: [
-      "We edit teaching, exam-tip and parent reels for Sougato Edutorial with Bengali captions",
+      "We edit teaching, exam-tip and parent reels for Sougata Sir's Edutorial with Bengali captions",
       "Student enquiries have tripled",
       "Meta Ads have returned a consistent 4.8x on spend",
     ],
@@ -1041,7 +1041,7 @@ export const moreIndustries = [
       },
     ],
     work: {
-      text: "Our education work is with Sougato Edutorial, where student enquiries have tripled. Coaching isn't school, but the parents and the admission calendar are the same.",
+      text: "Our education work is with Sougata Sir's Edutorial, where student enquiries have tripled. Coaching isn't school, but the parents and the admission calendar are the same.",
       cases: ["sougato-edutorial"],
     },
     essentials: {

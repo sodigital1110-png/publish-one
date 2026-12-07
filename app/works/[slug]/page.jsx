@@ -61,7 +61,7 @@ export default async function CaseStudyPage({ params }) {
             mainEntityOfPage: absoluteUrl(path),
             author: { "@id": ORG_ID },
             publisher: { "@id": ORG_ID },
-            about: cs.app ? { "@id": `${absoluteUrl(path)}#app` } : { "@type": "Organization", name: cs.client },
+            about: cs.app ? { "@id": `${absoluteUrl(path)}#app` } : { "@type": "Organization", name: cs.client, ...(cs.website && { url: cs.website }) },
             articleSection: "Case Studies",
           },
           cs.app ? appSchema(cs, ORG_ID, absoluteUrl(path)) : [],
@@ -80,6 +80,14 @@ export default async function CaseStudyPage({ params }) {
               <dt>Client</dt>
               <dd>{cs.client}</dd>
             </div>
+            {cs.website && (
+              <div>
+                <dt>Website</dt>
+                <dd>
+                  <a href={cs.website} target="_blank" rel="noopener">{new URL(cs.website).hostname}</a>
+                </dd>
+              </div>
+            )}
             <div>
               <dt>Industry</dt>
               <dd>{cs.industry}</dd>

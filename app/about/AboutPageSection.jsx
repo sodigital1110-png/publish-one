@@ -118,7 +118,7 @@ export const AboutPageSection = () => {
                     </div>
                     <div className="about-sticky-item-right">
                         <div className="about-sticky-item-right-imagebox">
-                            <img src="/images/work/featured/sougato-edutorial-mobile.webp" className="about-sticky-item-right-image" width={720} height={864} alt="Admissions ad creative and teaching reel from SO Digital's Meta Ads campaign for Sougato Edutorial (4.8x ROAS)" loading="lazy" decoding="async" />
+                            <img src="/images/work/featured/sougato-edutorial-mobile.webp" className="about-sticky-item-right-image" width={720} height={864} alt="Admissions ad creative and teaching reel from SO Digital's Meta Ads campaign for Sougata Sir's Edutorial (4.8x ROAS)" loading="lazy" decoding="async" />
                         </div>
                     </div>
                 </div>
@@ -141,7 +141,7 @@ export const AboutPageSection = () => {
                     <div className="about-sticky-item-left">
                         <div className="about-sticky-item-left-textbox">
                             <h2 className="headline white" >Videography &amp; <br /> Event Shoots</h2>
-                            <p className="description about-sticky-item-left-textbox-description grey" >Factory films, expo coverage, founder interviews and reels, shot and edited in-house. We have filmed at IndusFood 2026 and BIB Expo for Fortune, inside SC Solar&apos;s factory, and teaching reels for Sougato Edutorial.</p>
+                            <p className="description about-sticky-item-left-textbox-description grey" >Factory films, expo coverage, founder interviews and reels, shot and edited in-house. We have filmed at IndusFood 2026 and BIB Expo for Fortune, inside SC Solar&apos;s factory, and teaching reels for Sougata Sir&apos;s Edutorial.</p>
                             <Link href="/services/videography-reels-shoots" className="description white hover-text-white link-reset">Explore videography &amp; shoots →</Link>
                         </div>
                         <div className="headline white" style={{ fontWeight: "bold" }} aria-hidden="true" >(04)</div>

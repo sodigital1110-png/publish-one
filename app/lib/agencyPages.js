@@ -58,7 +58,7 @@ const corePages = [
           "Affordable doesn't mean small results. A few of the outcomes our clients have reported:",
         ],
         results: [
-          { slug: "sougato-edutorial", value: "4.8x", label: "Return on Meta Ads spend for Sougato Edutorial" },
+          { slug: "sougato-edutorial", value: "4.8x", label: "Return on Meta Ads spend for Sougata Sir's Edutorial" },
           { slug: "biswas-retail-group", value: "−40%", label: "Cost per lead on Google Ads for Biswas Retail Group" },
           { slug: "waggish-travels", value: "+65%", label: "Tour enquiries in the first month for Waggish Travels" },
         ],
@@ -117,7 +117,7 @@ const corePages = [
           rows: [
             ["Office", `${office}, ${site.address.region}`],
             ["Phone and WhatsApp", `${site.phoneDisplay}; we reply to every enquiry within 24 hours`],
-            ["Named clients", "Fortune (AWL Agri Business), SC Solar, Carbonex, Blue Gen, Sougato Edutorial, Biswas Retail Group, Waggish Travels and more, each with a case study"],
+            ["Named clients", "Fortune (AWL Agri Business), SC Solar, Carbonex, Blue Gen, Sougata Sir's Edutorial, Biswas Retail Group, Waggish Travels and more, each with a case study"],
             ["Results with numbers", "4.8x return on Meta Ads spend, 40% lower cost per lead on Google Ads, 65% more tour enquiries in a month, and a new website averaging position 5.1 on Google within weeks"],
             ["Prices", "Published starting prices, and itemised quotes within 24 hours for everything else"],
             ["Your data", "Access to your own Google Search Console and analytics, and a report every month"],
@@ -176,7 +176,7 @@ const corePages = [
         id: "results",
         h2: "Results measured in leads and sales",
         results: [
-          { slug: "sougato-edutorial", value: "4.8x", label: "Consistent return on Meta Ads spend, Sougato Edutorial" },
+          { slug: "sougato-edutorial", value: "4.8x", label: "Consistent return on Meta Ads spend, Sougata Sir's Edutorial" },
           { slug: "biswas-retail-group", value: "−40%", label: "Cost per lead, with lead volume doubled, Biswas Retail Group" },
           { slug: "sui-dhaga", value: "~12X", label: "Growth since May, in the founder's words, Sui Dhaga" },
           { slug: "waggish-travels", value: "+65%", label: "Tour package enquiries in the first month, Waggish Travels" },

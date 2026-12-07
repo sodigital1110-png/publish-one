@@ -2,13 +2,13 @@
 // answer yet, plus real proof from existing case studies. Same rules as the other keyword files: only the four
 // published prices, no new client claims, nothing SO Digital doesn't offer. Merged in app/lib/services.js.
 
-// Screenshot of Sougato Edutorial's Search Console performance report, shared by the SO Digital team (29 Nov 2026).
+// Screenshot of the Sougata Sir's Edutorial Search Console performance report, shared by the SO Digital team (29 Nov 2026).
 const SOUGATO_GSC = {
   src: "/images/work/sougato-search-console.webp",
   width: 1200,
   height: 602,
-  alt: "Google Search Console performance report for Sougato Edutorial's new website: 35 clicks, 548 impressions, 6.4% average CTR and an average position of 5.1 over 28 days",
-  caption: "Sougato Edutorial's new website in Google Search Console, 28 days to 27 November 2026.",
+  alt: "Google Search Console performance report for the new Sougata Sir's Edutorial website: 35 clicks, 548 impressions, 6.4% average CTR and an average position of 5.1 over 28 days",
+  caption: "The new Sougata Sir's Edutorial website in Google Search Console, 28 days to 27 November 2026.",
 };
 
 export const keywordAdditions3 = {
@@ -65,12 +65,12 @@ export const keywordAdditions3 = {
         id: "seo-results",
         h2: "SEO results from our clients",
         paras: [
-          "Sougato Edutorial, an education brand we handle SEO for, launched a new website in mid-November 2026. In its first weeks on Google it earned 548 impressions and 35 clicks, at an average position of 5.1 and a 6.4% click-through rate (Google Search Console, 28 days to 27 November 2026). Before that, the brand's student enquiries tripled after we revamped its SEO and social media strategy.",
+          "Sougata Sir's Edutorial, an education brand we handle SEO for, launched a new website in mid-November 2026. In its first weeks on Google it earned 548 impressions and 35 clicks, at an average position of 5.1 and a 6.4% click-through rate (Google Search Console, 28 days to 27 November 2026). Before that, the brand's student enquiries tripled after we revamped its SEO and social media strategy.",
           "For Carbonex, an engine care workshop in Kolkata, we created and maintain the Google Business Profile, which is rated 4.8★ from 32 reviews (November 2026).",
         ],
         image: SOUGATO_GSC,
         links: [
-          { href: "/works/sougato-edutorial", label: "Sougato Edutorial case study" },
+          { href: "/works/sougato-edutorial", label: "Sougata Sir's Edutorial case study" },
           { href: "/works/carbonex", label: "Carbonex case study" },
         ],
       },
@@ -94,10 +94,10 @@ export const keywordAdditions3 = {
         id: "seo-results",
         h2: "A recent SEO result: a new website on Google's first page within weeks",
         paras: [
-          "Sougato Edutorial, an education brand we handle SEO for, launched a new website in mid-November 2026. In its first weeks on Google it earned 548 impressions and 35 clicks, at an average position of 5.1 and a 6.4% click-through rate (Google Search Console, 28 days to 27 November 2026).",
+          "Sougata Sir's Edutorial, an education brand we handle SEO for, launched a new website in mid-November 2026. In its first weeks on Google it earned 548 impressions and 35 clicks, at an average position of 5.1 and a 6.4% click-through rate (Google Search Console, 28 days to 27 November 2026).",
         ],
         image: SOUGATO_GSC,
-        links: [{ href: "/works/sougato-edutorial", label: "Sougato Edutorial case study" }],
+        links: [{ href: "/works/sougato-edutorial", label: "Sougata Sir's Edutorial case study" }],
       },
     ],
   },

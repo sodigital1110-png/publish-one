@@ -222,7 +222,7 @@ export const gapPages2 = [
         },
         links: [
           { href: "/services/meta-ads", label: "Meta Ads management" },
-          { href: "/works/sougato-edutorial", label: "How Sougato Edutorial reached 4.8x return" },
+          { href: "/works/sougato-edutorial", label: "How Sougata Sir's Edutorial reached 4.8x return" },
         ],
       },
       {

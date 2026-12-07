@@ -58,7 +58,7 @@ export const SectionShowreel = () => {
             <div className="background">
               <div className="trail"></div>
             </div>
-            <video ref={videoElRef} data-src="/videos/showreel-wide.mp4" data-src-mobile="/videos/showreel-mobile.mp4" width={1280} height={720} className="showreel-content-video so-showreel-video" muted playsInline={true} preload="none" loop aria-label="SO Digital showreel: real client work and results, including 4.8x return on ad spend for Sougato Edutorial and 40% lower cost per lead for Biswas Retail Group" />
+            <video ref={videoElRef} data-src="/videos/showreel-wide-2.mp4" data-src-mobile="/videos/showreel-mobile-2.mp4" width={1280} height={720} className="showreel-content-video so-showreel-video" muted playsInline={true} preload="none" loop aria-label="SO Digital showreel: real client work and results, including 4.8x return on ad spend for Sougata Sir's Edutorial and 40% lower cost per lead for Biswas Retail Group" />
           </div>
         </div>
         {/* Removed awards row — replaced with a clean brand statement */}

@@ -184,7 +184,7 @@ const baseContent = [
     intro:
       "Video editing turns raw footage into a story people actually watch: cutting, pacing, colour, sound, captions and motion graphics. SO Digital edits cinematic brand videos, Reels, ad creatives and explainers that stop the scroll and are formatted for every platform you publish on.",
     image: "/images/work/video-editing-collage.webp",
-    imageAlt: "Video edits by SO Digital: Sougato Edutorial's Bijoya film, a Carbonex founder reel and SC Solar's brand film",
+    imageAlt: "Video edits by SO Digital: the Bijoya film for Sougata Sir's Edutorial, a Carbonex founder reel and SC Solar's brand film",
     deliverables: [
       "Brand films and company videos",
       "Instagram Reels, YouTube Shorts and other short-form edits",
@@ -200,7 +200,7 @@ const baseContent = [
       { title: "Polish", text: "We add colour correction, sound design, motion graphics and on-brand titles." },
       { title: "Deliver", text: "After your feedback, we export platform-ready versions for each place the video will run." },
     ],
-    results: { client: "Sougato Edutorial", caseStudy: "sougato-edutorial", points: ["Organic reach tripled within 60 days", "Student enquiries tripled"] },
+    results: { client: "Sougata Sir's Edutorial", caseStudy: "sougato-edutorial", points: ["Organic reach tripled within 60 days", "Student enquiries tripled"] },
     reelsTitle: "Our video editing work: Reels, ads, brand films and event edits",
     sections: [
       {
@@ -238,7 +238,7 @@ const baseContent = [
     faqs: [
       {
         q: "Which industries do you edit videos for?",
-        a: "We edit for education brands (teaching Reels and parent testimonials for Sougato Edutorial), automobile and car care (Carbonex), solar and renewable energy (SC Solar), FMCG and food (Fortune's expo films) and e-commerce brands (a video ad for Blue Gen tea), among others.",
+        a: "We edit for education brands (teaching Reels and parent testimonials for Sougata Sir's Edutorial), automobile and car care (Carbonex), solar and renewable energy (SC Solar), FMCG and food (Fortune's expo films) and e-commerce brands (a video ad for Blue Gen tea), among others.",
       },
       {
         q: "Do you edit video ads for e-commerce brands?",
@@ -338,7 +338,7 @@ const baseContent = [
     intro:
       "Graphic design is visual communication: arranging images, type and colour so your message is understood at a glance. SO Digital creates social media graphics, banners, posters, presentations and print materials that stay consistent with your brand and make people stop and pay attention.",
     image: "/images/work/graphic-design-collage.webp",
-    imageAlt: "Posters and ad creatives SO Digital designed for Sougato Edutorial, SC Solar and Blue Gen",
+    imageAlt: "Posters and ad creatives SO Digital designed for Sougata Sir's Edutorial, SC Solar and Blue Gen",
     deliverables: [
       "Packaging and label design for products sold in stores and online",
       "Website banners, e-commerce sale banners and festival campaign creatives",
@@ -400,7 +400,7 @@ const baseContent = [
       },
       {
         q: "Can you design social media content every month?",
-        a: "Yes. Social media graphics are one of our most common projects, and they pair naturally with our video editing and Meta Ads services. Sougato Edutorial, for example, works with us on graphic design, video editing and paid ads together.",
+        a: "Yes. Social media graphics are one of our most common projects, and they pair naturally with our video editing and Meta Ads services. Sougata Sir's Edutorial, for example, works with us on graphic design, video editing and paid ads together.",
       },
       {
         q: "Do you provide print-ready files?",
@@ -534,7 +534,7 @@ const baseContent = [
     intro:
       "Meta Ads are paid campaigns that run across Facebook, Instagram and Meta's partner network, targeting people by interests, behaviour and location. SO Digital plans, creates and manages Meta Ads campaigns that reach the right audience, test creatives systematically and make every rupee of ad spend work harder.",
     image: "/images/work/meta-ads-collage.webp",
-    imageAlt: "Meta Ads creatives SO Digital designed for SC Solar, Sougato Edutorial and Blue Gen",
+    imageAlt: "Meta Ads creatives SO Digital designed for SC Solar, Sougata Sir's Edutorial and Blue Gen",
     deliverables: [
       "Campaign strategy and funnel planning",
       "Audience research and targeting",
@@ -550,7 +550,7 @@ const baseContent = [
       { title: "Launch", text: "We set up tracking, audiences and campaigns, starting with structured tests." },
       { title: "Optimise", text: "We move budget toward the ads and audiences that deliver, and refresh creative before it fatigues." },
     ],
-    results: { client: "Sougato Edutorial", caseStudy: "sougato-edutorial", points: ["Consistent 4.8x return on ad spend from Meta Ads", "Student enquiries tripled"] },
+    results: { client: "Sougata Sir's Edutorial", caseStudy: "sougato-edutorial", points: ["Consistent 4.8x return on ad spend from Meta Ads", "Student enquiries tripled"] },
     // Ads Manager screenshots supplied by SO Digital as proof of work (16 Oct to 14 Nov 2026)
     proof: {
       title: "Proof of work: our Meta Ads campaigns in Ads Manager",
@@ -638,7 +638,7 @@ const baseContent = [
       },
       {
         q: "What is ROAS and what is a good ROAS for Meta Ads?",
-        a: "ROAS (return on ad spend) is the revenue your ads generate for every rupee spent, so a 3x ROAS means ₹3 back for each ₹1. A good ROAS depends on your margins and business model. For one of our clients, Sougato Edutorial, Meta Ads now generate a consistent 4.8x ROAS.",
+        a: "ROAS (return on ad spend) is the revenue your ads generate for every rupee spent, so a 3x ROAS means ₹3 back for each ₹1. A good ROAS depends on your margins and business model. For one of our clients, Sougata Sir's Edutorial, Meta Ads now generate a consistent 4.8x ROAS.",
       },
       {
         q: "Do you create the ads as well as run them?",
@@ -806,7 +806,7 @@ const baseContent = [
     intro:
       "Social media marketing is planning, creating and publishing content on platforms like Instagram, Facebook and LinkedIn, then growing reach with community management and paid promotion. SO Digital runs social media for Kolkata brands end to end: strategy, Reels and graphics, posting, replies and the ads that turn followers into enquiries.",
     image: "/images/sougata-testimonial.webp",
-    imageAlt: "Sougato Edutorial Instagram profile designed and managed by SO Digital",
+    imageAlt: "Sougata Sir's Edutorial Instagram profile designed and managed by SO Digital",
     deliverables: [
       "Social media audit and strategy for Instagram, Facebook and LinkedIn",
       "Monthly content calendars built around your offers, festivals and seasons",
@@ -825,7 +825,7 @@ const baseContent = [
       { title: "Publish & engage", text: "We post on schedule, reply to comments and messages, and hand warm leads to your team quickly." },
       { title: "Report & improve", text: "Each month we show what grew reach and enquiries, then double down on the formats that work." },
     ],
-    results: { client: "Sougato Edutorial", caseStudy: "sougato-edutorial", points: ["Organic reach tripled within 60 days", "Student enquiries tripled", "Consistent 4.8x return on ad spend from Meta Ads"] },
+    results: { client: "Sougata Sir's Edutorial", caseStudy: "sougato-edutorial", points: ["Organic reach tripled within 60 days", "Student enquiries tripled", "Consistent 4.8x return on ad spend from Meta Ads"] },
     comparison: {
       title: "Organic social media vs paid social ads",
       intro: "Organic content builds trust with people who already follow you; paid ads put your best content in front of new people. The strongest results come from using both together.",
