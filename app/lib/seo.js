@@ -3,7 +3,7 @@ import { site, SITE_URL, HOME_URL, absoluteUrl, serviceArea, topics } from "./si
 
 // Builds a complete metadata object for a page so every route gets a unique
 // title, description, canonical URL, Open Graph and Twitter card.
-export function pageMetadata({ title, description, path, type = "website", absoluteTitle = false, publishedTime, modifiedTime, authors }) {
+export function pageMetadata({ title, description, path, type = "website", absoluteTitle = false, publishedTime, modifiedTime, authors, lang }) {
   const fullTitle = absoluteTitle ? title : `${title} | ${site.name}`;
   // Next.js always drops the homepage's trailing slash (https://so-digital.in) from canonical and og:url, so for "/"
   // we leave both out here and app/page.jsx renders them itself with HOME_URL.
@@ -12,15 +12,16 @@ export function pageMetadata({ title, description, path, type = "website", absol
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
-    // hreflang: the site has one version, English for India, which is also the default for everyone else.
-    ...(isHome ? {} : { alternates: { canonical: path, languages: { "en-IN": path, "x-default": path } } }),
+    // hreflang: the site is in English for India, which is also the default for everyone else. The few pages written in
+    // Bengali or Hindi (`lang`) aren't translations of another page, so they only carry a canonical.
+    ...(isHome ? {} : { alternates: { canonical: path, ...(lang ? {} : { languages: { "en-IN": path, "x-default": path } }) } }),
     openGraph: {
       type,
       ...(isHome ? {} : { url: path }),
       title: fullTitle,
       description,
       siteName: site.name,
-      locale: site.locale,
+      locale: lang === "bn" ? "bn_IN" : lang ? "hi_IN" : site.locale,
       images: [image],
       ...(type === "article" ? { publishedTime, modifiedTime, authors } : {}),
     },

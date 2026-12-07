@@ -46,6 +46,36 @@ export const SectionAbout = () => (
         <Link href="/b2b-digital-marketing-agency-kolkata" className="so-about-block-link">B2B digital marketing</Link> for
         manufacturers and brands.
       </p>
+      <p className="big-description grey so-about-block-text">
+        Most asked for: a <Link href="/website-under-5000" className="so-about-block-link">website under ₹5,000</Link>, our{" "}
+        <Link href="/reel-editing-price" className="so-about-block-link">reel editing price list</Link>,{" "}
+        <Link href="/social-media-handling-charges" className="so-about-block-link">low-cost page management</Link>, a{" "}
+        <Link href="/reel-shoot-kolkata" className="so-about-block-link">reel shoot in Kolkata</Link> and{" "}
+        <Link href="/brochure-design-kolkata" className="so-about-block-link">brochure and catalogue design</Link>. Nearby? See
+        our work for <Link href="/digital-marketing-agency-salt-lake" className="so-about-block-link">Salt Lake and Sector 5</Link>,{" "}
+        <Link href="/digital-marketing-agency-new-town-rajarhat" className="so-about-block-link">New Town and Rajarhat</Link>,{" "}
+        <Link href="/digital-marketing-agency-dum-dum" className="so-about-block-link">Dum Dum</Link> and{" "}
+        <Link href="/digital-marketing-agency-barasat" className="so-about-block-link">Barasat and Barrackpore</Link>.
+      </p>
+      <p className="big-description grey so-about-block-text">
+        Whatever you do, we can market it: <Link href="/industries/doctors-clinics" className="so-about-block-link">doctors and clinics</Link>,{" "}
+        <Link href="/industries/gyms-fitness" className="so-about-block-link">gyms</Link>,{" "}
+        <Link href="/industries/yoga-dance-music-classes" className="so-about-block-link">yoga and dance classes</Link>,{" "}
+        <Link href="/industries/teachers-tutors" className="so-about-block-link">teachers</Link>,{" "}
+        <Link href="/industries/local-shops" className="so-about-block-link">local shops</Link>,{" "}
+        <Link href="/industries/restaurants-cafes" className="so-about-block-link">restaurants</Link>,{" "}
+        <Link href="/industries/interior-designers-architects" className="so-about-block-link">interior designers</Link>,{" "}
+        <Link href="/industries/real-estate" className="so-about-block-link">real estate</Link>,{" "}
+        <Link href="/industries/salons-makeup-artists" className="so-about-block-link">salons and makeup artists</Link>,{" "}
+        <Link href="/industries/ticket-booking-agents" className="so-about-block-link">ticket counters</Link>,{" "}
+        <Link href="/industries/saas-startups" className="so-about-block-link">SaaS and startups</Link>,{" "}
+        <Link href="/industries/plant-nurseries" className="so-about-block-link">plant nurseries</Link>,{" "}
+        <Link href="/industries/manufacturing-plants" className="so-about-block-link">factories</Link>,{" "}
+        <Link href="/industries/influencers-creators" className="so-about-block-link">influencers</Link> and{" "}
+        <Link href="/industries" className="so-about-block-link">many more</Link>. Building your own name? See{" "}
+        <Link href="/services/personal-branding" className="so-about-block-link">personal branding</Link>. Need a camera? Book a{" "}
+        <Link href="/videographer-kolkata" className="so-about-block-link">videographer in Kolkata</Link>.
+      </p>
     </div>
   </section>
 );

@@ -1435,10 +1435,21 @@ html.menu-open { overflow: hidden; }
 
 /* Footer: copyright, policy links and the last-updated date */
 .footer-meta { display: flex; flex-direction: column; gap: 8px; }
+/* The services list is long, so on wide screens it runs in two columns. */
+@media (min-width: 961px) {
+  .footer-services { display: grid; grid-template-columns: auto auto; column-gap: 3vw; }
+  .footer-content-right { width: 58%; }
+  .footer-content-left { width: 42%; padding-right: 8vw; }
+}
+.footer-popular { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; }
+.footer-popular a { text-decoration: none; }
+.footer-popular a:hover { color: #fff; }
 .footer-policies { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; }
 .footer-policies a { text-decoration: none; }
 .footer-policies a:hover { color: #fff; }
 @media (max-width: 960px), (pointer: coarse) {
+  .footer-popular { gap: 0 20px; }
+  .footer-popular a, .footer-popular span { display: inline-flex; align-items: center; min-height: 44px; }
   .footer-policies a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 

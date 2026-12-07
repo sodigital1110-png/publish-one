@@ -1,4 +1,6 @@
 import { site } from "./site";
+import { gapPages } from "./gapPages";
+import { gapPages2 } from "./gapPages2";
 
 // Landing pages for the ways people qualify "digital marketing agency in Kolkata" (keyword research, 29 Nov 2026).
 // Google India autocomplete confirms each phrase is searched: "affordable digital marketing company in kolkata" (Google
@@ -12,7 +14,7 @@ import { site } from "./site";
 
 const office = `${site.address.streetLines[1].split(", ").pop()}, ${site.address.locality} ${site.address.postalCode}`;
 
-export const agencyPages = [
+const corePages = [
   {
     slug: "affordable-digital-marketing-company-kolkata",
     name: "Affordable digital marketing",
@@ -287,6 +289,8 @@ export const agencyPages = [
         id: "b2b-industries",
         h2: "B2B industries we work with",
         links: [
+          { href: "/industries/manufacturing-plants", label: "Factories and manufacturing plants" },
+          { href: "/industries/saas-startups", label: "SaaS, software and startups" },
           { href: "/industries/solar-renewable-energy", label: "Solar and renewable energy" },
           { href: "/industries/fmcg-food-brands", label: "FMCG and food brands" },
           { href: "/industries/professional-services", label: "Professional services" },
@@ -315,5 +319,8 @@ export const agencyPages = [
     related: ["data-driven-digital-marketing-agency-kolkata", "trusted-digital-marketing-agency-kolkata", "affordable-digital-marketing-company-kolkata"],
   },
 ];
+
+// Every landing page that lives at the root of the site: the four above plus the keyword-gap pages (app/lib/gapPages.js, gapPages2.js).
+export const agencyPages = [...corePages, ...gapPages, ...gapPages2];
 
 export const getAgencyPage = (slug) => agencyPages.find((p) => p.slug === slug);

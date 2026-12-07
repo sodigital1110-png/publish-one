@@ -250,6 +250,10 @@ export const growthContent = [
             ["Every site gets", "Mobile-first design, fast loading, basic SEO, WhatsApp and contact form", "Same, plus page-by-page SEO and analytics", "Same, plus payments, shipping and order emails"],
           ],
         },
+        links: [
+          { href: "/website-under-5000", label: "Website under ₹5,000: what's included" },
+          { href: "/website-banane-ka-kharcha", label: "Website banane ka kharcha (Hindi)" },
+        ],
       },
       {
         id: "remote",

@@ -11,7 +11,7 @@ import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID } from "../lib/se
 export const metadata = pageMetadata({
   title: "Industries We Work With in Kolkata",
   description:
-    "SO Digital's marketing, SEO and video for e-commerce, education, solar, automobile, FMCG, travel, retail and professional-services businesses.",
+    "Marketing, video and personal branding for doctors, gyms, teachers, shops, restaurants, factories, nurseries, SaaS, influencers and every other business.",
   path: "/industries",
 });
 
@@ -50,8 +50,9 @@ export default function IndustriesPage() {
           <p className={styles.eyebrow}>Industries</p>
           <h1 className={styles.title}>Industries We Work With in Kolkata</h1>
           <p className={styles.lead}>
-            Every industry wins customers differently. These are the sectors where SO Digital has delivered real results for Kolkata
-            businesses, each with the plan we use and the client work behind it.
+            SO Digital does marketing, video and personal branding for every kind of business and professional, from doctors, gyms and
+            teachers to shops, restaurants, factories and ticket counters. Each one wins customers differently, so choose yours to see
+            the plan we&apos;d use.
           </p>
 
           <section className={styles.section} aria-label="All industries">

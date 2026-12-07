@@ -75,6 +75,8 @@ export const serviceArea = [
   { "@type": "Place", name: "Garia" },
   { "@type": "Place", name: "Dum Dum" },
   { "@type": "City", name: "Howrah" },
+  { "@type": "City", name: "Barasat" },
+  { "@type": "City", name: "Barrackpore" },
   { "@type": "State", name: "West Bengal", sameAs: "https://www.wikidata.org/wiki/Q1356" },
   { "@type": "Country", name: "India", sameAs: "https://www.wikidata.org/wiki/Q668" },
 ];

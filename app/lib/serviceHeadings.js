@@ -7,15 +7,19 @@
 const HEADINGS = {
   "ai-seo-services-india": { noun: "AI SEO", topic: "AI SEO, GEO and AEO" },
   "app-development": { noun: "app development", topic: "app development" },
+  "crm-marketing": { noun: "CRM marketing", topic: "CRM and email marketing" },
+  "crm-software": { noun: "CRM software", topic: "CRM software development" },
   "custom-software-development": { noun: "custom software", topic: "custom software development" },
   "drone-shoots": { noun: "drone shoot", topic: "drone shoots" },
   "ecommerce-website-development": { noun: "e-commerce website", topic: "e-commerce website development" },
   "google-ads": { noun: "Google Ads", topic: "Google Ads management" },
   "google-business-profile": { noun: "Google My Business", topic: "Google My Business (GMB) optimisation" },
   "graphic-design": { noun: "graphic design", topic: "graphic design" },
+  "influencer-marketing": { noun: "influencer marketing", topic: "influencer marketing" },
   "lead-generation": { noun: "lead generation", topic: "lead generation" },
   "logo-brand-identity": { noun: "logo and branding", topic: "logo and brand identity design" },
   "meta-ads": { noun: "Meta Ads", topic: "Meta Ads management" },
+  "personal-branding": { noun: "personal branding", topic: "personal branding" },
   "product-photography": { noun: "product photography", topic: "product photography" },
   "seo-geo-aeo": { noun: "SEO", topic: "SEO, GEO and AEO" },
   "seo-services-india": { noun: "affordable SEO", topic: "affordable SEO services" },
@@ -28,6 +32,7 @@ const HEADINGS = {
   "web-development": { noun: "website design and development", topic: "website design and development" },
   "website-development-india": { noun: "website development", topic: "website development" },
   "website-hosting": { noun: "website hosting", topic: "website hosting" },
+  "whatsapp-marketing": { noun: "WhatsApp marketing", topic: "WhatsApp marketing" },
   "wedding-videography": { noun: "wedding film", topic: "wedding videography and pre-wedding shoots" },
 };
 

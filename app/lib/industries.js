@@ -1,7 +1,10 @@
-// Industry landing pages (/industries/[slug]). Each one is backed by a real SO Digital client in that sector,
-// so the advice is grounded in work we've actually done. Add a new industry only once there's a client to show.
+import { moreIndustries } from "./industriesMore";
+import { moreIndustries2 } from "./industriesMore2";
 
-export const industries = [
+// Industry landing pages (/industries/[slug]). The eight below are each backed by a real SO Digital client in that sector.
+// The rest (app/lib/industriesMore.js, industriesMore2.js) were added on 7 Dec 2026 because SO Digital takes on every kind of business.
+
+const clientIndustries = [
   {
     slug: "coaching-institutes",
     name: "Coaching Institutes & EdTech",
@@ -50,6 +53,10 @@ export const industries = [
       { service: "google-business-profile", heading: "Google My Business for coaching centres", text: "Optimised profiles for every branch so you appear for 'coaching near me' searches on Google Maps." },
     ],
     faqs: [
+      {
+        q: "How do I get a website for my tuition or coaching classes?",
+        a: "Start with one clear page per subject or class: what you teach, batch timings, fees or how to ask for them, your results, and a WhatsApp button. Parents check these on a phone in a minute or two. SO Digital builds starter websites for tutors and coaching centres from ₹4,999, with the domain and hosting quoted separately.",
+      },
       {
         q: "Does social media marketing work for coaching classes?",
         a: "Yes, when it's planned around admissions. Instagram and YouTube let students see how you teach before they enquire, and Meta lead ads target parents and students by area and age. For Sougato Edutorial, our mix of Meta Ads, social media and video tripled student enquiries.",
@@ -494,5 +501,7 @@ export const industries = [
     services: ["videography-reels-shoots", "video-editing", "graphic-design", "social-media-marketing", "meta-ads", "seo-geo-aeo"],
   },
 ];
+
+export const industries = [...clientIndustries, ...moreIndustries, ...moreIndustries2];
 
 export const getIndustry = (slug) => industries.find((i) => i.slug === slug);

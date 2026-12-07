@@ -33,7 +33,7 @@ export default function AreasPage() {
             name: TITLE,
             description: DESCRIPTION,
             about: { "@id": ORG_ID },
-            mentions: areas.flatMap((a) => a.places.map((p) => ({ "@type": "Place", name: `${p}, Kolkata` }))),
+            mentions: areas.flatMap((a) => a.places.map((p) => ({ "@type": "Place", name: `${p}, ${a.region || "Kolkata"}` }))),
           },
           breadcrumbSchema(crumbs)
         )}
@@ -68,6 +68,13 @@ export default function AreasPage() {
                 <strong>Covers:</strong> {a.places.join(", ")}.
               </p>
               <p className={styles.text}>{a.text}</p>
+              {a.page && (
+                <p className={styles.text}>
+                  <Link href={a.page} className={styles.inlineLink}>
+                    {a.pageLabel} →
+                  </Link>
+                </p>
+              )}
               <ul className={styles.pills} style={{ marginTop: 16 }} aria-label={`Popular services in ${a.name}`}>
                 {a.services.map((slug) => (
                   <li key={slug}>

@@ -129,6 +129,7 @@ section.container {
 /* Sections */
 .section {
   margin: 0 0 72px;
+  scroll-margin-top: 100px; /* links to a section stop below the fixed menu */
 }
 
 .h2 {

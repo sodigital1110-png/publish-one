@@ -4,20 +4,40 @@ import { SectionFooter } from "../Main/SectionFooter";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { FaqList } from "./FaqList";
 import { ContactCta } from "./ContactCta";
+import { ReelGallery } from "./ReelGallery";
 import { agencyPages, getAgencyPage } from "../lib/agencyPages";
 import { getCaseStudy } from "../lib/caseStudies";
+import { videos } from "../lib/videos";
+import { responsiveImage, imageSize } from "../lib/images";
 import { headlinePrices, inr, freeAudit } from "../lib/pricing";
 import { site, absoluteUrl, serviceArea } from "../lib/site";
 import { CONTENT_UPDATED, longDate } from "../lib/updated";
 import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID } from "../lib/seo";
 
-// Shared layout for the "… digital marketing agency in Kolkata" landing pages (app/lib/agencyPages.js).
+// Shared layout for the landing pages at the root of the site: "… digital marketing agency in Kolkata" (app/lib/agencyPages.js)
+// and the price, local and Bengali/Hindi pages (app/lib/gapPages.js).
 // Server-rendered, no client JavaScript.
 
 export function agencyMetadata(slug) {
   const p = getAgencyPage(slug);
-  return pageMetadata({ title: p.metaTitle, description: p.metaDescription, path: `/${p.slug}` });
+  return pageMetadata({ title: p.metaTitle, description: p.metaDescription, path: `/${p.slug}`, lang: p.lang });
 }
+
+// Interface words, replaced page by page for Bengali and Hindi (`ui` in app/lib/gapPages.js).
+const UI = {
+  home: "Home",
+  by: "SO Digital team",
+  updated: "Updated",
+  reply: "Reply time",
+  replyValue: "Within 24 hours",
+  free: "Free with every enquiry",
+  freeValue: freeAudit.short.replace(/ with every enquiry$/, ""),
+  call: "Call or WhatsApp",
+  startsAt: "Starts at",
+  faq: "Frequently asked questions",
+  more: "More about how we work",
+  swipe: "Swipe sideways to see more →",
+};
 
 function CaseCards({ slugs }) {
   const cases = slugs.map(getCaseStudy).filter(Boolean);
@@ -35,7 +55,7 @@ function CaseCards({ slugs }) {
   );
 }
 
-function Section({ sec }) {
+function Section({ sec, ui }) {
   return (
     <section id={sec.id} className={styles.section} aria-labelledby={`${sec.id}-h`}>
       <h2 id={`${sec.id}-h`} className={styles.h2}>{sec.h2}</h2>
@@ -44,6 +64,14 @@ function Section({ sec }) {
           {t}
         </p>
       ))}
+      {sec.image && (
+        <>
+          <figure className={styles.heroImage} style={{ margin: "20px 0 0", maxWidth: sec.image.width, aspectRatio: `${sec.image.width} / ${sec.image.height}` }}>
+            <img src={sec.image.src} alt={sec.image.alt} width={sec.image.width} height={sec.image.height} loading="lazy" decoding="async" />
+          </figure>
+          {sec.image.caption && <p className={styles.meta} style={{ margin: "10px 0 20px" }}>{sec.image.caption}</p>}
+        </>
+      )}
       {sec.list && (
         <ul className={styles.checkList}>
           {sec.list.map((li) => (
@@ -67,7 +95,7 @@ function Section({ sec }) {
       )}
       {sec.table && (
         <>
-          <p className={styles.tableHint} aria-hidden="true">Swipe sideways to see more →</p>
+          <p className={styles.tableHint} aria-hidden="true">{ui.swipe}</p>
           <div className={styles.tableWrap}>
             <table className={styles.table}>
               <thead>
@@ -147,11 +175,20 @@ function Section({ sec }) {
 export function AgencyLanding({ slug }) {
   const p = getAgencyPage(slug);
   const path = `/${p.slug}`;
+  const ui = { ...UI, ...p.ui };
+  const translated = Boolean(p.lang);
+  const updated = translated && p.lang === "bn"
+    ? new Date(`${CONTENT_UPDATED}T00:00:00Z`).toLocaleDateString("bn-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+    : longDate(CONTENT_UPDATED);
   const crumbs = [
-    { name: "Home", path: "/" },
+    { name: ui.home, path: "/" },
+    ...(p.places ? [{ name: "Areas we serve", path: "/areas-we-serve" }] : []),
     { name: p.name, path },
   ];
-  const related = p.related.map(getAgencyPage).filter(Boolean);
+  const related = (p.related || []).map(getAgencyPage).filter(Boolean);
+  const reels = (p.reels || []).map((s) => videos.find((v) => v.slug === s)).filter(Boolean);
+  const places = p.places?.map((name) => ({ "@type": "Place", name: `${name}, West Bengal` }));
+  const area = places || (p.service?.area === "india" ? { "@type": "Country", name: "India" } : serviceArea);
 
   return (
     <>
@@ -166,38 +203,85 @@ export function AgencyLanding({ slug }) {
             dateModified: CONTENT_UPDATED,
             about: { "@id": ORG_ID },
             mainEntity: { "@id": ORG_ID },
-            areaServed: serviceArea,
+            inLanguage: p.lang || site.language,
+            areaServed: area,
+          },
+          p.service && {
+            "@type": "Service",
+            "@id": `${absoluteUrl(path)}#service`,
+            name: p.service.name,
+            serviceType: p.service.name,
+            description: p.metaDescription,
+            url: absoluteUrl(path),
+            provider: { "@id": ORG_ID },
+            areaServed: area,
+            offers: p.service.price
+              ? {
+                  "@type": "Offer",
+                  url: absoluteUrl(path),
+                  priceCurrency: "INR",
+                  price: p.service.price,
+                  priceSpecification: { "@type": "PriceSpecification", minPrice: p.service.price, priceCurrency: "INR" },
+                  availability: "https://schema.org/InStock",
+                }
+              : undefined,
           },
           breadcrumbSchema(crumbs)
         )}
       />
-      <main id="main-content" className={styles.page}>
+      <main id="main-content" className={styles.page} lang={p.lang}>
         <article className={styles.container}>
           <Breadcrumbs items={crumbs} />
-          <p className={styles.eyebrow}>Digital marketing agency in {site.address.locality}</p>
+          <p className={styles.eyebrow}>{p.eyebrow || `Digital marketing agency in ${site.address.locality}`}</p>
           <h1 className={styles.title}>{p.h1}</h1>
           <p className={styles.lead}>{p.lead}</p>
+          {p.priceTag && (
+            <p className={styles.priceTag}>
+              <span>{ui.startsAt}</span> <strong>{inr(p.priceTag.price)}</strong> <span>{p.priceTag.unit}</span>
+            </p>
+          )}
           <p className={styles.meta}>
-            By the <Link href="/about">SO Digital team</Link>, {site.address.locality} · Updated{" "}
-            <time dateTime={CONTENT_UPDATED}>{longDate(CONTENT_UPDATED)}</time>
+            {translated ? "" : "By the "}
+            <Link href="/about">{ui.by}</Link>{translated ? "" : `, ${site.address.locality}`} · {ui.updated}{" "}
+            <time dateTime={CONTENT_UPDATED}>{updated}</time>
           </p>
 
           <dl className={styles.glance}>
             <div>
-              <dt>Reply time</dt>
-              <dd>Within 24 hours</dd>
+              <dt>{ui.reply}</dt>
+              <dd>{ui.replyValue}</dd>
             </div>
+            {!p.noAudit && (
+              <div>
+                <dt>{ui.free}</dt>
+                <dd>{ui.freeValue}</dd>
+              </div>
+            )}
+            {p.places && (
+              <div>
+                <dt>Office</dt>
+                <dd>{site.address.streetLines[1].split(", ").pop()}, {site.address.locality} {site.address.postalCode}</dd>
+              </div>
+            )}
             <div>
-              <dt>Free with every enquiry</dt>
-              <dd>{freeAudit.short.replace(/ with every enquiry$/, "")}</dd>
-            </div>
-            <div>
-              <dt>Call or WhatsApp</dt>
+              <dt>{ui.call}</dt>
               <dd>
                 <a href={`tel:${site.phone}`}>{site.phoneDisplay}</a>
               </dd>
             </div>
           </dl>
+
+          {p.image && (
+            <div className={styles.heroImage}>
+              <img
+                {...responsiveImage(p.image, "(max-width: 960px) 100vw, 1036px")}
+                {...imageSize(p.image)}
+                alt={p.imageAlt}
+                fetchPriority="high"
+                decoding="async"
+              />
+            </div>
+          )}
 
           {p.showPrices && (
             <section id="prices" className={styles.section} aria-labelledby="prices-h">
@@ -238,17 +322,30 @@ export function AgencyLanding({ slug }) {
           )}
 
           {p.sections.map((sec) => (
-            <Section key={sec.id} sec={sec} />
+            <Section key={sec.id} sec={sec} ui={ui} />
           ))}
 
+          {reels.length > 0 && (
+            <section className={styles.section} aria-labelledby="reels">
+              <h2 id="reels" className={styles.h2}>{p.reelsTitle}</h2>
+              <p className={styles.text} style={{ marginBottom: 24 }}>Real work by SO Digital. Tap the speaker on a video to hear it.</p>
+              <ReelGallery videos={reels} label={p.reelsTitle} columns={4} />
+            </section>
+          )}
+
           <section className={styles.section} aria-labelledby="faq">
-            <h2 id="faq" className={styles.h2}>Frequently asked questions</h2>
+            <h2 id="faq" className={styles.h2}>{ui.faq}</h2>
             <FaqList faqs={p.faqs} />
           </section>
 
           <section className={styles.section} aria-labelledby="more">
-            <h2 id="more" className={styles.h2}>More about how we work</h2>
+            <h2 id="more" className={styles.h2}>{p.moreLinks && !p.ui ? "Related pages" : ui.more}</h2>
             <ul className={styles.pills}>
+              {(p.moreLinks || []).map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href}>{l.label}</Link>
+                </li>
+              ))}
               {related.map((r) => (
                 <li key={r.slug}>
                   <Link href={`/${r.slug}`}>{r.metaTitle}</Link>
@@ -257,16 +354,26 @@ export function AgencyLanding({ slug }) {
               <li>
                 <Link href="/">Digital marketing agency in Kolkata</Link>
               </li>
-              <li>
-                <Link href="/works">All case studies</Link>
-              </li>
-              <li>
-                <Link href="/services">All services</Link>
-              </li>
+              {!p.moreLinks && (
+                <li>
+                  <Link href="/works">All case studies</Link>
+                </li>
+              )}
+              {!translated && (
+                <li>
+                  <Link href="/services">All services</Link>
+                </li>
+              )}
             </ul>
           </section>
 
-          <ContactCta title="Talk to SO Digital about your goals" />
+          <ContactCta
+            title={p.ctaTitle || "Talk to SO Digital about your goals"}
+            text={ui.ctaText || p.ctaText}
+            button={ui.ctaButton}
+            call={ui.ctaCall}
+            audit={!translated && !p.noAudit}
+          />
         </article>
       </main>
       <SectionFooter />

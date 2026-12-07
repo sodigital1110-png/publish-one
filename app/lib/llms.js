@@ -49,7 +49,7 @@ export function llmsTxt() {
     "",
     ...industries.map((i) => `- [${i.name}](${url(`/industries/${i.slug}`)}): ${i.intro.split(/(?<=\.)\s/)[0]}`),
     "",
-    "## How we work",
+    "## How we work, prices and local pages",
     "",
     ...agencyPages.map((p) => `- [${p.metaTitle}](${url(`/${p.slug}`)}): ${p.metaDescription}`),
     "",

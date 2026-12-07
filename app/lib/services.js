@@ -3,6 +3,9 @@ import { growthContent } from "./servicesGrowth";
 import { keywordAdditions } from "./servicesKeywords";
 import { keywordAdditions2 } from "./servicesKeywords2";
 import { keywordAdditions3 } from "./servicesKeywords3";
+import { keywordAdditions4 } from "./servicesKeywords4";
+import { personalBranding } from "./servicesPersonalBranding";
+import { outreachServices } from "./servicesOutreach";
 import { moreContent } from "./servicesMore";
 import { nearMeFaqs } from "./servicesNearMe";
 import { startingPrices, inr } from "./pricing";
@@ -206,6 +209,7 @@ const baseContent = [
         paras: [
           "Instagram Reels, YouTube Shorts and short ads live or die in the first two seconds. We cut for the hook, add captions in English, Bengali or Hindi, sync to music, and export in the right format for each platform. Reel edits start at just ₹299.",
         ],
+        links: [{ href: "/reel-editing-price", label: "Reel editing price list" }],
       },
       {
         id: "youtube-editing",
@@ -1128,7 +1132,7 @@ const baseContent = [
   },
 ];
 
-const content = [...baseContent, ...growthContent, ...moreContent];
+const content = [...baseContent, ...growthContent, ...moreContent, personalBranding, ...outreachServices];
 
 // Asked by Kolkata buyers on every service; added to each page's FAQ.
 const bengaliFaq = {
@@ -1143,14 +1147,15 @@ export const services = serviceIndex.map(({ slug, name }) => {
   const extra = keywordAdditions[slug] || {};
   const extra2 = keywordAdditions2[slug] || {};
   const extra3 = keywordAdditions3[slug] || {};
+  const extra4 = keywordAdditions4[slug] || {};
   return {
     ...page,
     slug,
     name,
     group: serviceIndex.find((x) => x.slug === slug).group,
-    sections: [...(page.sections || []), ...(extra.sections || []), ...(extra2.sections || []), ...(extra3.sections || [])],
+    sections: [...(page.sections || []), ...(extra.sections || []), ...(extra2.sections || []), ...(extra3.sections || []), ...(extra4.sections || [])],
     relatedCaseStudies: extra3.relatedCaseStudies || page.relatedCaseStudies,
-    faqs: [...page.faqs, ...(extra.faqs || []), ...(extra2.faqs || []), ...(extra3.faqs || []), ...(nearMeFaqs[slug] ? [nearMeFaqs[slug]] : []), bengaliFaq],
+    faqs: [...page.faqs, ...(extra.faqs || []), ...(extra2.faqs || []), ...(extra3.faqs || []), ...(extra4.faqs || []), ...(nearMeFaqs[slug] ? [nearMeFaqs[slug]] : []), bengaliFaq],
   };
 });
 

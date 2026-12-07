@@ -20,6 +20,11 @@ export const keywordAdditions = {
           "Websites for doctors, clinics, coaching centres, shops, restaurants and service businesses",
           "Domain, hosting and business email set up for you (quoted separately)",
         ],
+        links: [
+          { href: "/website-under-5000", label: "Website under ₹5,000: what you get" },
+          { href: "/bn/website-toiri-khoroch", label: "ওয়েবসাইট তৈরি করতে কত টাকা লাগে?" },
+          { href: "/website-banane-ka-kharcha", label: "Website banane ka kharcha" },
+        ],
       },
       {
         id: "freelancer-vs-company",
@@ -100,6 +105,7 @@ export const keywordAdditions = {
           "School and coaching management: admissions, batches, attendance and fee reminders",
           "Customer and staff portals, dashboards and admin panels for your existing website or app",
         ],
+        links: [{ href: "/services/crm-software", label: "CRM software company in Kolkata" }],
       },
     ],
     faqs: [
@@ -437,6 +443,7 @@ export const keywordAdditions = {
           "Visiting card and stationery design",
           "Flex banner, hoarding and standee design",
         ],
+        links: [{ href: "/brochure-design-kolkata", label: "Brochure and catalogue design in Kolkata" }],
       },
     ],
     faqs: [

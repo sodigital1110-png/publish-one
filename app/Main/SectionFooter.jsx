@@ -20,6 +20,35 @@ const companyLinks = [
   { href: "/contact", label: "Contact" },
 ];
 
+// Pages people search for by profession, price or place, so every page on the site links to them.
+const popularLinks = [
+  { href: "/website-under-5000", label: "Website under ₹5,000" },
+  { href: "/reel-editing-price", label: "Reel editing price" },
+  { href: "/social-media-handling-charges", label: "Page management" },
+  { href: "/facebook-instagram-boosting-price", label: "Boosting price" },
+  { href: "/reel-shoot-kolkata", label: "Reel shoot" },
+  { href: "/videographer-kolkata", label: "Videographer" },
+  { href: "/brochure-design-kolkata", label: "Brochure design" },
+  { href: "/industries/doctors-clinics", label: "Doctors" },
+  { href: "/industries/teachers-tutors", label: "Teachers" },
+  { href: "/industries/gyms-fitness", label: "Gyms" },
+  { href: "/industries/yoga-dance-music-classes", label: "Yoga & dance" },
+  { href: "/industries/local-shops", label: "Local shops" },
+  { href: "/industries/restaurants-cafes", label: "Restaurants" },
+  { href: "/industries/salons-makeup-artists", label: "Salons" },
+  { href: "/industries/interior-designers-architects", label: "Interior designers" },
+  { href: "/industries/real-estate", label: "Real estate" },
+  { href: "/industries/ticket-booking-agents", label: "Ticket counters" },
+  { href: "/industries/saas-startups", label: "SaaS & startups" },
+  { href: "/industries/plant-nurseries", label: "Plant nurseries" },
+  { href: "/industries/manufacturing-plants", label: "Factories" },
+  { href: "/industries/influencers-creators", label: "Influencers" },
+  { href: "/digital-marketing-agency-salt-lake", label: "Salt Lake" },
+  { href: "/digital-marketing-agency-new-town-rajarhat", label: "New Town" },
+  { href: "/digital-marketing-agency-dum-dum", label: "Dum Dum" },
+  { href: "/digital-marketing-agency-barasat", label: "Barasat" },
+];
+
 // Every service page, straight from app/lib/services.js, so new services appear here automatically.
 const serviceLinks = services.map((s) => ({ href: `/services/${s.slug}`, label: s.name }));
 
@@ -91,7 +120,7 @@ export const SectionFooter = () => {
           </nav>
           <nav className="footer-content-right-column reveal" ref={topRef3} aria-label="Services">
             <h2 className="description white">Services</h2>
-            <div className="footer-column-contents">
+            <div className="footer-column-contents footer-services">
               {serviceLinks.map((l) => (
                 <div className="footer-column-contents-item" key={l.href}>
                   <Link href={l.href} className="description grey hover-text-grey link-reset">{l.label}</Link>
@@ -101,6 +130,12 @@ export const SectionFooter = () => {
           </nav>
         </div>
       </div>
+      <nav className="footer-popular" aria-label="Popular pages">
+        <span className="small-description white">Popular</span>
+        {popularLinks.map((l) => (
+          <Link key={l.href} href={l.href} className="small-description grey" prefetch={false}>{l.label}</Link>
+        ))}
+      </nav>
       <div className="footer-divider reveal" ref={centerRef1} />
       <div className="footer-content-bottom">
         <div className="footer-meta reveal" ref={bottomRef1}>

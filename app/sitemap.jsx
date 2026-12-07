@@ -11,7 +11,10 @@ import { CONTENT_UPDATED } from "./lib/updated";
 export default function sitemap() {
   const page = (path, priority, changeFrequency = "monthly", lastModified = CONTENT_UPDATED, extra = {}) => {
     const url = path === "/" ? `${SITE_URL}/` : `${SITE_URL}${path}`;
-    return { url, lastModified, changeFrequency, priority, alternates: { languages: { "en-IN": url, "x-default": url } }, ...extra };
+    const { lang, ...rest } = extra;
+    // Pages in Bengali or Hindi have no English twin, so no hreflang.
+    const alternates = lang ? {} : { alternates: { languages: { "en-IN": url, "x-default": url } } };
+    return { url, lastModified, changeFrequency, priority, ...alternates, ...rest };
   };
   // Next.js writes these fields into the XML as they are, so escape the characters XML reserves.
   const xml = (t) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
@@ -35,7 +38,7 @@ export default function sitemap() {
     page("/videos", 0.8),
     ...videos.map((v) => page(v.watchPath, 0.6, "yearly", v.uploadDate, { videos: [videoEntry(v)] })),
     ...caseStudies.map((c) => page(`/works/${c.slug}`, 0.7)),
-    ...agencyPages.map((p) => page(`/${p.slug}`, 0.8)),
+    ...agencyPages.map((p) => page(`/${p.slug}`, 0.8, "monthly", CONTENT_UPDATED, { lang: p.lang })),
     page("/about", 0.7),
     page("/contact", 0.7),
     page("/pricing", 0.8),

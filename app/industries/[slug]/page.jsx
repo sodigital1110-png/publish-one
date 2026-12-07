@@ -84,6 +84,10 @@ export default async function IndustryPage({ params }) {
           <p className={styles.meta}>
             By the <Link href="/about">SO Digital team</Link>, {site.address.locality} · Updated <time dateTime={CONTENT_UPDATED}>{longDate(CONTENT_UPDATED)}</time>
           </p>
+          <div className={styles.ctaRow} style={{ margin: "0 0 36px" }}>
+            <Link href="/contact" className={styles.button}>Get a free quote</Link>
+            <a href={`tel:${site.phone}`} className={styles.buttonGhost}>Call {site.phoneDisplay}</a>
+          </div>
 
           {industry.image && (
             <div className={styles.heroImage}>
@@ -137,6 +141,75 @@ export default async function IndustryPage({ params }) {
                   );
                 })}
               </div>
+            </section>
+          )}
+
+          {/* Extra sections (app/lib/industriesMore.js): personal branding, what people search, seasonal plans... */}
+          {(industry.sections || []).map((sec) => (
+            <section key={sec.id} id={sec.id} className={styles.section} aria-labelledby={`${sec.id}-h`}>
+              <h2 id={`${sec.id}-h`} className={styles.h2}>{sec.h2}</h2>
+              {(sec.paras || []).map((t, i) => (
+                <p key={i} className={styles.text}>{t}</p>
+              ))}
+              {sec.list && (
+                <ul className={styles.checkList}>
+                  {sec.list.map((li) => (
+                    <li key={li}>{li}</li>
+                  ))}
+                </ul>
+              )}
+              {sec.table && (
+                <>
+                  <p className={styles.tableHint} aria-hidden="true">Swipe sideways to see more →</p>
+                  <div className={styles.tableWrap}>
+                    <table className={styles.table}>
+                      <thead>
+                        <tr>
+                          {sec.table.columns.map((c) => (
+                            <th key={c} scope="col">{c}</th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {sec.table.rows.map((row) => (
+                          <tr key={row[0]}>
+                            <th scope="row">{row[0]}</th>
+                            {row.slice(1).map((cell, i) => (
+                              <td key={i}>{cell}</td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                </>
+              )}
+              {sec.links && (
+                <ul className={styles.pills} style={{ marginTop: 16 }}>
+                  {sec.links.map((l) => (
+                    <li key={l.href}>
+                      <Link href={l.href}>{l.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </section>
+          ))}
+
+          {industry.work && (
+            <section className={styles.section} aria-labelledby="work">
+              <h2 id="work" className={styles.h2}>Work you can look at</h2>
+              <p className={styles.text}>{industry.work.text}</p>
+              <p className={styles.text} style={{ marginTop: 16 }}>
+                {industry.work.cases.map(getCaseStudy).filter(Boolean).map((c, i) => (
+                  <span key={c.slug}>
+                    {i > 0 && " · "}
+                    <Link href={`/works/${c.slug}`} className={styles.inlineLink}>
+                      Read the {c.client} case study
+                    </Link>
+                  </span>
+                ))}
+              </p>
             </section>
           )}
 

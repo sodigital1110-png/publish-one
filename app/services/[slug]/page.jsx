@@ -420,7 +420,7 @@ export default async function ServicePage({ params }) {
               <ul className={styles.pills}>
                 {areas.map((a) => (
                   <li key={a.id}>
-                    <Link href={`/areas-we-serve#${a.id}`}>{a.name}</Link>
+                    <Link href={a.page || `/areas-we-serve#${a.id}`}>{a.name}</Link>
                   </li>
                 ))}
               </ul>

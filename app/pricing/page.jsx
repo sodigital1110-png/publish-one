@@ -37,6 +37,10 @@ const faqs = [
     a: "SEO plans start at ₹1,999 a month for a starter plan, and every plan begins with a free SEO audit report.",
   },
   {
+    q: "What are digital marketing charges per month in Kolkata?",
+    a: "It depends on what you need done each month. With SO Digital, SEO starts at ₹1,999 a month, post and banner designs at ₹199 each and reel edits at ₹299 each, so a small business can begin with any one of them. Social media handling and ads management are quoted within 24 hours, and the ad budget itself is paid to Google or Meta.",
+  },
+  {
     q: "Why do some services say 'custom quote'?",
     a: "Services such as ad management, app development, custom software and shoots depend heavily on scope, so we quote them individually within 24 hours, at the most affordable price we can offer for that scope.",
   },
@@ -111,6 +115,30 @@ export default function PricingPage() {
               Comparing agencies on price? Read{" "}
               <Link href="/affordable-digital-marketing-company-kolkata" className={styles.inlineLink}>
                 what to check before hiring an affordable digital marketing company in Kolkata
+              </Link>
+              . Or see each price explained:{" "}
+              <Link href="/website-under-5000" className={styles.inlineLink}>
+                a website under ₹5,000
+              </Link>
+              ,{" "}
+              <Link href="/reel-editing-price" className={styles.inlineLink}>
+                reel and video editing prices
+              </Link>
+              ,{" "}
+              <Link href="/social-media-handling-charges" className={styles.inlineLink}>
+                page handling charges
+              </Link>
+              ,{" "}
+              <Link href="/facebook-instagram-boosting-price" className={styles.inlineLink}>
+                boosting prices
+              </Link>
+              ,{" "}
+              <Link href="/reel-shoot-kolkata" className={styles.inlineLink}>
+                reel shoots
+              </Link>{" "}
+              and{" "}
+              <Link href="/brochure-design-kolkata" className={styles.inlineLink}>
+                brochure design
               </Link>
               .
             </p>

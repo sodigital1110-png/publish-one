@@ -315,6 +315,10 @@ export const homepageReels = videosFor([
 ]);
 const extraRules = {
   "ecommerce-website-development": (v) => v.caseStudy === "blue-gen",
+  // Founder- and teacher-led reels: one person, speaking to camera, building trust in their own name.
+  "personal-branding": (v) => ["carbonex-founder-reel", "sougato-edutorial-teaching-reel", "sougato-edutorial-board-exam-reel", "sougato-edutorial-10-ka-dum-reel"].includes(v.slug),
+  // Presenter and customer videos: the style an influencer or UGC campaign uses.
+  "influencer-marketing": (v) => ["blue-gen-presenter-ad", "carbonex-explainer-reel", "sougato-edutorial-parent-testimonial", "carbonex-founder-reel"].includes(v.slug),
   "lead-generation": (v) => v.services?.includes("meta-ads") && ["sc-solar", "sougato-edutorial", "blue-gen"].includes(v.caseStudy),
 };
 export const videosForService = (slug) => videos.filter((v) => v.services?.includes(slug) || extraRules[slug]?.(v));
