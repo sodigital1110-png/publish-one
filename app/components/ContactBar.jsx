@@ -1,17 +1,10 @@
-"use client";
 import styles from "./contactBar.module.css";
 import { site } from "../lib/site";
 
 // Always-visible Call and WhatsApp buttons on every page, in frosted glass: a floating dock along the bottom of the
 // screen on phones and tablets and a small card in the bottom-right corner on laptops and desktops. They stay put while the visitor scrolls (the mobile
-// menu and image viewers open on top of them). Clicks are sent to Google Analytics as "contact_click" events.
+// menu and image viewers open on top of them). Clicks are sent to Google Analytics by the script in app/layout.jsx.
 const WHATSAPP_TEXT = "Hi SO Digital, I found you on so-digital.in and I'd like to know more about your services.";
-
-function track(method) {
-  try {
-    window.gtag?.("event", "contact_click", { method, page_path: window.location.pathname });
-  } catch (e) {}
-}
 
 function WhatsAppIcon() {
   return (
@@ -42,14 +35,14 @@ export function ContactBar() {
     {/* Phones and tablets: empty space at the very end of the page, the height of the dock, so the dock never covers the footer */}
     <div className={styles.spacer} aria-hidden="true" />
     <aside className={styles.bar} aria-label="Contact SO Digital">
-      <a href={whatsappUrl} target="_blank" rel="noopener" className={`${styles.btn} ${styles.whatsapp}`} onClick={() => track("whatsapp")}>
+      <a href={whatsappUrl} target="_blank" rel="noopener" className={`${styles.btn} ${styles.whatsapp}`}>
         <span className={styles.icon}>
           <WhatsAppIcon />
         </span>
         <span className={styles.short}>WhatsApp</span>
         <span className={styles.long}>Chat on WhatsApp</span>
       </a>
-      <a href={`tel:${site.phone}`} className={`${styles.btn} ${styles.call}`} onClick={() => track("call")}>
+      <a href={`tel:${site.phone}`} className={`${styles.btn} ${styles.call}`}>
         <span className={styles.icon}>
           <PhoneIcon />
         </span>

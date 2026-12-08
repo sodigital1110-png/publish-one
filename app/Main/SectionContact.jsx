@@ -59,6 +59,8 @@ export const SectionContact = ({
         })
       });
       if (response.ok) {
+        // A lead in Google Analytics. Only the page is sent, never what the visitor wrote (see the privacy policy).
+        window.gtag?.("event", "generate_lead", { page_path: window.location.pathname });
         gsap.to(formRef.current, { opacity: 0, y: -20, duration: 0.4, onComplete: () => setSubmitted(true) });
       } else {
         console.error('Form submission failed');

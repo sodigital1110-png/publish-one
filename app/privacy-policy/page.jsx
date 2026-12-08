@@ -22,7 +22,7 @@ export default function PrivacyPolicyPage() {
             "When you send an enquiry through our contact form: your name, email address, phone or WhatsApp number (optional), the service you're interested in, your website address (optional) and your message.",
             "When you email, call or WhatsApp us: whatever you choose to share in that conversation.",
             "When you visit the site: our hosting and security providers (Google Cloud and Cloudflare) process standard technical information such as your IP address, browser type and the pages requested, so the site can be delivered and protected from abuse.",
-            "When you visit the site: Google Analytics records how the site is used, such as the pages you view, how long you stay, your device and browser, your approximate location (city or country) and how you found us. It uses cookies to tell a new visit from a returning one. We see this as totals and trends, not as information about you personally.",
+            "When you visit the site: Google Analytics records how the site is used, such as the pages you view, how long you stay, whether you tap our call, WhatsApp or email links or send an enquiry (but not what you write), your device and browser, your approximate location (city or country) and how you found us. It uses cookies to tell a new visit from a returning one. We see this as totals and trends, not as information about you personally.",
           ],
         },
         {

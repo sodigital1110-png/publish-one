@@ -61,6 +61,19 @@ export const viewport = {
 // The privacy policy (app/privacy-policy/page.jsx) describes it; update both together.
 const GOOGLE_TAG_ID = "GTM-WWC3BRX8";
 
+// - Runs only on the live domain and never in automated browsers, so our own tests don't count as visitors.
+// - A page Chrome prerenders (speculation rules, below) is counted only once the visitor actually opens it.
+// - Every tap on a call, WhatsApp or email link, anywhere on the site, is sent as "contact_click", which is a key event
+//   (a lead) in Google Analytics. The enquiry form sends "generate_lead" (app/Main/SectionContact.jsx).
+const GOOGLE_TAG_SCRIPT = `(function(){
+if(location.hostname!=='${new URL(SITE_URL).hostname}'||navigator.webdriver)return;
+var done=false;
+function load(){if(done)return;done=true;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}';document.head.appendChild(s);}
+function start(){['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});if(document.readyState==='complete'){setTimeout(load,3500);}else{addEventListener('load',function(){setTimeout(load,3500);});}}
+if(document.prerendering){document.addEventListener('prerenderingchange',start,{once:true});}else{start();}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var m=a.protocol==='tel:'?'call':a.protocol==='mailto:'?'email':a.hostname==='wa.me'?'whatsapp':'';if(!m)return;load();window.gtag('event','contact_click',{method:m,page_path:location.pathname});},true);
+})();`;
+
 export default function RootLayout({ children }) {
   return (
     // suppressHydrationWarning: the inline script below may add a class to <html> before React hydrates.
@@ -77,12 +90,13 @@ export default function RootLayout({ children }) {
         {/* Fonts used above the fold: start downloading them before the CSS asks for them */}
         <link rel="preload" href="/fonts/inter-700.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href="/fonts/causten-regular.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-        {/* Chrome/Edge: start loading a page when a visitor hovers or presses on its link, so it opens instantly. */}
+        {/* Chrome/Edge: start loading a page when a visitor hovers or presses on its link, so it opens instantly.
+            Matched by selector, not by an href pattern: Google read the pattern "/*" as a link and reported it as a 404. */}
         <script
           type="speculationrules"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
-              prerender: [{ source: "document", where: { href_matches: "/*" }, eagerness: "moderate" }],
+              prerender: [{ source: "document", where: { selector_matches: "a[href^='/']" }, eagerness: "moderate" }],
             }),
           }}
         />
@@ -105,7 +119,7 @@ export default function RootLayout({ children }) {
             whichever comes first: analytics never competes with the page loading (it cost ~200 ms of main-thread
             time on phones), and almost every real visit is still counted. */}
         <Script id="google-tag" strategy="afterInteractive">
-          {`(function(){var done=false;function load(){if(done)return;done=true;window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}';document.head.appendChild(s);}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,load,{once:true,passive:true});});if(document.readyState==='complete'){setTimeout(load,3500);}else{addEventListener('load',function(){setTimeout(load,3500);});}})();`}
+          {GOOGLE_TAG_SCRIPT}
         </Script>
       </body>
     </html>
