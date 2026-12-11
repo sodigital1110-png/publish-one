@@ -18,7 +18,6 @@ bun.lock
 *.tsbuildinfo
 *.log
 .DS_Store
-public/assets/aistudio
 unused-assets
 seo-audit
 test-mail.mjs
