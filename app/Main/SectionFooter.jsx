@@ -154,9 +154,11 @@ export const SectionFooter = () => {
           <a href={site.socials.linkedin} target="_blank" rel="noopener noreferrer" aria-label="SO Digital on LinkedIn" style={{ display: 'flex', alignItems: 'center' }}>
             <Linkedin strokeWidth={1.25} className="footer-socials-icon" aria-hidden="true" />
           </a>
-          <a href={site.socials.facebook} target="_blank" rel="noopener noreferrer" aria-label="SO Digital on Facebook" style={{ display: 'flex', alignItems: 'center' }}>
-            <Facebook strokeWidth={1.25} className="footer-socials-icon" aria-hidden="true" />
-          </a>
+          {site.socials.facebook && (
+            <a href={site.socials.facebook} target="_blank" rel="noopener noreferrer" aria-label="SO Digital on Facebook" style={{ display: 'flex', alignItems: 'center' }}>
+              <Facebook strokeWidth={1.25} className="footer-socials-icon" aria-hidden="true" />
+            </a>
+          )}
         </div>
       </div>
     </footer>

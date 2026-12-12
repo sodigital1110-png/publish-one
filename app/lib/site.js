@@ -26,7 +26,7 @@ export const site = {
   socials: {
     instagram: "https://www.instagram.com/so.digitall/",
     linkedin: "https://www.linkedin.com/company/so-digitall/",
-    facebook: "https://www.facebook.com/iti890",
+    facebook: "https://www.facebook.com/soodigitalll",
   },
   /* founders: [
     {
