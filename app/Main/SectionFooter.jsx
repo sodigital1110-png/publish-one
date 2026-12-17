@@ -105,6 +105,8 @@ export const SectionFooter = () => {
             <a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener" className="link-reset hover-text-grey">WhatsApp</a>
             <br />
             <a href={`mailto:${site.email}`} className="link-reset hover-text-grey">{site.email}</a>
+            <br />
+            <a href={site.google.profile} target="_blank" rel="noopener noreferrer" className="link-reset hover-text-grey">Google Maps &amp; reviews ↗</a>
           </address>
         </div>
         <div className="footer-content-right reveal" ref={topRef2}>

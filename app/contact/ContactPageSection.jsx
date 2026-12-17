@@ -22,6 +22,7 @@ export const ContactPageSection = ({ children }) => {
   const contactItem5 = useRef()
   const contactItem6 = useRef()
   const contactItem7 = useRef()
+  const contactItem8 = useRef()
   const imageRef = useRef()
   const imageWrapperRef = useRef()
 
@@ -38,6 +39,7 @@ export const ContactPageSection = ({ children }) => {
       { el: contactItem5.current, delay: 0.8 },
       { el: contactItem6.current, delay: 0.9 },
       { el: contactItem7.current, delay: 1 },
+      { el: contactItem8.current, delay: 1.1 },
     ],
   }), [])
 
@@ -146,6 +148,10 @@ export const ContactPageSection = ({ children }) => {
                     <p className="description white" >{site.address.locality} {site.address.postalCode}, {site.address.region}, {site.address.countryName}</p>
                   </address>
                 </div>
+                <a href={site.google.profile} target="_blank" rel="noopener noreferrer" className="contact-content-item" style={{ textDecoration: 'none' }} ref={contactItem8} >
+                  <p className="small-description grey" >Google reviews</p>
+                  <p className="description white" >See SO Digital on Google Maps and read our reviews ↗</p>
+                </a>
               </div>
             </div>
             <div className="contact-content-right" ref={imageWrapperRef} >

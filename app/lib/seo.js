@@ -75,7 +75,8 @@ export function organizationSchema(services = []) {
     knowsLanguage: ["en-IN", "bn-IN", "hi-IN"],
     foundingLocation: { "@type": "City", name: "Kolkata", sameAs: "https://www.wikidata.org/wiki/Q1348" },
     // founder: site.founders.map((f) => ({ "@id": personId(f.id) })),
-    sameAs: Object.values(site.socials),
+    sameAs: [...Object.values(site.socials), `https://www.google.com/search?kgmid=${site.google.kgmid}`],
+    hasMap: site.google.profile,
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "sales",

@@ -28,6 +28,12 @@ export const site = {
     linkedin: "https://www.linkedin.com/company/so-digitall/",
     facebook: "https://www.facebook.com/soodigitalll",
   },
+  // Verified Google Business Profile (Maps listing and reviews). The share link opens the listing;
+  // the Knowledge Graph ID ties schema sameAs to that exact listing, not a same-named business.
+  google: {
+    profile: "https://share.google/EoqfSEuXfT3GQlVZT",
+    kgmid: "/g/11p2k84_y2",
+  },
   /* founders: [
     {
       id: "diganta-das",

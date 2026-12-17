@@ -25,6 +25,7 @@ function header() {
     `- Email: ${site.email}`,
     `- Website: ${SITE_URL}`,
     `- Social: ${Object.values(site.socials).join(", ")}`,
+    `- Google Business Profile (Maps listing and reviews): ${site.google.profile}`,
     "- Business type: digital marketing agency with an office in Krishnapur, Kolkata, serving clients across the city",
     `- Areas served: ${kolkataAreas.join(", ")}, and clients across India online`,
     `- Languages: ${site.languages.join(", ")}`,
