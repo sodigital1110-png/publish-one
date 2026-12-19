@@ -176,9 +176,9 @@ const baseContent = [
     slug: "video-editing",
     priceName: "video editing",
     name: "Video Editing",
-    metaTitle: "Video Editing Agency in Kolkata for Reels & Ads",
+    metaTitle: "Video Editor & Video Editing Services in Kolkata",
     metaDescription:
-      "Brand films, Instagram Reels, ad creatives and motion graphics edited by SO Digital in Kolkata. Scroll-stopping video built for social media and ads.",
+      "Looking for a video editor in Kolkata? SO Digital edits Reels, brand films, ad creatives and event videos for social media and ads. Reels editing from ₹299.",
     h1: "Video Editing Agency in Kolkata: Reels, YouTube, Ads and Event Films",
     summary: "Cinematic brand videos, reels, ads, and explainers that stop the scroll and tell your story.",
     intro:

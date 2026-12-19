@@ -150,7 +150,7 @@ export const ContactPageSection = ({ children }) => {
                 </div>
                 <a href={site.google.profile} target="_blank" rel="noopener noreferrer" className="contact-content-item" style={{ textDecoration: 'none' }} ref={contactItem8} >
                   <p className="small-description grey" >Google reviews</p>
-                  <p className="description white" >See SO Digital on Google Maps and read our reviews ↗</p>
+                  <p className="description white" >See SO Digital on Google Maps and read our 40+ reviews ↗</p>
                 </a>
               </div>
             </div>

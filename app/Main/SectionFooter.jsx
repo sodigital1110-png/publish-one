@@ -13,6 +13,7 @@ const companyLinks = [
   { href: "/industries", label: "Industries" },
   { href: "/areas-we-serve", label: "Areas We Serve" },
   { href: "/works", label: "Works" },
+  { href: "/reviews", label: "Reviews" },
   { href: "/videos", label: "Videos" },
   { href: "/pricing", label: "Pricing" },
   { href: "/free-seo-audit", label: "Free SEO Audit" },

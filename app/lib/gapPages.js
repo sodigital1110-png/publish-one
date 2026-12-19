@@ -809,7 +809,7 @@ export const gapPages = [
     eyebrow: "Brochure and catalogue design",
     metaTitle: "Brochure & Catalogue Design Company in Kolkata",
     metaDescription:
-      "Brochure and catalogue design in Kolkata: company profiles, product catalogues, leaflets and menu cards, print-ready or PDF for WhatsApp. Quote in 24 hours.",
+      "Brochure and catalogue design in Kolkata and Howrah: company profiles, product catalogues, leaflets and menu cards, print-ready or as a WhatsApp PDF. Quote in 24 hours.",
     h1: "Brochure and Catalogue Design Company in Kolkata",
     lead:
       "A good brochure answers a buyer's questions when you're not in the room. SO Digital designs brochures, product catalogues, company profiles, leaflets and menu cards for businesses in Kolkata: print-ready for your printer, and as a light PDF you can send on WhatsApp. Tell us the number of pages and we'll send a fixed price within 24 hours.",
@@ -852,10 +852,11 @@ export const gapPages = [
       },
       {
         id: "catalogue",
-        h2: "Catalogue design in Kolkata for manufacturers, wholesalers and shops",
+        h2: "Catalogue design in Kolkata and Howrah for manufacturers, wholesalers and shops",
         paras: [
           "Most catalogues today are opened on a phone, inside WhatsApp, by a dealer who wants a code and a price. So we design them for both: pages that print well, and a PDF small enough to send, with text big enough to read without zooming. Each product gets the same clean layout, with the code, size and price always in the same place, so a buyer can order without calling you to ask.",
           "If your range changes often, we set the catalogue up in sections, so you can update one part next season instead of paying for a whole new design.",
+          "We design product and corporate catalogues for manufacturers and wholesalers across Kolkata and Howrah, including Shibpur, Bally and Liluah. Drafts come to you on WhatsApp and email, so you don't need to visit us.",
         ],
       },
       {
@@ -905,6 +906,10 @@ export const gapPages = [
       {
         q: "Do you print brochures as well?",
         a: "We design them and give you print-ready files that any printer can use. Keeping design and printing separate lets you compare printing prices and reprint whenever you like.",
+      },
+      {
+        q: "Do you design catalogues for businesses in Howrah?",
+        a: "Yes. We design product and corporate catalogues for manufacturers and wholesalers in Howrah, Shibpur, Bally and Liluah, as well as across Kolkata. Drafts come to you on WhatsApp and email, and you get print-ready files for the printer of your choice.",
       },
       {
         q: "Can you make a digital catalogue for WhatsApp?",

@@ -7,6 +7,11 @@ import { startingPrices, inr } from "./pricing";
 //   "facebook page boost price", "instagram page promotion price", "instagram reel promotion price", "boost cost per day"
 //                                                                        → /facebook-instagram-boosting-price
 // Monthly totals are only our published single prices multiplied out. No Meta rates: they change and differ by account.
+//
+// /reviews (19 Dec 2026): Search Console showed "so digital kolkata reviews" (110 impressions in 3 months) answered by
+// unrelated pages, so prospects checking us found no reviews page. Quotes come only from app/lib/caseStudies.js, and the
+// review count is "40+", as the owner told us on 19 Dec 2026 (40 reviews); no star rating is stated. No Review or AggregateRating schema:
+// Google doesn't show stars for reviews a business publishes about itself.
 
 const post = startingPrices["graphic-design"].price;
 const reel = startingPrices["video-editing"].price;
@@ -273,5 +278,107 @@ export const gapPages2 = [
       { href: "/industries/local-shops", label: "Marketing for local shops" },
     ],
     ctaTitle: "Ask us what to boost first",
+  },
+
+  // ───────────── Client reviews ─────────────
+  {
+    slug: "reviews",
+    name: "Client reviews",
+    eyebrow: "Reviews and testimonials",
+    metaTitle: "Reviews: What Our Clients in Kolkata Say",
+    metaDescription:
+      "Read SO Digital reviews: 40+ on Google, plus what clients like Waggish Travels, Sougata Sir's Edutorial and Biswas Retail Group say, with the result behind each one.",
+    h1: "SO Digital Reviews from Our Clients",
+    lead:
+      "Checking us before you hire? Here is what our clients have said about working with SO Digital, word for word, with the result behind each review. You can also read our 40+ reviews on Google.",
+    sections: [
+      {
+        id: "google",
+        h2: "40+ reviews on Google",
+        paras: [
+          "SO Digital has 40+ reviews on Google (December 2026). Clients post them on our Google Business Profile themselves, so we can't write, edit or remove them. Open our listing on Google Maps to read every review, the newest first.",
+        ],
+        links: [{ href: site.google.profile, label: "Read our 40+ Google reviews ↗" }],
+      },
+      {
+        id: "waggish-travels",
+        h2: "Waggish Travels: brand identity and travel website",
+        quotes: [["waggish-travels", 0], ["waggish-travels", 1]],
+        results: [{ slug: "waggish-travels", value: "+65%", label: "Tour package enquiries in the first month" }],
+      },
+      {
+        id: "sougato-edutorial",
+        h2: "Sougata Sir's Edutorial: Meta Ads, SEO and video",
+        quotes: [["sougato-edutorial", 0], ["sougato-edutorial", 1]],
+        results: [
+          { slug: "sougato-edutorial", value: "4.8x", label: "Return on Meta Ads spend" },
+          { slug: "sougato-edutorial", value: "3x", label: "Student enquiries" },
+        ],
+      },
+      {
+        id: "biswas-retail-group",
+        h2: "Biswas Retail Group: Google Ads, video and social media",
+        quotes: [["biswas-retail-group", 0], ["biswas-retail-group", 1]],
+        results: [
+          { slug: "biswas-retail-group", value: "−40%", label: "Cost per lead on Google Ads" },
+          { slug: "biswas-retail-group", value: "2x", label: "Lead volume" },
+        ],
+      },
+      {
+        id: "kc-ghosh-associates",
+        h2: "K.C. Ghosh & Associates: branding and website",
+        quotes: [["kc-ghosh-associates", 0]],
+      },
+      {
+        id: "sui-dhaga",
+        h2: "Sui Dhaga: Meta Ads",
+        quotes: [["sui-dhaga", 0], ["sui-dhaga", 1]],
+        results: [{ slug: "sui-dhaga", value: "~12X", label: "Growth since May, in the founder's words" }],
+      },
+      {
+        id: "check-any-agency",
+        h2: "How to check any agency's reviews before you hire",
+        paras: [
+          "Reviews on an agency's own website are chosen by the agency, ours included. Before you pay anyone, check these:",
+        ],
+        list: [
+          "Read their Google reviews, and look at the dates: real reviews arrive over months, not all in one week",
+          "Look up the clients they name: is the website, page or app they mention live and working?",
+          "Ask what result each client got, and how it was measured",
+          "Ask to see a monthly report from a current client, with the private details hidden",
+          "Make sure you will own your website, ad accounts and Google Business Profile, not the agency",
+        ],
+        links: [
+          { href: "/blog/how-to-choose-digital-marketing-agency-kolkata", label: "How to choose a digital marketing agency in Kolkata" },
+          { href: "/works", label: "All our case studies" },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Where can I read reviews of SO Digital?",
+        a: "On Google, where we have 40+ reviews: search for SO Digital Kolkata on Google Maps and open the reviews. This page collects what our clients have told us, with the result behind each review and a link to the full case study.",
+      },
+      {
+        q: "Is SO Digital a genuine agency?",
+        a: `Yes. We have an office at ${site.address.streetLines.join(", ")}, ${site.address.locality} ${site.address.postalCode}, a verified Google Business Profile with reviews from clients, and work you can check for yourself, such as Sougata Sir's Edutorial's website and the Tumyto app on Google Play and the App Store.`,
+      },
+      {
+        q: "Which businesses has SO Digital worked with?",
+        a: "Clients include Waggish Travels, Sougata Sir's Edutorial, Biswas Retail Group, K.C. Ghosh & Associates, Sui Dhaga, SC Solar, Carbonex, Blue Gen, Tumyto and Fortune (AWL Agri Business). Each has a case study on our Works page.",
+      },
+      {
+        q: "How do I leave a review for SO Digital?",
+        a: "Open our listing on Google Maps, scroll to Reviews and tap Write a review. Thank you: it helps other business owners decide.",
+      },
+    ],
+    moreLinks: [
+      { href: "/works", label: "Case studies" },
+      { href: "/about", label: "About SO Digital" },
+      { href: "/pricing", label: "Our prices" },
+      { href: "/contact", label: "Contact us" },
+    ],
+    ctaTitle: "Talk to us about your business",
+    ctaText: "Tell us what you'd like more of: calls, enquiries, sales or bookings. We'll reply within 24 hours.",
   },
 ];
