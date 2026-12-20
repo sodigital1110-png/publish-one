@@ -11,6 +11,9 @@ import { gapPages2 } from "./gapPages2";
 // of their own, so they are used in the copy of the closest page rather than given pages.
 // Rules: only the four published prices, only clients and results from app/lib/caseStudies.js, nothing SO Digital
 // doesn't offer, no guarantees. Rendered by app/components/AgencyLanding.jsx.
+// 20 Dec 2026: Search Console (3 months) had the affordable page at position 19 for "affordable digital marketing
+// company in kolkata", 30 for "… services in kolkata" and 5 for "cheap digital marketing". The "services" section
+// and the FAQs below answer those searches; the review links point to /reviews and the 40+ Google reviews.
 
 const office = `${site.address.streetLines[1].split(", ").pop()}, ${site.address.locality} ${site.address.postalCode}`;
 
@@ -20,7 +23,7 @@ const corePages = [
     name: "Affordable digital marketing",
     metaTitle: "Affordable Digital Marketing Company in Kolkata",
     metaDescription:
-      "Affordable digital marketing in Kolkata with published prices: banners from ₹199, Reels from ₹299, SEO from ₹1,999 a month and websites from ₹4,999.",
+      "Affordable digital marketing services in Kolkata with published prices: banners from ₹199, Reels from ₹299, SEO from ₹1,999 a month and websites from ₹4,999.",
     h1: "Affordable Digital Marketing Company in Kolkata, with Prices You Can See",
     lead:
       "Looking for a budget-friendly digital marketing agency in Kolkata? Many agencies only give a price after a call. SO Digital publishes its starting prices, so you can see what fits your budget before you get in touch: banner designs from ₹199, Reels editing from ₹299, SEO from ₹1,999 a month and business websites from ₹4,999.",
@@ -38,6 +41,21 @@ const corePages = [
           "Does the monthly report show enquiries and sales, not just likes and clicks?",
           "Can you start with one service instead of a big monthly retainer?",
           "Can they show real client results that you can look up?",
+        ],
+      },
+      {
+        id: "services",
+        h2: "Affordable digital marketing services in Kolkata, and what each one costs",
+        paras: [
+          "You don't need a full package to start. Pick the one service your business needs most this month. Each link below shows the price and exactly what it includes.",
+        ],
+        angles: [
+          { heading: "SEO from ₹1,999 a month", text: "A starter local SEO plan, so customers in your area find you on Google and in AI answers. It starts with a free audit of your website.", href: "/services/seo-geo-aeo", label: "SEO services" },
+          { heading: "Websites from ₹4,999", text: "A one-time price for a starter business website with call and WhatsApp buttons. Domain and hosting are separate yearly costs.", href: "/website-under-5000", label: "What ₹4,999 gets you" },
+          { heading: "Social media page handling", text: "Post designs from ₹199 and reel edits from ₹299, so you can work out most of your monthly cost before you call us.", href: "/social-media-handling-charges", label: "Page handling charges" },
+          { heading: "Reels editing from ₹299", text: "Short videos edited for Instagram, Facebook and YouTube Shorts, with Bengali, Hindi or English captions.", href: "/reel-editing-price", label: "Reel editing prices" },
+          { heading: "Banner and poster design from ₹199", text: "Social media posts, offer banners and posters. Monthly packs cost less per design.", href: "/services/graphic-design", label: "Graphic design" },
+          { heading: "Facebook and Instagram ads", text: "You set the daily budget and pay Meta directly. We show you what to boost, for whom, and when not to boost at all.", href: "/facebook-instagram-boosting-price", label: "Boosting price guide" },
         ],
       },
       {
@@ -63,6 +81,10 @@ const corePages = [
           { slug: "waggish-travels", value: "+65%", label: "Tour enquiries in the first month for Waggish Travels" },
         ],
         cases: ["sougato-edutorial", "biswas-retail-group", "waggish-travels"],
+        links: [
+          { href: "/reviews", label: "Read what our clients say" },
+          { href: site.google.profile, label: "Read our 40+ Google reviews ↗" },
+        ],
       },
     ],
     faqs: [
@@ -81,6 +103,14 @@ const corePages = [
       {
         q: "Is a budget-friendly agency good enough for my business?",
         a: "If it does the work that matters and shows you that work, yes. Check for written prices, access to your own data, monthly reports on enquiries and real client results, whichever agency you choose.",
+      },
+      {
+        q: "Is a cheap digital marketing service worth it?",
+        a: "Only if you can see what you're paying for. A very low monthly price often means posts nobody plans, ads nobody tracks and no report. Ask for the price in writing, what's included each month and how results will be measured. At SO Digital every price is written down, and you can start with one service.",
+      },
+      {
+        q: "Where can I read reviews of SO Digital?",
+        a: "On Google, where we have 40+ reviews from clients, and on our reviews page, which shows what clients such as Waggish Travels and Sougata Sir's Edutorial say, with the result behind each one.",
       },
     ],
     related: ["trusted-digital-marketing-agency-kolkata", "data-driven-digital-marketing-agency-kolkata", "b2b-digital-marketing-agency-kolkata"],

@@ -15,6 +15,11 @@ import { startingPrices } from "./pricing";
 //   "digital marketing agency in dum dum / new town / salt lake / barasat" → the four local pages
 // Rules: only the published prices, only clients and results from app/lib/caseStudies.js, nothing SO Digital doesn't
 // offer, no office claimed outside Krishnapur, no guarantees. Rendered by app/components/AgencyLanding.jsx.
+// 20 Dec 2026, from Search Console (3 months): "digital marketing agency in dumdum" (position 29), "digital marketing
+// company in sector 5 kolkata" (18), "digital marketing agency in barasat" (34) and "best digital marketing agencies
+// in barasat" (26). The local pages now use those exact spellings, name the neighbourhoods inside each area, answer
+// the "best agency in …" question and link to /reviews. "In Barasat" in a title means "for Barasat": the lead and
+// FAQ on each page still say the office is in Krishnapur.
 
 const phone = site.phoneDisplay;
 
@@ -942,11 +947,11 @@ export const gapPages = [
     areaId: "north-kolkata-dum-dum",
     metaTitle: "Digital Marketing Agency in Dum Dum, Kolkata",
     metaDescription:
-      "Digital marketing agency for Dum Dum, Nagerbazar and VIP Road, from nearby Krishnapur: Google Maps, websites from ₹4,999, SEO, ads and Reels.",
+      "Digital marketing agency for Dum Dum (Dumdum), Nagerbazar and VIP Road, from nearby Krishnapur: Google Maps, websites from ₹4,999, SEO, ads and Reels.",
     h1: "Digital Marketing Agency in Dum Dum, Kolkata",
     lead:
       "SO Digital helps Dum Dum businesses get found and get called. Our office is in nearby Krishnapur, off VIP Road, and one of our clients is in South Dumdum: we created and run the Google Business Profile of Carbonex, a car-care workshop rated 4.8★ from 32 Google reviews (November 2026).",
-    places: ["Dum Dum", "South Dumdum", "Nagerbazar", "Dum Dum Park", "Lake Town", "Baguiati"],
+    places: ["Dum Dum", "South Dumdum", "North Dumdum", "Dum Dum Cantonment", "Nagerbazar", "Dum Dum Park", "Motijheel", "Birati", "Lake Town", "Baguiati"],
     sections: [
       {
         id: "carbonex",
@@ -962,6 +967,10 @@ export const gapPages = [
           caption: "Google posts we publish for Carbonex in three languages.",
         },
         cases: ["carbonex"],
+        links: [
+          { href: "/reviews", label: "Read what our clients say" },
+          { href: site.google.profile, label: "Read our 40+ Google reviews ↗" },
+        ],
       },
       {
         id: "what-works",
@@ -973,6 +982,13 @@ export const gapPages = [
           { heading: "Google Maps first", text: "A complete profile with the right category, fresh photos and steady, genuine reviews, so you show up for “near me” searches.", href: "/services/google-business-profile", label: "Google Business Profile" },
           { heading: "Ads close to your door", text: "Facebook and Instagram ads shown only within a few kilometres, so you don't pay to reach people in Behala.", href: "/services/meta-ads", label: "Meta Ads" },
           { heading: "Reels in Bengali", text: "Short videos with your own staff and customers, in the language your customers speak at home.", href: "/reel-shoot-kolkata", label: "Reel shoots" },
+        ],
+      },
+      {
+        id: "areas",
+        h2: "Digital marketing across Dumdum: North, South and Cantonment",
+        paras: [
+          "Dum Dum covers three municipalities, Dum Dum, North Dumdum and South Dumdum, and neighbourhoods such as Nagerbazar, Motijheel, Dum Dum Park, Dum Dum Cantonment and Birati. We work with shops, clinics, tutors and workshops across all of them. Most of the work happens on phone and WhatsApp, and because our office in Krishnapur is close by, we come over for shoots and meetings.",
         ],
       },
       {
@@ -1009,7 +1025,7 @@ export const gapPages = [
       },
       {
         q: "Which is the best digital marketing company in Dum Dum?",
-        a: "The best one for you can show work for a business like yours, puts prices in writing, gives you access to your own accounts and reports on calls and enquiries. Compare two or three on those points. We're happy to be one of them.",
+        a: "The best one for you can show work for a business like yours, puts prices in writing, gives you access to your own accounts and reports on calls and enquiries. Compare two or three on those points, and read their Google reviews. We're happy to be one of them: we have 40+ reviews on Google.",
       },
       {
         q: "How much does digital marketing cost in Dum Dum?",
@@ -1125,7 +1141,7 @@ export const gapPages = [
     name: "Salt Lake & Sector 5",
     eyebrow: "Salt Lake and Sector V",
     areaId: "salt-lake-sector-v",
-    metaTitle: "Digital Marketing Company in Salt Lake Sector 5",
+    metaTitle: "Digital Marketing Company in Sector 5, Salt Lake",
     metaDescription:
       "Digital marketing company for Salt Lake and Sector 5, Kolkata: B2B marketing for IT firms, and Google Maps, websites and ads for clinics, cafés and schools.",
     h1: "Digital Marketing Company in Salt Lake and Sector 5, Kolkata",
@@ -1151,6 +1167,7 @@ export const gapPages = [
         id: "sector-5",
         h2: "Digital marketing for IT, software and B2B companies in Sector 5",
         paras: [
+          "Sector 5 (also written Sector V) is Kolkata's IT hub, with offices from Webel More and College More to Wipro More. Most of these companies sell to other businesses, often outside Kolkata, so their marketing has to work for buyers who will never visit the office.",
           "Most technology companies' websites say the same thing: end-to-end solutions, cutting-edge, trusted partner. Buyers skim past it. What gets a reply is specific: the problem, the industry, the work and the proof. We help you say it and get it found.",
         ],
         list: [
@@ -1196,12 +1213,20 @@ export const gapPages = [
         id: "work",
         h2: "B2B and technology work",
         cases: ["sc-solar", "kc-ghosh-associates", "tumyto"],
+        links: [
+          { href: "/reviews", label: "Read what our clients say" },
+          { href: site.google.profile, label: "Read our 40+ Google reviews ↗" },
+        ],
       },
     ],
     faqs: [
       {
         q: "Are you a digital marketing company in Sector 5?",
         a: "Our office is in Krishnapur, Kolkata 700101, just across the canal from Salt Lake, so we're not in Sector 5 itself. We can come to your office for meetings and shoots.",
+      },
+      {
+        q: "Which is the best digital marketing company in Sector 5, Kolkata?",
+        a: "It depends on what you sell. For a B2B or IT company, pick the agency that can explain your service in one line, show case studies for businesses like yours and report on qualified enquiries, not likes. Ask who will actually do the work. Compare two or three, read their Google reviews and ask for prices in writing. We have 40+ reviews on Google, and we'd be glad to be one of the agencies you compare.",
       },
       {
         q: "Do you work with IT and software companies?",
@@ -1231,10 +1256,10 @@ export const gapPages = [
     name: "Barasat & Barrackpore",
     eyebrow: "Barasat, Madhyamgram, Barrackpore and Habra",
     areaId: "barasat-barrackpore",
-    metaTitle: "Digital Marketing Agency: Barasat, Barrackpore",
+    metaTitle: "Digital Marketing Agency in Barasat & Barrackpore",
     metaDescription:
-      "Digital marketing for Barasat, Madhyamgram, Barrackpore and Habra: websites from ₹4,999, SEO from ₹1,999 a month, and ads in Bengali. Reply in 24 hours.",
-    h1: "Digital Marketing Agency for Barasat, Madhyamgram, Barrackpore and Habra",
+      "Digital marketing agency for Barasat, Madhyamgram, Barrackpore and Habra: websites from ₹4,999, SEO from ₹1,999 a month, and ads in Bengali. Reply in 24 hours.",
+    h1: "Digital Marketing Agency in Barasat, Madhyamgram, Barrackpore and Habra",
     lead:
       "You don't need to hire an expensive city agency, or settle for whoever is closest. SO Digital is a Kolkata team in Krishnapur, on the North 24 Parganas side of the city. We build websites, run SEO and ads, and make Bengali content for businesses in Barasat, Madhyamgram, Barrackpore and Habra, mostly over phone and WhatsApp, at prices you can see below.",
     places: ["Barasat", "Madhyamgram", "Barrackpore", "Habra", "North 24 Parganas"],
@@ -1244,7 +1269,7 @@ export const gapPages = [
         id: "towns",
         h2: "Four towns, four kinds of customer",
         angles: [
-          { heading: "Digital marketing in Barasat", text: "As the district headquarters, Barasat draws people from all around for the court, colleges, hospitals and shopping. That means customers who don't know the town and will search for you. A correct Google listing and a website with directions matter most here.", href: "/services/google-business-profile", label: "Get found on Google Maps" },
+          { heading: "Digital marketing in Barasat", text: "As the district headquarters of North 24 Parganas, Barasat draws people from all around for the court, colleges, hospitals and shopping, from Champadali More and Colony More to the shops along Jessore Road. That means customers who don't know the town and will search for you. A correct Google listing and a website with directions matter most here.", href: "/services/google-business-profile", label: "Get found on Google Maps" },
           { heading: "Digital marketing in Madhyamgram", text: "New flats along Jessore Road and Sodepur Road keep bringing young families who choose schools, tutors, salons and restaurants from their phones. Reels and nearby Facebook and Instagram ads reach them first.", href: "/services/meta-ads", label: "Facebook and Instagram ads" },
           { heading: "Digital marketing in Barrackpore", text: "Barrackpore mixes a cantonment town with an old industrial belt along the river. Showrooms and clinics need local visibility, while factories and suppliers need a B2B website that buyers elsewhere can find.", href: "/b2b-digital-marketing-agency-kolkata", label: "B2B marketing" },
           { heading: "Digital marketing in Habra", text: "Habra is a busy market town on the Bangaon line, with wholesale, cloth and jewellery shops. A WhatsApp catalogue and a Facebook page that replies quickly can bring orders from well beyond the market.", href: "/brochure-design-kolkata", label: "Catalogue design" },
@@ -1268,6 +1293,10 @@ export const gapPages = [
           "A customer in Habra may search in English, read in Bengali and watch Reels in Hindi. So we mix: Google listings in English, posts and captions in Bengali, and ads tested in both to see which brings more calls. For Carbonex, a workshop in South Dumdum, we publish Google posts in English, Hindi and Bengali. For Sougata Sir's Edutorial, an education brand whose student enquiries have tripled, we edit reels with Bengali captions.",
         ],
         cases: ["sougato-edutorial", "carbonex"],
+        links: [
+          { href: "/reviews", label: "Read what our clients say" },
+          { href: site.google.profile, label: "Read our 40+ Google reviews ↗" },
+        ],
       },
       {
         id: "compare",
@@ -1298,6 +1327,10 @@ export const gapPages = [
       {
         q: "Do you have an office in Barasat or Barrackpore?",
         a: "No. Our office is in Krishnapur, Kolkata 700101. We work with businesses in Barasat, Madhyamgram, Barrackpore and Habra over phone and WhatsApp, and travel for shoots.",
+      },
+      {
+        q: "Which is the best digital marketing agency in Barasat?",
+        a: "The best one for you can show work for a business like yours, writes prices down, gives you access to your own Google and ad accounts, and reports on calls and enquiries. Compare two or three on those points, and read their Google reviews. We have 40+ reviews on Google, and we'd be glad to be one of the agencies you compare.",
       },
       {
         q: "How much does a website cost in Barasat?",
