@@ -1,43 +1,56 @@
 /* eslint-disable react/jsx-key */
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import SplitText from "gsap/src/SplitText";
 import ScrollTrigger from "gsap/ScrollTrigger";
 import { whenNear } from "../lib/whenNear";
+import { afterEngagement } from "../lib/afterEngagement";
 
 export const SectionFlower = () => {
 
     // "Pixel Bloom" background loop (made in Remotion: the S logo's flower, its pixels and our services in orbit).
     // Nothing downloads until the section is ~1.5 screens away; it plays only while visible. Phones and portrait
     // tablets get the 9:16 cut (~470 KB), wider screens the 16:9 cut (~690 KB). Reduced motion or Data Saver: a still.
+    // Until then the section shows a still image; the <video> element is added only after the visitor has
+    // scrolled or tapped (app/lib/afterEngagement.js), so Google doesn't report the homepage as a page with a
+    // video that isn't on a watch page.
+    const sequenceRef = useRef();
     const videoRef = useRef();
+    const visibleRef = useRef(false);
+    const [poster, setPoster] = useState(null);
+    const [src, setSrc] = useState(null);
     useEffect(() => {
-        const v = videoRef.current;
-        if (!v) return;
+        const box = sequenceRef.current;
+        if (!box) return;
         const name = window.matchMedia("(max-aspect-ratio: 1/1)").matches ? "bloom-tall" : "bloom-wide";
         const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
         let loaded = false;
-        let visible = false;
+        let cancel = () => {};
         const load = () => {
             if (loaded) return;
             loaded = true;
-            v.poster = `/images/${name}.webp`;
-            if (!still) v.src = `/videos/${name}.mp4`;
+            setPoster(`/images/${name}.webp`);
+            if (!still) cancel = afterEngagement(() => setSrc(`/videos/${name}.mp4`));
         };
         const near = new IntersectionObserver(([e]) => {
             if (e.isIntersecting) { load(); near.disconnect(); }
         }, { rootMargin: "150% 0px" });
         const seen = new IntersectionObserver(([e]) => {
-            visible = e.isIntersecting;
-            if (visible) load();
-            if (still) return;
-            if (visible) v.play().catch(() => {});
+            visibleRef.current = e.isIntersecting;
+            if (e.isIntersecting) load();
+            const v = videoRef.current;
+            if (!v) return;
+            if (e.isIntersecting) v.play().catch(() => {});
             else v.pause();
         }, { threshold: 0.05 });
-        near.observe(v);
-        seen.observe(v);
-        return () => { near.disconnect(); seen.disconnect(); };
+        near.observe(box);
+        seen.observe(box);
+        return () => { near.disconnect(); seen.disconnect(); cancel(); };
     }, [])
+
+    useEffect(() => {
+        if (src && visibleRef.current) videoRef.current?.play().catch(() => {});
+    }, [src])
 
     const imageRef1 = useRef();
     const imageRef2 = useRef();
@@ -90,8 +103,12 @@ export const SectionFlower = () => {
       <div className="flower-content">
         <div className="projects-gradient-top" />
         <div className="projects-gradient-bottom" />
-        <div className="flower-content-sequence">
-          <video ref={videoRef} className="flower-video" muted loop playsInline preload="none" disablePictureInPicture aria-hidden="true" tabIndex={-1} aria-label="Animation: the SO Digital logo blooming into a flower while SEO, Meta Ads, Google Ads, websites, apps, Reels, branding and social media orbit it" />
+        <div className="flower-content-sequence" ref={sequenceRef}>
+          {src ? (
+            <video ref={videoRef} src={src} poster={poster} className="flower-video" muted loop playsInline preload="auto" disablePictureInPicture aria-hidden="true" tabIndex={-1} />
+          ) : (
+            <div className="flower-video" style={poster ? { background: `url(${poster}) center / cover no-repeat` } : undefined} aria-hidden="true" />
+          )}
         </div>
         <div className="flower-content-textbox">
           <div className="flower-content-textbox-item" >

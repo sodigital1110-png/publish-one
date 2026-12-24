@@ -1,51 +1,93 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import Link from "next/link";
 import styles from "./reels.module.css";
+import { afterEngagement } from "../lib/afterEngagement";
 
-// Vertical reels gallery. Each video downloads only when it scrolls into view, plays muted while
-// visible and pauses when it leaves, like an Instagram grid. Visitors who prefer reduced motion or
-// use Data Saver get the poster with a play button instead of autoplay.
+// Vertical reels gallery. Each reel starts as its poster image; the <video> element is added only once the
+// visitor has scrolled or tapped (app/lib/afterEngagement.js) and the reel is on screen. It then plays muted
+// while visible and pauses when it leaves, like an Instagram grid. Visitors who prefer reduced motion or use
+// Data Saver get the poster with a play button instead of autoplay.
+// Why the element isn't in the page from the start: Google indexes each video on its own watch page
+// (/videos/<slug>, linked from the caption). A gallery of videos on a service or case study page isn't a watch
+// page, and Search Console listed every such page as "Video isn't on a watch page".
 function Reel({ video }) {
+  const frameRef = useRef(null);
   const ref = useRef(null);
+  const visibleRef = useRef(false);
+  const [mounted, setMounted] = useState(false);
   const [muted, setMuted] = useState(true);
   const [manual, setManual] = useState(false);
   const [playing, setPlaying] = useState(false);
 
   useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
+    const frame = frameRef.current;
+    if (!frame) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
     if (reduce) {
       setManual(true);
       return;
     }
+    let cancel = () => {};
     const observer = new IntersectionObserver(
       ([entry]) => {
+        visibleRef.current = entry.isIntersecting;
+        const el = ref.current;
         if (entry.isIntersecting) {
-          if (!el.src) el.src = el.dataset.src;
-          el.play().then(() => setPlaying(true)).catch(() => setManual(true));
+          if (el) el.play().then(() => setPlaying(true)).catch(() => setManual(true));
+          else {
+            cancel();
+            cancel = afterEngagement(() => setMounted(true));
+          }
         } else {
-          el.pause();
-          setPlaying(false);
+          cancel();
+          if (el) {
+            el.pause();
+            setPlaying(false);
+          }
         }
       },
       { threshold: 0.6 }
     );
-    observer.observe(el);
-    return () => observer.disconnect();
+    observer.observe(frame);
+    return () => {
+      observer.disconnect();
+      cancel();
+    };
   }, []);
 
-  const start = () => {
+  // Once the <video> is in the page: autoplay muted if the reel is still on screen, or play with sound
+  // straight away if the visitor pressed the play button.
+  useEffect(() => {
     const el = ref.current;
-    if (!el.src) el.src = el.dataset.src;
+    if (!mounted || !el) return;
+    if (!muted || visibleRef.current) el.play().then(() => setPlaying(true)).catch(() => setManual(true));
+  }, [mounted]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Play with sound. If the <video> isn't in the page yet, add it synchronously so play() still runs inside
+  // the tap: phones (Safari above all) only allow sound when playback starts from the visitor's own gesture.
+  const start = () => {
+    let el = ref.current;
+    if (el) setMuted(false);
+    else {
+      flushSync(() => {
+        setMuted(false);
+        setMounted(true);
+      });
+      el = ref.current;
+    }
+    if (!el) return;
     el.muted = false;
-    setMuted(false);
     el.play().then(() => setPlaying(true)).catch(() => {});
   };
 
   const toggleSound = () => {
     const el = ref.current;
+    if (!el) {
+      start();
+      return;
+    }
     el.muted = !el.muted;
     setMuted(el.muted);
     if (el.paused) el.play().then(() => setPlaying(true)).catch(() => {});
@@ -53,21 +95,23 @@ function Reel({ video }) {
 
   return (
     <figure className={styles.reel}>
-      <div className={styles.frame}>
-        <video
-          ref={ref}
-          className={styles.video}
-          data-src={video.src}
-          width={video.width}
-          height={video.height}
-          muted
-          loop
-          playsInline
-          preload="none"
-          aria-label={`${video.client}: ${video.title}`}
-        />
-        {/* Thumbnail as a lazy <img> instead of the video's poster attribute: posters always download with
-            the page, while this waits until the reel is near the screen, and its alt text is indexable. */}
+      <div className={styles.frame} ref={frameRef}>
+        {mounted && (
+          <video
+            ref={ref}
+            className={styles.video}
+            src={video.src}
+            width={video.width}
+            height={video.height}
+            muted={muted}
+            loop
+            playsInline
+            preload="auto"
+            aria-label={`${video.client}: ${video.title}`}
+          />
+        )}
+        {/* The poster is a lazy <img> rather than the video's poster attribute: it shows before the <video>
+            exists, waits until the reel is near the screen, and its alt text is indexable. */}
         <img
           src={video.poster}
           alt={`${video.client}: ${video.title} (video thumbnail)`}

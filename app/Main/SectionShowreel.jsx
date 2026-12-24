@@ -1,15 +1,18 @@
 /* eslint-disable react/jsx-key */
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import SplitText from "gsap/src/SplitText";
 import ScrollTrigger from "gsap/ScrollTrigger";
 import { whenNear } from "../lib/whenNear";
+import { afterEngagement } from "../lib/afterEngagement";
 
 export const SectionShowreel = () => {
 
   const sectionRef = useRef();
   const videoRef = useRef();
+  const posterRef = useRef();
   const videoElRef = useRef();
+  const [src, setSrc] = useState(null);
 
   useEffect(() => {
     gsap.registerPlugin(SplitText, ScrollTrigger);
@@ -21,34 +24,43 @@ export const SectionShowreel = () => {
 
     // Load the showreel (a Remotion motion graphic of real client work and results) only when it is
     // about to scroll into view: phones get the 2:3 cut (1.4 MB), larger screens the 16:9 cut (1.8 MB).
-    // Data Saver users just see the poster.
-    const video = videoElRef.current;
+    // Data Saver users just see the poster. The <video> element itself is added only after the visitor
+    // has scrolled or tapped (app/lib/afterEngagement.js): the homepage isn't a watch page, and Search
+    // Console listed the showreel as "Video isn't on a watch page".
+    const poster = posterRef.current;
     const saveData = navigator.connection?.saveData;
     // Poster first, well before the section is on screen
     const near = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
-      video?.classList.add("is-near");
+      poster?.classList.add("is-near");
       near.disconnect();
     }, { rootMargin: "1200px 0px" });
-    if (video) near.observe(video);
+    if (poster) near.observe(poster);
     let observer;
-    if (video && !saveData) {
+    let cancel = () => {};
+    if (poster && !saveData) {
       observer = new IntersectionObserver(([entry]) => {
         if (!entry.isIntersecting) return;
-        const phone = window.matchMedia("(max-width: 960px)").matches;
-        video.src = phone ? video.dataset.srcMobile : video.dataset.src;
-        video.play().catch(() => {});
         observer.disconnect();
+        cancel = afterEngagement(() => {
+          const phone = window.matchMedia("(max-width: 960px)").matches;
+          setSrc(phone ? "/videos/showreel-mobile-2.mp4" : "/videos/showreel-wide-2.mp4");
+        });
       }, { rootMargin: "100px 0px" });
-      observer.observe(video);
+      observer.observe(poster);
     }
 
     return () => {
       stopTilt();
       near.disconnect();
       observer?.disconnect();
+      cancel();
     };
   }, []);
+
+  useEffect(() => {
+    if (src) videoElRef.current?.play().catch(() => {});
+  }, [src]);
 
   return (
     <section className="showreel" ref={sectionRef}>
@@ -58,7 +70,8 @@ export const SectionShowreel = () => {
             <div className="background">
               <div className="trail"></div>
             </div>
-            <video ref={videoElRef} data-src="/videos/showreel-wide-2.mp4" data-src-mobile="/videos/showreel-mobile-2.mp4" width={1280} height={720} className="showreel-content-video so-showreel-video" muted playsInline={true} preload="none" loop aria-label="SO Digital showreel: real client work and results, including 4.8x return on ad spend for Sougata Sir's Edutorial and 40% lower cost per lead for Biswas Retail Group" />
+            <div ref={posterRef} className="showreel-content-video so-showreel-video" role="img" aria-label="SO Digital showreel: real client work and results, including 4.8x return on ad spend for Sougata Sir's Edutorial and 40% lower cost per lead for Biswas Retail Group" />
+            {src && <video ref={videoElRef} src={src} width={1280} height={720} className="showreel-content-video" muted playsInline={true} preload="auto" loop aria-hidden="true" />}
           </div>
         </div>
         {/* Removed awards row — replaced with a clean brand statement */}
