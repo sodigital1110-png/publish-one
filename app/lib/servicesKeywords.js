@@ -369,7 +369,9 @@ export const keywordAdditions = {
           "Ad videos for Meta and YouTube in every size each platform needs",
           "Event, expo and brand films, with colour grading and sound clean-up",
           "Subtitles in English, Bengali or Hindi",
+          "Sound design for audio dramas, YouTube videos and podcasts",
         ],
+        links: [{ href: "/sound-design-kolkata", label: "Sound design for audio dramas and YouTube" }],
       },
     ],
     faqs: [
@@ -443,7 +445,10 @@ export const keywordAdditions = {
           "Visiting card and stationery design",
           "Flex banner, hoarding and standee design",
         ],
-        links: [{ href: "/brochure-design-kolkata", label: "Brochure and catalogue design in Kolkata" }],
+        links: [
+          { href: "/brochure-design-kolkata", label: "Brochure and catalogue design in Kolkata" },
+          { href: "/poster-banner-design-price", label: "Poster and banner design price list" },
+        ],
       },
     ],
     faqs: [

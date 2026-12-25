@@ -82,9 +82,9 @@ export default async function CaseStudyPage({ params }) {
             </div>
             {cs.website && (
               <div>
-                <dt>Website</dt>
+                <dt>{cs.websiteTerm || "Website"}</dt>
                 <dd>
-                  <a href={cs.website} target="_blank" rel="noopener">{new URL(cs.website).hostname}</a>
+                  <a href={cs.website} target="_blank" rel="noopener">{cs.websiteLabel || new URL(cs.website).hostname}</a>
                 </dd>
               </div>
             )}
@@ -139,6 +139,21 @@ export default async function CaseStudyPage({ params }) {
               ))}
             </ul>
           </section>
+
+          {/* Published work on the client's own channels (links only, no embeds), e.g. audio drama episodes on YouTube. */}
+          {cs.episodes?.length > 0 && (
+            <section className={styles.section} aria-labelledby="listen">
+              <h2 id="listen" className={styles.h2}>{cs.episodesTitle || "See the work"}</h2>
+              <ul className={styles.checkList}>
+                {cs.episodes.map((e) => (
+                  <li key={e.href}>
+                    <a href={e.href} target="_blank" rel="noopener" className={styles.inlineLink}>{e.title}</a>
+                    {e.note ? ` · ${e.note}` : ""}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {protos.length > 0 && (
             <section className={styles.section} aria-labelledby="prototype">

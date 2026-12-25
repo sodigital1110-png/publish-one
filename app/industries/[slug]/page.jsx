@@ -29,6 +29,7 @@ export async function generateMetadata({ params }) {
 export default async function IndustryPage({ params }) {
   const { slug } = await params;
   const industry = getIndustry(slug);
+  const modified = industry?.updated || CONTENT_UPDATED; // a page can carry its own later `updated` date
   if (!industry) notFound();
 
   const path = `/industries/${industry.slug}`;
@@ -50,7 +51,7 @@ export default async function IndustryPage({ params }) {
             url: absoluteUrl(path),
             name: industry.h1,
             description: industry.metaDescription,
-            dateModified: CONTENT_UPDATED,
+            dateModified: modified,
             about: { "@id": ORG_ID },
             audience: { "@type": "BusinessAudience", name: industry.name },
             mainEntity: {
@@ -82,7 +83,7 @@ export default async function IndustryPage({ params }) {
           <h1 className={styles.title}>{industry.h1}</h1>
           <p className={styles.lead}>{industry.intro}</p>
           <p className={styles.meta}>
-            By the <Link href="/about">SO Digital team</Link>, {site.address.locality} · Updated <time dateTime={CONTENT_UPDATED}>{longDate(CONTENT_UPDATED)}</time>
+            By the <Link href="/about">SO Digital team</Link>, {site.address.locality} · Updated <time dateTime={modified}>{longDate(modified)}</time>
           </p>
           <div className={styles.ctaRow} style={{ margin: "0 0 36px" }}>
             <Link href="/contact" className={styles.button}>Get a free quote</Link>

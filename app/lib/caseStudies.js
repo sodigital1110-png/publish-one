@@ -342,6 +342,44 @@ export const caseStudies = [
       "Produced a brand activation reel for Fortune Rice Bran Health, featuring product sampling.",
     ],
   },
+  // Facts from the founders (25 Dec 2026): SO Digital does the sound design for Kolom Kolkata's audio dramas,
+  // including "Third Person" and the "Anatabri" series (more Anatabri episodes done, to be posted), and delivers
+  // each episode the same day. Episode titles and links checked on the channel the same day.
+  {
+    slug: "kolom-kolkata",
+    updated: "2026-12-25",
+    client: "Kolom Kolkata",
+    industry: "Digital Media & Storytelling",
+    title: "Kolom Kolkata: Sound Design for Bengali Audio Dramas on YouTube and Facebook",
+    cardTitle: "Sound design for Bengali audio dramas",
+    metaTitle: "Kolom Kolkata: Sound Design for Audio Dramas",
+    metaDescription:
+      "SO Digital designs the sound for Kolom Kolkata's Bengali audio dramas on YouTube and Facebook, including Third Person and the Anatabri series, delivered the same day.",
+    summary: "Sound design for Kolom Kolkata's Bengali audio dramas on YouTube and Facebook, including “Third Person” and the “Anatabri” series. Every episode is delivered on the same day we get it.",
+    website: "https://www.youtube.com/@KolomKolkataOfficial",
+    websiteTerm: "YouTube",
+    websiteLabel: "@KolomKolkataOfficial",
+    services: ["video-editing"],
+    scope: ["Sound design for audio dramas", "Sound effects and ambience", "Background music", "Final audio for YouTube and Facebook"],
+    results: [
+      { value: "Same day", label: "Each episode delivered on the day we receive it" },
+    ],
+    brief:
+      "Kolom Kolkata is a Bengali storytelling channel on YouTube and Facebook, with stories that range from culture and comedy to history, horror and mythology. An audio drama lives or dies on its sound: without it, a story is just a voice reading. SO Digital designs the sound for Kolom Kolkata's audio dramas, so every scene feels like a place the listener can step into.",
+    approach: [
+      "Designed the sound for “Third Person”, a Bengali emotional story of about 18 minutes.",
+      "Designed the sound for the “Anatabri” series, starting with “Kyanchal Table (Part 1)”. We've finished the next episodes too, and Kolom Kolkata will post them soon.",
+      "Built each scene with ambience, sound effects and music that follow the story's mood and setting.",
+      "Balanced voices, music and effects so the dialogue stays clear on phone speakers and earphones.",
+      "Delivered every episode on the same day we received it, so the channel can publish on schedule.",
+    ],
+    episodesTitle: "Listen to the episodes",
+    episodes: [
+      { title: "Third Person (থার্ড পার্সন)", href: "https://www.youtube.com/watch?v=KugblhTKWls", note: "Bengali emotional story, on YouTube" },
+      { title: "Anatabri: Kyanchal Table (Part 1)", href: "https://www.youtube.com/watch?v=ZKOxStU8Frg", note: "on YouTube" },
+      { title: "Kolom Kolkata Official on Facebook", href: "https://www.facebook.com/people/Kolom-Kolkata-Official/61579151897440/", note: "where the stories are also posted" },
+    ],
+  },
 ];
 
 export const getCaseStudy = (slug) => caseStudies.find((c) => c.slug === slug);

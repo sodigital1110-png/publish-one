@@ -516,6 +516,7 @@ export const gapPages = [
           "A long video isn't priced by its final length alone. Ten finished minutes cut from twelve minutes of clean talking is quick; ten minutes cut from three hours of footage on two cameras is several days' work. To get a fair quote, tell the editor how much raw footage you have, how many cameras, and whether you want graphics, B-roll, subtitles or a thumbnail.",
           "Podcasts follow the same rule. Ask for the full episode and the short clips in one quote: cutting reels from an episode that's already being edited costs less than ordering them separately later.",
         ],
+        links: [{ href: "/sound-design-kolkata", label: "Sound design for audio dramas, YouTube and podcasts" }],
       },
       {
         id: "wedding",

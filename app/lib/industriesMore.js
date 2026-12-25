@@ -9,12 +9,13 @@ export const moreIndustries = [
   // ───────────── Doctors ─────────────
   {
     slug: "doctors-clinics",
+    updated: "2026-12-25",
     name: "Doctors, Dentists & Clinics",
     shortName: "doctors and clinics",
-    metaTitle: "Digital Marketing Agency for Doctors, Kolkata",
+    metaTitle: "Digital Marketing Agency for Doctors & Clinics, Kolkata",
     metaDescription:
-      "Digital marketing and personal branding for doctors, dentists and clinics in Kolkata: SEO, Google Maps, websites from ₹4,999 and doctor videos.",
-    h1: "Digital Marketing and Personal Branding for Doctors, Dentists and Clinics in Kolkata",
+      "Digital marketing for doctors, dentists, clinics, hospitals and diagnostic centres in Kolkata: healthcare SEO, Google Maps, websites from ₹4,999, medical content and videos.",
+    h1: "Digital Marketing and Personal Branding for Doctors, Dentists, Clinics and Hospitals in Kolkata",
     intro:
       "Digital marketing for doctors means being easy to find and easy to trust before the first visit. Patients look up your name on Google, check the clinic on Maps, and watch how you explain things. SO Digital builds doctor websites, manages Google profiles, films short educational videos and runs SEO for doctors, dentists, clinics, hospitals and diagnostic centres in Kolkata.",
     challenges: [
@@ -66,6 +67,93 @@ export const moreIndustries = [
           "A clinic with several doctors needs structure: a page for each doctor and department, one Google profile for the facility, clear test and package information, and a website that loads quickly on a patient's phone. For dental clinics, before-you-visit information about pain, time and number of sittings does more than any discount poster. For diagnostic centres, home collection, report timings and the nearest branch should be answered in the first five seconds.",
         ],
       },
+      // 25 Dec 2026: Search Console (3 months) showed this page at about position 84 for 725 impressions spread over
+      // "digital marketing agency in kolkata for <speciality>" searches (surgeons, dermatologists, dental clinics,
+      // diagnostic centres, gynaecologists, urologists, ENT, cardiologists…), plus "healthcare seo in kolkata" and
+      // "medical content creation in kolkata". These sections answer them. Still no doctor client is claimed.
+      {
+        id: "by-speciality",
+        h2: "Digital marketing for every speciality",
+        paras: [
+          "Patients search differently for a dentist than for a heart surgeon. A dentist is often chosen from the map on the same day; a surgeon is usually searched by name after a referral. So the work changes with the speciality.",
+        ],
+        table: {
+          columns: ["Speciality", "What patients search", "What we focus on"],
+          rows: [
+            ["Dentists and dental clinics", "“Dentist near me”, “root canal cost”, “braces in Salt Lake”", "Treatment pages, Google Maps for each clinic, clear answers about pain and sittings"],
+            ["Dermatologists, skin, hair and cosmetic clinics", "“Skin doctor near me”, “hair fall treatment in Kolkata”", "Treatment pages, short explainer videos, Instagram"],
+            ["Gynaecologists and obstetricians", "The doctor's name, “gynaecologist near me”, pregnancy questions", "Name search, chamber timings on Maps, question-and-answer videos"],
+            ["Paediatricians and paediatric surgeons", "“Child specialist near me”, “child doctor in Salt Lake”", "Every chamber on Maps, clear timings, answers written for parents"],
+            ["General, laparoscopic and GI surgeons", "The surgeon's name with the hospital, “hernia surgery in Kolkata”", "Procedure pages that explain recovery, hospital and chamber details"],
+            ["Orthopaedic and spine surgeons", "“Knee replacement in Kolkata”, “back pain doctor near me”", "Procedure pages, recovery videos, Google Maps"],
+            ["ENT, eye and urology surgeons", "“ENT doctor near me”, “cataract surgery in Kolkata”, “kidney stone treatment”", "One page for each common procedure, name search"],
+            ["Cardiologists, neurologists and neurosurgeons", "The doctor's name and hospital, “heart specialist in Kolkata”", "Doctor profiles that match everywhere, articles patients can read"],
+            ["Oncologists and surgical oncologists", "The doctor's name and hospital, second-opinion searches", "A calm, clear website and consistent profiles"],
+            ["Diagnostic centres and pathology labs", "“Blood test home collection near me”, “MRI near me”, test names", "Test and branch pages, home collection details, Maps for each branch"],
+            ["Physiotherapy and hearing aid clinics", "“Physiotherapist near me”, “hearing test near me”", "Google Maps, short how-it-works videos, booking buttons"],
+            ["Multispecialty and superspecialty hospitals", "A department with the area, doctors' names", "A page for each department and doctor, one Google profile, a fast mobile site"],
+          ],
+        },
+      },
+      {
+        id: "healthcare-seo",
+        h2: "Healthcare SEO in Kolkata",
+        paras: [
+          "Healthcare SEO is getting a doctor, clinic or hospital found for three kinds of search: the doctor's name, the speciality with the area, and the health question itself. Patients search on the day they need help, mostly on their phones, so a fast page with clear timings matters as much as the ranking.",
+        ],
+        list: [
+          "Your own website first when patients search your name",
+          "Pages for the speciality with the area, such as a child specialist in Salt Lake or a dentist in New Town",
+          "A Google Business Profile for each chamber or branch, with duplicates removed",
+          "Structured data for doctors, clinics and departments, so Google and AI assistants read your details correctly",
+          "The same name, qualifications and timings on every directory patients use",
+          "A monthly report that counts calls, WhatsApp messages and direction requests",
+        ],
+        links: [
+          { href: "/services/seo-geo-aeo", label: "SEO in Kolkata" },
+          { href: "/seo-charges-per-month", label: "SEO charges per month" },
+        ],
+      },
+      {
+        id: "medical-content",
+        h2: "Medical content creation in Kolkata",
+        paras: [
+          "Patients trust the doctor who explains things clearly. We turn the questions your patients ask every day into articles, short videos and posters, in Bengali, Hindi or English. You check every piece before it goes out, so nothing is published in your name without your approval.",
+        ],
+        list: [
+          "Articles on the conditions and treatments you see most",
+          "Short question-and-answer videos filmed at your clinic in one sitting",
+          "Health-day and awareness posters, from ₹199 a design",
+          "Reel edits with captions, from ₹299 a video",
+          "Doctor portraits and clinic photos you can use everywhere",
+        ],
+        links: [
+          { href: "/poster-banner-design-price", label: "Poster design price" },
+          { href: "/reel-editing-price", label: "Reel editing price" },
+        ],
+      },
+      {
+        id: "dental-clinics",
+        h2: "Digital marketing for dental clinics",
+        list: [
+          "A page for each treatment: root canal, implants, braces and aligners, cleaning, children's dentistry",
+          "Clear answers about pain, the number of sittings and time, which patients want before they ask the price",
+          "A Google Maps listing with real photos of the chair, the waiting area and the team",
+          "Asking for a review at the right moment, after a good visit",
+          "Reels that show the clinic is clean and calm",
+        ],
+      },
+      {
+        id: "diagnostic-centres",
+        h2: "Digital marketing for diagnostic centres and pathology labs",
+        list: [
+          "A page for common tests and health packages, with how to prepare",
+          "Each branch on Google Maps with its own hours and phone number",
+          "Home collection areas and timings stated clearly",
+          "Report timings and how reports are delivered, answered upfront",
+          "WhatsApp booking from every page",
+        ],
+      },
     ],
     essentials: {
       title: "What a doctor's website needs",
@@ -92,6 +180,9 @@ export const moreIndustries = [
       { q: "Do you do SEO for doctors in Kolkata?", a: "Yes. We work on three things: your name, your speciality with your area (such as “child specialist in Salt Lake”), and the health questions your patients ask. A local SEO plan starts at ₹1,999 a month." },
       { q: "I have no time to make videos. Can it still work?", a: "Yes. We plan the questions, come to your clinic, and film several answers in one sitting. You don't need to write or memorise a script." },
       { q: "Do you work with dentists, physiotherapists and diagnostic centres too?", a: "Yes, and with clinics, nursing homes, eye hospitals, skin and hair clinics, homeopathy and Ayurveda practices." },
+      { q: "Which is the best digital marketing agency for doctors in Kolkata?", a: "Choose one that understands how patients search, keeps your website and Google profiles in your name, and tells you what it will do each month. SO Digital publishes its prices and its client reviews, so you can check both before you call." },
+      { q: "Do you do healthcare SEO for hospitals and diagnostic centres?", a: "Yes. We build pages for each department, doctor, test or branch, set up a Google profile for each location, and track calls, messages and direction requests every month." },
+      { q: "Can you create medical content for my clinic?", a: "Yes. We write articles, film short videos and design posters from the questions your patients ask, in Bengali, Hindi or English. You approve every piece before it's published." },
     ],
     services: ["personal-branding", "seo-geo-aeo", "google-business-profile", "web-development", "videography-reels-shoots", "social-media-marketing"],
   },

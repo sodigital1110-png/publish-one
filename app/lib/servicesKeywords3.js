@@ -24,7 +24,10 @@ export const keywordAdditions3 = {
           "People now find businesses in three places: Google's normal results, answer boxes and voice answers, and AI answers from ChatGPT, Gemini and Google AI Overviews. SEO gets your pages ranking. AEO (answer engine optimisation) shapes your pages so they can be quoted as the direct answer. GEO (generative engine optimisation) makes your business easy for AI tools to understand and cite.",
           "Our SEO service includes AI search optimisation alongside Google SEO, so you don't have to hire three different specialists. If AI search is your main goal, see our dedicated AI SEO, GEO and AEO service.",
         ],
-        links: [{ href: "/services/ai-seo-services-india", label: "AI SEO, GEO and AEO services in India" }],
+        links: [
+          { href: "/services/ai-seo-services-india", label: "AI SEO, GEO and AEO services in India" },
+          { href: "/seo-charges-per-month", label: "SEO charges per month in India" },
+        ],
       },
       {
         id: "first-three-months",

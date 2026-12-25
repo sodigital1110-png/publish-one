@@ -1,6 +1,7 @@
 import { site } from "./site";
 import { gapPages } from "./gapPages";
 import { gapPages2 } from "./gapPages2";
+import { gapPages3 } from "./gapPages3";
 
 // Landing pages for the ways people qualify "digital marketing agency in Kolkata" (keyword research, 29 Nov 2026).
 // Google India autocomplete confirms each phrase is searched: "affordable digital marketing company in kolkata" (Google
@@ -20,6 +21,7 @@ const office = `${site.address.streetLines[1].split(", ").pop()}, ${site.address
 const corePages = [
   {
     slug: "affordable-digital-marketing-company-kolkata",
+    updated: "2026-12-25",
     name: "Affordable digital marketing",
     metaTitle: "Affordable Digital Marketing Company in Kolkata",
     metaDescription:
@@ -50,11 +52,11 @@ const corePages = [
           "You don't need a full package to start. Pick the one service your business needs most this month. Each link below shows the price and exactly what it includes.",
         ],
         angles: [
-          { heading: "SEO from ₹1,999 a month", text: "A starter local SEO plan, so customers in your area find you on Google and in AI answers. It starts with a free audit of your website.", href: "/services/seo-geo-aeo", label: "SEO services" },
+          { heading: "SEO from ₹1,999 a month", text: "A starter local SEO plan, so customers in your area find you on Google and in AI answers. It starts with a free audit of your website.", href: "/seo-charges-per-month", label: "SEO charges explained" },
           { heading: "Websites from ₹4,999", text: "A one-time price for a starter business website with call and WhatsApp buttons. Domain and hosting are separate yearly costs.", href: "/website-under-5000", label: "What ₹4,999 gets you" },
           { heading: "Social media page handling", text: "Post designs from ₹199 and reel edits from ₹299, so you can work out most of your monthly cost before you call us.", href: "/social-media-handling-charges", label: "Page handling charges" },
           { heading: "Reels editing from ₹299", text: "Short videos edited for Instagram, Facebook and YouTube Shorts, with Bengali, Hindi or English captions.", href: "/reel-editing-price", label: "Reel editing prices" },
-          { heading: "Banner and poster design from ₹199", text: "Social media posts, offer banners and posters. Monthly packs cost less per design.", href: "/services/graphic-design", label: "Graphic design" },
+          { heading: "Banner and poster design from ₹199", text: "Social media posts, offer banners and posters. Monthly packs cost less per design.", href: "/poster-banner-design-price", label: "Design price list" },
           { heading: "Facebook and Instagram ads", text: "You set the daily budget and pay Meta directly. We show you what to boost, for whom, and when not to boost at all.", href: "/facebook-instagram-boosting-price", label: "Boosting price guide" },
         ],
       },
@@ -82,6 +84,7 @@ const corePages = [
         ],
         cases: ["sougato-edutorial", "biswas-retail-group", "waggish-travels"],
         links: [
+          { href: "/digital-marketing-charges", label: "Sample monthly packages and charges" },
           { href: "/reviews", label: "Read what our clients say" },
           { href: site.google.profile, label: "Read our 40+ Google reviews ↗" },
         ],
@@ -350,7 +353,7 @@ const corePages = [
   },
 ];
 
-// Every landing page that lives at the root of the site: the four above plus the keyword-gap pages (app/lib/gapPages.js, gapPages2.js).
-export const agencyPages = [...corePages, ...gapPages, ...gapPages2];
+// Every landing page that lives at the root of the site: the four above plus the keyword-gap pages (app/lib/gapPages.js, gapPages2.js, gapPages3.js).
+export const agencyPages = [...corePages, ...gapPages, ...gapPages2, ...gapPages3];
 
 export const getAgencyPage = (slug) => agencyPages.find((p) => p.slug === slug);

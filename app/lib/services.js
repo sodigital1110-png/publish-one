@@ -260,7 +260,7 @@ const baseContent = [
     ],
     relatedPosts: ["video-content-strategy-for-brands"],
     relatedServices: ["meta-ads", "graphic-design", "wedding-videography", "logo-brand-identity"],
-    relatedCaseStudies: ["sc-solar", "carbonex", "sougato-edutorial"],
+    relatedCaseStudies: ["sc-solar", "carbonex", "sougato-edutorial", "kolom-kolkata"],
   },
   {
     slug: "logo-brand-identity",

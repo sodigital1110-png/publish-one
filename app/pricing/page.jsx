@@ -117,8 +117,20 @@ export default function PricingPage() {
                 what to check before hiring an affordable digital marketing company in Kolkata
               </Link>
               . Or see each price explained:{" "}
+              <Link href="/digital-marketing-charges" className={styles.inlineLink}>
+                digital marketing charges per month
+              </Link>
+              ,{" "}
+              <Link href="/seo-charges-per-month" className={styles.inlineLink}>
+                SEO charges per month
+              </Link>
+              ,{" "}
               <Link href="/website-under-5000" className={styles.inlineLink}>
                 a website under ₹5,000
+              </Link>
+              ,{" "}
+              <Link href="/poster-banner-design-price" className={styles.inlineLink}>
+                poster and banner design prices
               </Link>
               ,{" "}
               <Link href="/reel-editing-price" className={styles.inlineLink}>

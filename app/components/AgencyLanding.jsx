@@ -177,9 +177,11 @@ export function AgencyLanding({ slug }) {
   const path = `/${p.slug}`;
   const ui = { ...UI, ...p.ui };
   const translated = Boolean(p.lang);
+  // A page can carry its own `updated` date (ISO) when it changed after the site-wide CONTENT_UPDATED.
+  const modified = p.updated || CONTENT_UPDATED;
   const updated = translated && p.lang === "bn"
-    ? new Date(`${CONTENT_UPDATED}T00:00:00Z`).toLocaleDateString("bn-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
-    : longDate(CONTENT_UPDATED);
+    ? new Date(`${modified}T00:00:00Z`).toLocaleDateString("bn-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" })
+    : longDate(modified);
   const crumbs = [
     { name: ui.home, path: "/" },
     ...(p.places ? [{ name: "Areas we serve", path: "/areas-we-serve" }] : []),
@@ -200,7 +202,7 @@ export function AgencyLanding({ slug }) {
             url: absoluteUrl(path),
             name: p.h1,
             description: p.metaDescription,
-            dateModified: CONTENT_UPDATED,
+            dateModified: modified,
             about: { "@id": ORG_ID },
             mainEntity: { "@id": ORG_ID },
             inLanguage: p.lang || site.language,
@@ -243,7 +245,7 @@ export function AgencyLanding({ slug }) {
           <p className={styles.meta}>
             {translated ? "" : "By the "}
             <Link href="/about">{ui.by}</Link>{translated ? "" : `, ${site.address.locality}`} · {ui.updated}{" "}
-            <time dateTime={CONTENT_UPDATED}>{updated}</time>
+            <time dateTime={modified}>{updated}</time>
           </p>
 
           <dl className={styles.glance}>
