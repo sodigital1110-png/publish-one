@@ -11,6 +11,9 @@ import { homeFaqs, contactFaqs, kolkataAreas } from "./faqs";
 import { CONTENT_UPDATED } from "./updated";
 import { headlinePrices, inr, freeAudit, priceFor } from "./pricing";
 
+// The newest date on any page, not just the site-wide one.
+const LAST_UPDATED = [CONTENT_UPDATED, ...[...agencyPages, ...industries, ...caseStudies].map((p) => p.updated)].filter(Boolean).sort().pop();
+
 const url = (path) => `${SITE_URL}${path}`;
 
 function header() {
@@ -34,7 +37,7 @@ function header() {
     "- Budget: affordable, low-cost options for small businesses in Kolkata and Howrah (searches like 'cheap video editing near me' or 'affordable SEO services near me'), with published starting prices and free quotes within 24 hours",
     "- Also offered: wedding videography, pre-wedding shoots and wedding video editing; drone shoots (aerial video and photos); website hosting with domain and SSL set-up",
     `- Free offer: ${freeAudit.text}`,
-    `- Last updated: ${CONTENT_UPDATED}`,
+    `- Last updated: ${LAST_UPDATED}`,
   ];
 }
 
@@ -134,6 +137,19 @@ export function llmsFullTxt() {
     out.push(`### ${i.h1}`, "", `URL: ${url(`/industries/${i.slug}`)}`, "", i.intro, "", "What works:", "");
     out.push(...i.plays.map((p) => `- ${p.title}: ${p.text}`), "", "FAQ:", "");
     for (const f of i.faqs) out.push(`**${f.q}**`, "", f.a, "");
+  }
+
+  out.push("## Prices, local pages and how we work", "");
+  for (const p of agencyPages) {
+    out.push(`### ${p.h1}`, "", `URL: ${url(`/${p.slug}`)}`, "", p.lead, "");
+    for (const sec of p.sections) {
+      if (!sec.table && !sec.list) continue;
+      out.push(`#### ${sec.h2}`, "", ...(sec.paras || []).flatMap((t) => [t, ""]));
+      if (sec.list) out.push(...sec.list.map((l) => `- ${l}`), "");
+      if (sec.table) out.push(`| ${sec.table.columns.join(" | ")} |`, `|${sec.table.columns.map(() => " --- ").join("|")}|`, ...sec.table.rows.map((r) => `| ${r.join(" | ")} |`), "");
+    }
+    out.push("FAQ:", "");
+    for (const f of p.faqs) out.push(`**${f.q}**`, "", f.a, "");
   }
 
   out.push("## Case studies", "");

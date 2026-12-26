@@ -68,7 +68,7 @@ export const AboutPageSection = () => {
                         <div className="titlebox-gradient" />
                         <h1 className="headline white" ref={titleRef}>Built On Strategy. Driven By Results.</h1>
                     </div>
-                    <p className="description grey" ref={descriptionRef}>SO Digital is a full-service digital agency{/* founded by two passionate creators — Diganta Das & Swatyik Kundu */}. We blend data, design, and digital strategy to help brands grow powerfully in a competitive world. Based in Kolkata, West Bengal, we work with startups, SMEs and established brands.</p>
+                    <p className="description grey" ref={descriptionRef}>SO Digital is a full-service digital agency{/* founded by two passionate creators — Diganta Das & Swatyik Kundu */}. We blend data, design, and digital strategy to help brands grow powerfully in a competitive world. From our office in Krishnapur, Kolkata, we build websites and apps, run SEO, Meta Ads and Google Ads, manage social media, and design and film for startups, SMEs and established brands across India.</p>
                 </div>
                 <div className="about-divider" ref={lineRef} />
             </div>

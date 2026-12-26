@@ -21,6 +21,7 @@ export const gapPages2 = [
   // ───────────── Page handling charges ─────────────
   {
     slug: "social-media-handling-charges",
+    updated: "2026-12-26",
     name: "Social media page handling charges",
     eyebrow: "Low-cost page management",
     metaTitle: "Instagram & Facebook Page Handling Charges",
@@ -28,7 +29,7 @@ export const gapPages2 = [
       "Instagram and Facebook page handling charges in India: posts from ₹199, reels from ₹299, what's included each month and how to pay less. Kolkata and online.",
     h1: "Instagram and Facebook Page Management at Low Prices",
     lead:
-      "Page handling charges depend on how many posts and reels you need and who makes them. At SO Digital a post design starts at ₹199 and a reel edit at ₹299, so you can work out most of your monthly cost before you call us. Posting, replies and ads are quoted on top, in writing, within 24 hours.",
+      `Page handling charges depend on how many posts and reels you need and who makes them. At SO Digital, a digital marketing agency in Kolkata, a post design starts at ₹199 and a reel edit at ₹299, so 8 posts and 2 reels a month start at ${plan(8, 2)}. Posting, replies and ads are quoted on top, in writing, within 24 hours.`,
     priceTag: { ...startingPrices["graphic-design"], unit: "per post design" },
     service: { name: "Social media page management", area: "india" },
     noAudit: true,
@@ -159,6 +160,7 @@ export const gapPages2 = [
   // ───────────── Boosting price ─────────────
   {
     slug: "facebook-instagram-boosting-price",
+    updated: "2026-12-26",
     name: "Facebook and Instagram boosting price",
     eyebrow: "Boosting and page promotion",
     metaTitle: "Facebook & Instagram Boost Price in India",
@@ -166,7 +168,7 @@ export const gapPages2 = [
       "Facebook page boost price and Instagram page promotion cost in India: how the daily budget works, what to spend first, and when not to boost at all.",
     h1: "Facebook Boost and Instagram Page Promotion Price in India",
     lead:
-      "There's no fixed price for boosting a Facebook page or an Instagram post. You choose how much to spend each day and for how many days, and the app shows the smallest amount it will accept and the people you may reach before you pay. So the useful question isn't what a boost costs. It's what you should boost, for whom, and what you get back.",
+      "There's no fixed price for boosting a Facebook page or an Instagram post: you choose the daily budget. For a small shop in India, SO Digital, a digital marketing agency in Kolkata, suggests ₹100 to ₹500 a day for about five days as a first test. The app shows the smallest amount it will accept and the people you may reach before you pay. So the useful question isn't what a boost costs. It's what you should boost, for whom, and what you get back.",
     service: { name: "Facebook and Instagram post boosting and page promotion", area: "india" },
     noAudit: true,
     sections: [

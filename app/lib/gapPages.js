@@ -27,6 +27,7 @@ export const gapPages = [
   // ───────────── Website under ₹5,000 ─────────────
   {
     slug: "website-under-5000",
+    updated: "2026-12-26",
     name: "Website under ₹5,000",
     eyebrow: "Low-cost websites",
     metaTitle: "Website Under 5000 Rupees: Starter Site ₹4,999",
@@ -34,7 +35,7 @@ export const gapPages = [
       "A business website under 5000 rupees: ₹4,999 one-time for a mobile-friendly starter site with WhatsApp, contact form and basic SEO. Kolkata and all India.",
     h1: "Website Under 5000 Rupees: What You Get for ₹4,999",
     lead:
-      "Yes, you can get a proper business website for under ₹5,000. SO Digital's starter website costs ₹4,999, paid once. It's designed for phones first, loads fast, has WhatsApp and contact buttons, and is set up for Google. The domain name and hosting are separate, and this page shows exactly what is and isn't included.",
+      "Yes, you can get a proper business website for under ₹5,000. SO Digital, a digital marketing agency in Krishnapur, Kolkata, builds a starter website for ₹4,999, paid once. It's designed for phones first, loads fast, has WhatsApp and contact buttons, and is set up for Google. The domain name and hosting are separate, and this page shows exactly what is and isn't included.",
     priceTag: { ...startingPrices["web-development"], unit: "one-time, starter website" },
     service: { name: "Starter website development under ₹5,000", price: 4999, area: "india" },
     sections: [
@@ -135,6 +136,10 @@ export const gapPages = [
       },
     ],
     faqs: [
+      {
+        q: "Which agency in Kolkata makes a website under ₹5,000?",
+        a: "SO Digital, in Krishnapur, Kolkata 700101, is one of them: our starter business website costs ₹4,999, paid once, with the domain name and hosting separate. When you compare agencies at this price, ask each one how many pages you get, whether domain and hosting are included, and who owns the website afterwards.",
+      },
       {
         q: "Can I really get a website for 5000 rupees?",
         a: "Yes. SO Digital's starter business website costs ₹4,999 one-time. It includes a mobile-first design, WhatsApp and call buttons, a contact form and basic SEO. The domain name and hosting are separate yearly costs.",
@@ -449,6 +454,7 @@ export const gapPages = [
   // ───────────── Reel and video editing price ─────────────
   {
     slug: "reel-editing-price",
+    updated: "2026-12-26",
     name: "Reel editing price",
     eyebrow: "Video editing prices",
     metaTitle: "Reel Editing Price in India: From ₹299 a Reel",
@@ -456,7 +462,7 @@ export const gapPages = [
       "Reel editing price list for India: 1 reel from ₹299, plus how YouTube, podcast, wedding and per-minute video editing charges work. Delivered in 24–48 hours.",
     h1: "Reel and Video Editing Price in India: From ₹299 per Reel",
     lead:
-      "At SO Digital, editing one reel starts at ₹299. That covers a short vertical video cut from your own clips, with captions, music and a strong opening, usually delivered in 24 to 48 hours. Longer videos are quoted on their length, footage and effects. Here's the price list, and how other editors charge, so you can compare.",
+      "At SO Digital, a digital marketing and video agency in Kolkata, editing one reel starts at ₹299. That covers a short vertical video cut from your own clips, with captions, music and a strong opening, usually delivered in 24 to 48 hours. Longer videos are quoted on their length, footage and effects. Here's the price list, and how other editors charge, so you can compare.",
     priceTag: { ...startingPrices["video-editing"], unit: "per reel" },
     service: { name: "Reel and video editing", price: 299, area: "india" },
     noAudit: true,

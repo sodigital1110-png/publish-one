@@ -55,6 +55,8 @@ export function organizationSchema(services = []) {
     name: site.name,
     url: HOME_URL,
     slogan: site.tagline,
+    // Other companies use similar names (sodigital.in, sodigital.co.in), so say which one this is.
+    disambiguatingDescription: `The ${site.name} in Krishnapur, ${site.address.locality}, ${site.address.region}, at ${new URL(HOME_URL).host}`,
     description: site.description,
     logo: { "@type": "ImageObject", url: absoluteUrl(site.logoMark), width: 512, height: 512 },
     image: absoluteUrl(site.ogImage),

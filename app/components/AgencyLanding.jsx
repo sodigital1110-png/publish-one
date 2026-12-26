@@ -12,7 +12,7 @@ import { responsiveImage, imageSize } from "../lib/images";
 import { headlinePrices, inr, freeAudit } from "../lib/pricing";
 import { site, absoluteUrl, serviceArea } from "../lib/site";
 import { CONTENT_UPDATED, longDate } from "../lib/updated";
-import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID } from "../lib/seo";
+import { pageMetadata, JsonLd, graph, breadcrumbSchema, faqSchema, ORG_ID } from "../lib/seo";
 
 // Shared layout for the landing pages at the root of the site: "… digital marketing agency in Kolkata" (app/lib/agencyPages.js)
 // and the price, local and Bengali/Hindi pages (app/lib/gapPages.js).
@@ -204,7 +204,8 @@ export function AgencyLanding({ slug }) {
             description: p.metaDescription,
             dateModified: modified,
             about: { "@id": ORG_ID },
-            mainEntity: { "@id": ORG_ID },
+            // Price and service pages are about the service; the agency pages are about the business.
+            mainEntity: { "@id": p.service ? `${absoluteUrl(path)}#service` : ORG_ID },
             inLanguage: p.lang || site.language,
             areaServed: area,
           },
@@ -228,7 +229,8 @@ export function AgencyLanding({ slug }) {
                 }
               : undefined,
           },
-          breadcrumbSchema(crumbs)
+          breadcrumbSchema(crumbs),
+          p.faqs?.length && faqSchema(p.faqs)
         )}
       />
       <main id="main-content" className={styles.page} lang={p.lang}>
