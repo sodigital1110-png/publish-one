@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "What is the banner design price in Kolkata?",
-    a: "Banner and social media post designs start at ₹199 each. Large-format print banners, packaging and monthly packs are quoted upfront.",
+    a: "Banner and social media post designs start at ₹199 each. Logos start at ₹1,999, product labels at ₹2,999, pouches and boxes at ₹4,999, and full product branding at ₹9,999. Large-format print banners and monthly packs are quoted upfront.",
   },
   {
     q: "How much does video editing cost?",
@@ -131,6 +131,14 @@ export default function PricingPage() {
               ,{" "}
               <Link href="/poster-banner-design-price" className={styles.inlineLink}>
                 poster and banner design prices
+              </Link>
+              ,{" "}
+              <Link href="/logo-design-price-kolkata" className={styles.inlineLink}>
+                logo design price
+              </Link>
+              ,{" "}
+              <Link href="/packaging-design-kolkata" className={styles.inlineLink}>
+                packaging design price
               </Link>
               ,{" "}
               <Link href="/photographer-in-kolkata" className={styles.inlineLink}>

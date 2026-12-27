@@ -1,5 +1,5 @@
 import { site } from "./site";
-import { startingPrices, photoshoot, inr } from "./pricing";
+import { startingPrices, photoshoot, designPrices, inr } from "./pricing";
 import { gapPages } from "./gapPages";
 import { photos } from "./photography";
 import { creatives } from "./portfolio";
@@ -20,7 +20,8 @@ import { creatives } from "./portfolio";
 //   "coaching / tuition / admission banner design (bangla)"                      → /coaching-admission-banner-design
 //   "packaging design company in kolkata", "product packaging design price in india"      → /packaging-design-kolkata
 //   "logo design price in kolkata / india", "logo designer near me"                     → /logo-design-price-kolkata
-// No logo or packaging price is published: add one to pricing.js if the owner sets it.
+// Logo ₹1,999, label ₹2,999, pouch or box ₹4,999, full branding ₹9,999 (owner, 28 Dec 2026): change them in pricing.js, and
+// in the titles and descriptions here.
 // Many "… banner design" searches want free templates, so the pages aim at people who want one made for them.
 // SO Digital designs banners; it doesn't print them.
 // Venue fees are quoted only from the venue's own website, with the date checked. Recheck Eco Park's page before each
@@ -663,15 +664,16 @@ export const gapPages5 = [
     updated: day,
     name: "Packaging design in Kolkata",
     eyebrow: "Product packaging",
-    metaTitle: "Packaging Design Company in Kolkata: Box & Pouch",
+    metaTitle: "Packaging Design Company in Kolkata from ₹2,999",
     metaDescription:
-      "Packaging design company in Kolkata for pouches, boxes, labels and wrappers. See a full pack we designed, what decides the price, and what printers need.",
+      "Packaging design company in Kolkata: labels from ₹2,999, pouches and boxes from ₹4,999, full product branding from ₹9,999. See a complete pack we designed.",
     h1: "Packaging Design Company in Kolkata for Pouches, Boxes and Labels",
     lead:
-      "SO Digital designs product packaging in Kolkata: pouches, boxes, labels and wrappers, with the logo and print files included if you need them. Below is a complete pack we designed for Stay Safe, a sanitary pad brand. Send your product and its size, and we'll quote within 24 hours.",
+      "SO Digital designs product packaging in Kolkata: pouches, boxes, labels and wrappers, with the logo and print files included if you need them. Below is a complete pack we designed for Stay Safe, a sanitary pad brand. Labels start at ₹2,999, and pouches and boxes at ₹4,999.",
+    priceTag: designPrices.label,
     image: "/images/work/stay-safe-hero.webp",
     imageAlt: "Stay Safe sanitary pad packaging designed by SO Digital",
-    service: { name: "Product packaging design", area: "india" },
+    service: { name: "Product packaging design", price: designPrices.label.price, area: "india" },
     noAudit: true,
     sections: [
       {
@@ -683,7 +685,21 @@ export const gapPages5 = [
       },
       {
         id: "price",
-        h2: "Product packaging design price: what decides it",
+        h2: "Product packaging design price in India",
+        table: {
+          columns: ["Design", "Starts at", "What you get"],
+          rows: [
+            ["Label or sticker", inr(designPrices.label.price), "One label, two rounds of changes, print-ready file"],
+            ["Pouch or box", inr(designPrices.pack.price), "One pack, front and back, print-ready file, one mockup"],
+            ["Full product branding", inr(designPrices.branding.price), "Logo, colours, pattern, one complete pack and mockups"],
+            ["Another flavour or size", "Quoted, and costs less", "The first design adapted, not started again"],
+          ],
+        },
+        paras: ["These are design prices. Printing, plates or cylinders are paid to your printer, so ask them for that price too before you choose five colours."],
+      },
+      {
+        id: "price-factors",
+        h2: "What makes a pack cost more or less",
         table: {
           columns: ["Question", "Costs less", "Costs more"],
           rows: [
@@ -694,7 +710,6 @@ export const gapPages5 = [
             ["Do you want 3D pictures?", "Flat design only", "Realistic mockups for your website and dealers"],
           ],
         },
-        paras: ["We quote after seeing the product, in writing, within 24 hours. Printing, plates or cylinders are paid to your printer, so ask them for that price too before you choose five colours."],
       },
       {
         id: "labels",
@@ -752,8 +767,8 @@ export const gapPages5 = [
       },
     ],
     faqs: [
-      { q: "How much does packaging design cost in Kolkata?", a: "It depends on the pack's shape, the number of products, and whether you need a logo, illustration or 3D pictures. Send SO Digital your product and size, and we'll send a written quote within 24 hours." },
-      { q: "What is the product label design price in India?", a: "It depends on the label's size, the number of flavours or sizes, and whether you need a logo or illustration too. Send SO Digital a photo of the product for a written quote within 24 hours. Printing is separate." },
+      { q: "How much does packaging design cost in Kolkata?", a: "At SO Digital, a label design starts at ₹2,999, a pouch or box at ₹4,999, and full product branding with a logo at ₹9,999. The final price depends on the shape, the number of products and any illustration, and you get it in writing within 24 hours." },
+      { q: "What is the product label design price in India?", a: "At SO Digital, a product label or sticker design starts at ₹2,999 for one label, with two rounds of changes and a print-ready file. Extra flavours cost less than the first. Printing is separate." },
       { q: "Do you print the packets too?", a: "No. We design and give print-ready files. Your pouch, box or label maker prints them, and we can answer their questions about the file." },
       { q: "Can you design packaging for food, masala or tea?", a: "Yes. We'll need your ingredients, weight and licence details for the back of the pack." },
       { q: "Can you design only a label for a jar or bottle?", a: "Yes. Send the jar's height and the distance around it, or its photo with a ruler beside it." },
@@ -775,13 +790,14 @@ export const gapPages5 = [
     updated: day,
     name: "Logo design price",
     eyebrow: "Logo design",
-    metaTitle: "Logo Design Price in Kolkata: What You Pay For",
+    metaTitle: "Logo Design Price in Kolkata: From ₹1,999",
     metaDescription:
-      "Logo design price in Kolkata and India: what changes the cost, which files you must get, and how to spot a copied logo. See our work and get a quote.",
+      "Logo design price in Kolkata from ₹1,999: two ideas, two rounds of changes and vector files. Full product branding from ₹9,999. See real logos we designed.",
     h1: "Logo Design Price in Kolkata, and What You Should Get for It",
     lead:
-      "Logo prices vary so much because the word covers two different things: a ready-made icon with your name typed below it, and a mark drawn for your business. SO Digital does the second. We quote on the number of ideas and files you need, in writing, within 24 hours.",
-    service: { name: "Logo design", area: "india" },
+      "Logo prices vary so much because the word covers two different things: a ready-made icon with your name typed below it, and a mark drawn for your business. SO Digital does the second, from ₹1,999, with two ideas, two rounds of changes and all the files you need.",
+    priceTag: startingPrices["logo-brand-identity"],
+    service: { name: "Logo design", price: startingPrices["logo-brand-identity"].price, area: "india" },
     noAudit: true,
     sections: [
       {
@@ -790,6 +806,7 @@ export const gapPages5 = [
         table: {
           columns: ["", "Free logo maker", "Logo designed for you", "Full product branding"],
           rows: [
+            ["Starts at", "Free", inr(startingPrices["logo-brand-identity"].price), inr(designPrices.branding.price)],
             ["Is it yours alone?", "Often not: others can pick the same icon", "Yes, drawn for you", "Yes"],
             ["What you get", "An image", "Vector files, colour and one-colour versions", "Logo, colours, fonts, patterns, pack or stationery"],
             ["Good for", "Testing an idea this week", "A shop, clinic, brand or company", "A product that will sit on a shelf"],
@@ -840,7 +857,7 @@ export const gapPages5 = [
       },
     ],
     faqs: [
-      { q: "What is the logo design price in Kolkata?", a: "There's no standard price. It depends on whether the logo is drawn for you, how many ideas you see, and which files and extras you get. SO Digital sends a written quote within 24 hours of a short brief." },
+      { q: "What is the logo design price in Kolkata?", a: "SO Digital's logo design starts at ₹1,999. That includes two ideas, two rounds of changes, and vector and PNG files in colour and one colour. Full product branding, with a complete pack, starts at ₹9,999." },
       { q: "Is there a logo designer near me?", a: "SO Digital's office is in Krishnapur, Kolkata, and most logo work happens over WhatsApp and calls. You see each version on your phone, wherever you are." },
       { q: "Can you make a Bengali logo?", a: "Yes. We can draw a Bengali version that matches the English one, which looks better than typing the name in a standard font." },
       { q: "Will you register my trademark?", a: "No, that's a lawyer's job. We give you the clean artwork they'll ask for." },

@@ -11,6 +11,13 @@ export const startingPrices = {
     label: "Banner & poster design",
     note: "Starts at ₹199 for a single social media banner or post design. The final price depends on the size, the number of designs and how much copy, illustration or photo editing is involved. Bulk packs for monthly social posts cost less per design.",
   },
+  // Logo, label, pack and branding prices agreed by the owner on 28 Dec 2026, with what each one includes.
+  "logo-brand-identity": {
+    price: 1999,
+    unit: "per logo",
+    label: "Logo design",
+    note: "Logo design starts at ₹1,999 with two ideas, two rounds of changes, vector and PNG files, and colour and one-colour versions. Full product branding starts at ₹9,999 and adds colours, a pattern, one complete pack and mockups. Extra ideas, languages and stationery are quoted before we start.",
+  },
   "video-editing": {
     price: 299,
     unit: "per video",
@@ -66,6 +73,13 @@ export const startingPrices = {
 // Photoshoots: set by the owner on 28 Dec 2026. Covers haldi, annaprashan, pre-wedding and couple photos, portfolios and
 // portraits. Full wedding-day photography is still quoted on events and hours.
 export const photoshoot = { price: 4999, unit: "per photoshoot", label: "Photoshoots" };
+
+// Product design prices (owner, 28 Dec 2026). Design only: printing is paid to the printer.
+export const designPrices = {
+  label: { price: 2999, unit: "per label design", label: "Label or sticker design" },
+  pack: { price: 4999, unit: "per pouch or box design", label: "Pouch or box design" },
+  branding: { price: 9999, unit: "per product", label: "Full product branding" },
+};
 
 export const priceFor = (slug) => startingPrices[slug];
 

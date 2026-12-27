@@ -614,7 +614,7 @@ export const keywordAdditions4 = {
         id: "product-branding",
         h2: "Product branding: from the name to the pack on the shelf",
         paras: [
-          "A service business can live with a logo and a website. A product can't: its packet is the salesperson. For Stay Safe, a sanitary pad brand, we designed the logo, an illustration, colours, four patterns, the outer pack and the inner wrapper as one family, so any piece is recognisable without the others.",
+          "A service business can live with a logo and a website. A product can't: its packet is the salesperson. For Stay Safe, a sanitary pad brand, we designed the logo, an illustration, colours, four patterns, the outer pack and the inner wrapper as one family, so any piece is recognisable without the others. Full product branding starts at ₹9,999.",
         ],
         table: {
           columns: ["Stage", "What we design", "Why it matters"],

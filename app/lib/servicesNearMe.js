@@ -67,7 +67,7 @@ export const nearMeFaqs = {
   },
   "logo-brand-identity": {
     q: "Where can I find an affordable logo designer near me in Kolkata?",
-    a: "SO Digital designs logos and brand identities for businesses across Kolkata and Howrah, and we work online, so you can review concepts on your phone. The cheapest logos from a template or an app often look like everyone else's, so we design original logos and quote on how many concepts and brand assets you need.",
+    a: "SO Digital designs logos and brand identities for businesses across Kolkata and Howrah, and we work online, so you can review concepts on your phone. The cheapest logos from a template or an app often look like everyone else's, so we design original logos, from ₹1,999 with two ideas and two rounds of changes.",
   },
   "website-development-india": {
     q: "Who offers affordable website development in India?",

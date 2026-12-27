@@ -265,7 +265,7 @@ const baseContent = [
   {
     slug: "logo-brand-identity",
     name: "Logo & Brand Identity",
-    metaTitle: "Logo Design & Branding Company in Kolkata",
+    metaTitle: "Logo Design & Branding Company Kolkata, ₹1,999",
     metaDescription:
       "Logo design and complete brand identity systems from SO Digital in Kolkata: logos, colour palettes, typography, brand guidelines and stationery.",
     h1: "Logo Design and Brand Identity Company in Kolkata",
@@ -406,7 +406,7 @@ const baseContent = [
         q: "Do you provide print-ready files?",
         a: "Yes. For print work we deliver high-resolution files in the formats printers ask for, with the correct dimensions and bleed, plus web-optimised versions for digital use. Tell us where the design will be printed and we'll prepare the files to match.",
       },
-      { q: "What is the banner design price in Kolkata?", a: "At SO Digital, banner and social media post designs start at just ₹199 each. Large-format print banners, packaging, illustration-heavy designs and monthly social media packs are quoted upfront based on size and quantity." },
+      { q: "What is the banner design price in Kolkata?", a: "At SO Digital, banner and social media post designs start at just ₹199 each. Logos start at ₹1,999, labels at ₹2,999 and pouches or boxes at ₹4,999. Large-format print banners, illustration-heavy designs and monthly packs are quoted upfront." },
     ],
     relatedPosts: ["logo-is-not-your-brand", "video-content-strategy-for-brands"],
     relatedServices: ["logo-brand-identity", "video-editing", "meta-ads"],

@@ -480,7 +480,7 @@ export const keywordAdditions = {
     faqs: [
       {
         q: "How much does logo design cost in Kolkata?",
-        a: "It depends on whether you need a logo only or a full brand identity with colours, fonts, stationery and guidelines, and on the number of concepts and revisions. We quote after a short brief, and you'll know exactly what files you get before we start.",
+        a: "Logo design at SO Digital starts at ₹1,999, with two ideas, two rounds of changes and vector files. Full product branding, with colours, a pattern and one complete pack, starts at ₹9,999. Extra ideas, stationery and guidelines are quoted before we start.",
       },
     ],
   },

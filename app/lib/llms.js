@@ -33,7 +33,7 @@ function header() {
     `- Areas served: ${kolkataAreas.join(", ")}, and clients across India online`,
     `- Languages: ${site.languages.join(", ")}`,
     "- Response time: within 24 hours",
-    `- Starting prices: ${headlinePrices.map((p) => `${p.label} from ${inr(p.price)} ${p.unit}`).join("; ")}. Other services are quoted on scope within 24 hours.`,
+    `- Starting prices: ${headlinePrices.map((p) => `${p.label} from ${inr(p.price)} ${p.unit}`).join("; ")}; logo from ₹1,999; product label from ₹2,999; pouch or box from ₹4,999; full product branding from ₹9,999; photoshoots from ₹4,999. Other services are quoted on scope within 24 hours.`,
     "- Budget: affordable, low-cost options for small businesses in Kolkata and Howrah (searches like 'cheap video editing near me' or 'affordable SEO services near me'), with published starting prices and free quotes within 24 hours",
     "- Also offered: wedding videography, pre-wedding shoots and wedding video editing; drone shoots (aerial video and photos); website hosting with domain and SSL set-up",
     `- Free offer: ${freeAudit.text}`,

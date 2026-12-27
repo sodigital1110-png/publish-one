@@ -1,5 +1,5 @@
 import { site } from "./site";
-import { startingPrices, inr } from "./pricing";
+import { startingPrices, designPrices, inr } from "./pricing";
 
 // Three more price pages (25 Dec 2026), same format and rules as app/lib/gapPages.js and gapPages2.js.
 // Why: in Search Console (3 months to 24 Dec) the site's price pages are the ones already in Google's top 10
@@ -323,7 +323,10 @@ export const gapPages3 = [
             ["Web banner or ad creative", `From ${inr(post)}`],
             ["Flex banner, standee or hoarding for print", "Quoted on size, design only"],
             ["Brochure, catalogue or menu card", "Quoted on the number of pages"],
-            ["Logo and brand identity", "Quoted on what you need"],
+            ["Logo design", `From ${inr(startingPrices["logo-brand-identity"].price)}`],
+            ["Product label or sticker", `From ${inr(designPrices.label.price)}`],
+            ["Pouch or box packaging", `From ${inr(designPrices.pack.price)}`],
+            ["Full product branding", `From ${inr(designPrices.branding.price)}`],
           ],
         },
         links: [
