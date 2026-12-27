@@ -48,6 +48,8 @@ const popularLinks = [
   { href: "/digital-marketing-agency-new-town-rajarhat", label: "New Town" },
   { href: "/digital-marketing-agency-dum-dum", label: "Dum Dum" },
   { href: "/digital-marketing-agency-barasat", label: "Barasat" },
+  { href: "/digital-marketing-agency-howrah", label: "Howrah" },
+  { href: "/digital-marketing-agency-south-kolkata", label: "South Kolkata" },
 ];
 
 // Every service page, straight from app/lib/services.js, so new services appear here automatically.

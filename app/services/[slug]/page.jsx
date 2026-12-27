@@ -92,7 +92,7 @@ export default async function ServicePage({ params }) {
             image: service.image ? absoluteUrl(service.image) : undefined,
             provider: { "@id": ORG_ID },
             areaServed,
-            dateModified: CONTENT_UPDATED,
+            dateModified: service.updated || CONTENT_UPDATED,
             offers: price
               ? {
                   "@type": "Offer",
@@ -129,7 +129,7 @@ export default async function ServicePage({ params }) {
             </p>
           )}
           <p className={styles.meta}>
-            By the <Link href="/about">SO Digital team</Link>, {site.address.locality} · Updated <time dateTime={CONTENT_UPDATED}>{longDate(CONTENT_UPDATED)}</time>
+            By the <Link href="/about">SO Digital team</Link>, {site.address.locality} · Updated <time dateTime={service.updated || CONTENT_UPDATED}>{longDate(service.updated || CONTENT_UPDATED)}</time>
           </p>
 
           {/* At a glance: what people comparing agencies (directory listings, "top 10" lists) look for first. */}

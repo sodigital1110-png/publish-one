@@ -89,7 +89,38 @@ export const keywordAdditions4 = {
   },
 
   "videography-reels-shoots": {
+    updated: "2026-12-27",
     sections: [
+      {
+        id: "shoot-areas",
+        h2: "Video shoots across Kolkata: where we film",
+        paras: [
+          "Our office is in Krishnapur, near VIP Road, and our crew comes to you. The area decides more than travel: light, noise, parking and permission are different in each one, so we plan for them before the day.",
+        ],
+        table: {
+          columns: ["Area", "Shoots that suit it", "What we plan for"],
+          rows: [
+            ["Salt Lake and Sector 5", "Company profiles, founder interviews, office tours", "Building permission and quiet rooms"],
+            ["New Town and Rajarhat", "Property videos, showrooms, cafés, car deliveries", "Wind on open roads, late afternoon light"],
+            ["Park Street and central Kolkata", "Restaurants, showrooms, street-style reels", "Crowds and parking, so we start early"],
+            ["South Kolkata: Gariahat, Behala, Garia", "Boutiques, jewellery, salons, coaching centres", "Small shops, so a small crew and compact lights"],
+            ["Dum Dum, Lake Town and VIP Road", "Clinics, workshops, sweet shops, events", "Traffic noise when someone speaks"],
+            ["Howrah", "Factories, warehouses, machinery", "Production timings and safety gear"],
+            ["Barasat and Barrackpore", "Schools, nursing homes, showrooms", "One full day, so travel is worth it"],
+          ],
+        },
+      },
+      {
+        id: "ad-shoot",
+        h2: "Ad shoots and product videos for brands",
+        paras: [
+          "An ad has one job: make someone want one thing. For Blue Gen we made a 10-second video ad that shows a tired workday, the tea pouch and a cup turning bright blue, then a 56-second version with a presenter. We plan the hook first, then film several openings, so you can test which one sells.",
+        ],
+        links: [
+          { href: "/works/blue-gen", label: "Blue Gen video ads" },
+          { href: "/services/meta-ads", label: "Run the ad on Instagram and Facebook" },
+        ],
+      },
       {
         id: "reel-shoot",
         h2: "Just need a reel shoot?",
@@ -98,14 +129,54 @@ export const keywordAdditions4 = {
         ],
         links: [
           { href: "/reel-shoot-kolkata", label: "Reel shoot in Kolkata: price and ideas" },
+          { href: "/factory-video-shoot-kolkata", label: "Factory and industrial video shoots" },
+          { href: "/expo-event-video-shoot-kolkata", label: "Expo stall and corporate event shoots" },
           { href: "/videographer-kolkata", label: "Videographer for events, birthdays and family occasions" },
           { href: "/reel-editing-price", label: "Reel editing price list" },
         ],
       },
     ],
+    faqs: [
+      {
+        q: "Which is the best video production company in Kolkata?",
+        a: "Watch finished films before you compare prices. Ask who will shoot and who will edit, how many final videos you'll get, and whether changes are included. SO Digital has made videos for Fortune (AWL Agri Business), SC Solar, Carbonex and Blue Gen, and you can watch them on this site.",
+      },
+      {
+        q: "Is there a video shoot company near me in Kolkata?",
+        a: "SO Digital's office is in Krishnapur, close to Salt Lake, New Town, Dum Dum and Lake Town. Our crew travels across Kolkata and Howrah, so tell us the place, date and what you want filmed, and we'll quote within 24 hours.",
+      },
+    ],
   },
 
   "video-editing": {
+    updated: "2026-12-27",
+    sections: [
+      {
+        id: "recent-edits",
+        h2: "What our video editors have worked on",
+        paras: [
+          "Judge an editor by finished videos, not a list of software. Every one of these is on our site, so you can watch it before you call.",
+        ],
+        table: {
+          columns: ["Type of edit", "Made for", "What it does"],
+          rows: [
+            ["Brand film", "SC Solar", "Tells the story of a solar manufacturer from its factory floor"],
+            ["Founder and explainer reels", "Carbonex", "Explain an engine service most drivers have never heard of"],
+            ["Teaching and admission reels", "Sougata Sir's Edutorial", "Turn lessons and test series into student enquiries"],
+            ["Video ads", "Blue Gen", "Sell a tea in 10 seconds, and again with a presenter in 56"],
+            ["Expo films", "Fortune (AWL)", "Show the stall, demos and visitors at IndusFood 2026"],
+            ["Audio dramas", "Kolom Kolkata", "Sound design for Bengali stories on YouTube"],
+          ],
+        },
+        links: [
+          { href: "/videos", label: "Watch all our videos" },
+          { href: "/works/sc-solar", label: "SC Solar" },
+          { href: "/works/carbonex", label: "Carbonex" },
+          { href: "/works/blue-gen", label: "Blue Gen" },
+          { href: "/youtube-thumbnail-design-price", label: "YouTube thumbnails from ₹199" },
+        ],
+      },
+    ],
     faqs: [
       {
         q: "What is the explainer video price in India?",
@@ -133,7 +204,186 @@ export const keywordAdditions4 = {
     ],
   },
 
+  "web-development": {
+    updated: "2026-12-27",
+    sections: [
+      {
+        id: "development-projects",
+        h2: "Websites, portals and apps we've developed",
+        paras: [
+          "Hiring a developer? Look at the hardest thing they've built. For us that's a travel portal: flight, hotel, holiday and bus search, travel API integration, a CRM module and custom features on one site.",
+        ],
+        table: {
+          columns: ["Project", "What we built", "Hard part"],
+          rows: [
+            ["Waggish Travels", "Travel portal, CRM module and brand identity", "TBO API, Razorpay payments and booking search"],
+            ["Tumyto", "Tiffin and home-food delivery app for Android and iPhone", "One service, live on both app stores"],
+            ["Sougata Sir's Edutorial", "Coaching website with subject, board and area pages", "Being found by parents near each centre"],
+            ["K.C. Ghosh & Associates", "Branding and website for a consultancy", "Earning trust before the first call"],
+          ],
+        },
+        links: [
+          { href: "/works/waggish-travels", label: "Waggish Travels portal" },
+          { href: "/works/tumyto", label: "Tumyto app" },
+          { href: "/works/sougato-edutorial", label: "Sougata Sir's Edutorial" },
+          { href: "/works/kc-ghosh-associates", label: "K.C. Ghosh & Associates" },
+          { href: "/coaching-institute-website", label: "Websites for coaching institutes" },
+        ],
+      },
+    ],
+  },
+
+  "travel-portal-development": {
+    updated: "2026-12-27",
+    sections: [
+      {
+        id: "waggish-portal",
+        h2: "A travel portal we built: Waggish Travels",
+        paras: [
+          "Waggish Travels sells flights, hotels, holidays and bus tickets. We designed the brand, built the portal, integrated the TBO travel API, connected Razorpay for payments, and added a CRM module and custom features. It's the most demanding kind of website we make, because prices change by the minute and a failed booking costs real money.",
+        ],
+        list: [
+          "Flight search: one way, return and multi-city, with traveller, class and fare type",
+          "Hotel, holiday package and bus search in the same place",
+          "Customer login and registration, plus a separate B2B section",
+          "Offers, packages and blog pages",
+          "A CRM module and custom features built for the agency",
+        ],
+        links: [{ href: "/works/waggish-travels", label: "Waggish Travels case study" }],
+      },
+      {
+        id: "api-integration",
+        h2: "Travel API integration: flights, hotels, buses and payments",
+        paras: [
+          "An API is how your website asks a supplier for live prices and seats. You sign up with the supplier, and we connect its API to your portal. Connecting is half the job. The rest is what happens when something goes wrong.",
+        ],
+        table: {
+          columns: ["Step", "What can go wrong", "What a good portal does"],
+          rows: [
+            ["Search", "The supplier answers slowly", "Shows results as they arrive, with a time limit"],
+            ["Price check", "The fare changes before payment", "Checks again and tells the customer first"],
+            ["Payment", "Money is taken, but the ticket fails", "Flags the booking and starts a refund"],
+            ["Ticket", "A name is misspelt", "Makes the customer confirm names before paying"],
+            ["Cancellation", "Airline and agency charges are confused", "Shows both before the customer agrees"],
+          ],
+        },
+        links: [
+          { href: "/services/custom-software-development", label: "Custom software development" },
+          { href: "/services/crm-software", label: "CRM software" },
+        ],
+      },
+      {
+        id: "portal-cost",
+        h2: "What decides travel portal development cost?",
+        list: [
+          "How many products you sell: flights only, or hotels, buses and packages too",
+          "How many supplier APIs we connect, and how good their documentation is",
+          "Whether agents log in, with markups, wallets and sub-agents",
+          "The CRM, reports and accounts your staff need",
+          "Supplier deposits and payment gateway fees, which you pay to those companies, not to us",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you do travel API integration?",
+        a: "Yes. We integrated the TBO travel API and Razorpay payments into the portal we built for Waggish Travels. You hold the contract with the supplier, and we connect its API to your website, test bookings and handle errors such as a changed fare or a failed ticket.",
+      },
+      {
+        q: "Can you do TBO flight API integration?",
+        a: "Yes. We've worked with the TBO API on the Waggish Travels portal. You open the account with TBO and get the API access in your company's name, and we connect it to your website and payment gateway, then test bookings before launch. TBO's own charges and deposits are paid to TBO, not to us.",
+      },
+      {
+        q: "Can the travel portal include a CRM?",
+        a: "Yes. We built a CRM module for Waggish Travels along with its portal. A travel CRM keeps enquiries, customers and follow-ups in one place, so your staff don't copy details from the website into a spreadsheet.",
+      },
+    ],
+  },
+
+  "custom-software-development": {
+    updated: "2026-12-27",
+    sections: [
+      {
+        id: "software-proof",
+        h2: "Custom development we've done",
+        paras: [
+          "For Waggish Travels we built a travel portal with TBO API integration, Razorpay payments, a CRM module and custom features. For Tumyto we developed a tiffin delivery app that's live on Google Play and the App Store. If your project joins several systems together, that's the kind of work these two needed.",
+        ],
+        links: [
+          { href: "/works/waggish-travels", label: "Waggish Travels portal" },
+          { href: "/works/tumyto", label: "Tumyto app" },
+          { href: "/services/travel-portal-development", label: "Travel portal development" },
+        ],
+      },
+    ],
+  },
+
+  "crm-software": {
+    updated: "2026-12-27",
+    sections: [
+      {
+        id: "travel-crm",
+        h2: "CRM for travel agencies and tour operators",
+        paras: [
+          "A travel enquiry has dates, passengers, a budget and three rounds of changes, and most ready-made CRMs have one box for all of it. We built a CRM module for Waggish Travels as part of its portal. A travel CRM should hold:",
+        ],
+        list: [
+          "Enquiry with destination, dates, travellers and budget",
+          "Every quotation sent, and which one the customer accepted",
+          "Reminders for payment dates, visas and documents",
+          "Repeat customers, and when they usually travel",
+        ],
+        links: [
+          { href: "/works/waggish-travels", label: "Waggish Travels case study" },
+          { href: "/services/travel-portal-development", label: "Travel portal development" },
+        ],
+      },
+    ],
+  },
+
   "wedding-videography": {
+    updated: "2026-12-27",
+    sections: [
+      {
+        id: "wedding-films",
+        h2: "Two wedding films we shot and edited",
+        paras: [
+          "Watch these before you ask anyone for a price. Look at whether the faces are sharp in low light, whether you can follow the rituals, and whether you'd watch it twice.",
+        ],
+        table: {
+          columns: ["Film", "Length", "What to look for"],
+          rows: [
+            ["Bengali wedding highlights", "75 seconds", "The bride getting ready, the rituals, family moments and the night stage"],
+            ["Pre-wedding film", "4 minutes 14 seconds", "Heritage buildings, banyan trees and the waterside, in traditional and western outfits"],
+          ],
+        },
+        links: [
+          { href: "/videos/bengali-wedding-film", label: "Watch the Bengali wedding film" },
+          { href: "/videos/pre-wedding-shoot-film", label: "Watch the pre-wedding film" },
+        ],
+      },
+      {
+        id: "wedding-cost",
+        h2: "Wedding videography cost in Kolkata: what changes the price",
+        paras: [
+          "Our wedding videography starts at ₹9,999 a day. These are the choices that move the price, so you can decide where to spend.",
+        ],
+        table: {
+          columns: ["Choice", "Costs less", "Costs more"],
+          rows: [
+            ["Events", "Wedding night only", "Gaye holud, wedding, reception and pre-wedding"],
+            ["Crew", "One videographer", "Two or more, for rituals and guests at once"],
+            ["Final films", "A highlights film", "Highlights, a full-length film and reels"],
+            ["Drone", "None", "Venue and procession, where flying is allowed"],
+            ["Delivery", "Normal schedule", "A next-day reel or edit"],
+          ],
+        },
+        links: [
+          { href: "/wedding-photographer-kolkata", label: "Wedding photography: see our photos" },
+          { href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoot: price and places" },
+        ],
+      },
+    ],
     faqs: [
       {
         q: "Do you have a wedding content creator in Kolkata?",

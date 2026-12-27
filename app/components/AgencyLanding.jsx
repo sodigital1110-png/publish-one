@@ -5,6 +5,7 @@ import { Breadcrumbs } from "./Breadcrumbs";
 import { FaqList } from "./FaqList";
 import { ContactCta } from "./ContactCta";
 import { ReelGallery } from "./ReelGallery";
+import { CreativeGallery } from "./CreativeGallery";
 import { agencyPages, getAgencyPage } from "../lib/agencyPages";
 import { getCaseStudy } from "../lib/caseStudies";
 import { videos } from "../lib/videos";
@@ -71,6 +72,11 @@ function Section({ sec, ui }) {
           </figure>
           {sec.image.caption && <p className={styles.meta} style={{ margin: "10px 0 20px" }}>{sec.image.caption}</p>}
         </>
+      )}
+      {sec.gallery && (
+        <div style={{ margin: "24px 0" }}>
+          <CreativeGallery items={sec.gallery} label={sec.h2} />
+        </div>
       )}
       {sec.list && (
         <ul className={styles.checkList}>

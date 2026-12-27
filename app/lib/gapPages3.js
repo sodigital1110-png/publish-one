@@ -540,7 +540,7 @@ export const gapPages3 = [
         links: [
           { href: "/services/video-editing", label: "Video editing" },
           { href: "/reel-editing-price", label: "Video and podcast editing prices" },
-          { href: "/poster-banner-design-price", label: "Thumbnail and poster design price" },
+          { href: "/youtube-thumbnail-design-price", label: "YouTube thumbnail design price" },
         ],
       },
     ],

@@ -306,6 +306,7 @@ export const gapPages = [
     ],
     moreLinks: [
       { href: "/website-under-5000", label: "Website under ₹5,000 (English)" },
+      { href: "/app-banane-ka-kharcha", label: "App banane ka kharcha" },
       { href: "/bn/website-toiri-khoroch", label: "ওয়েবসাইট তৈরির খরচ (বাংলা)" },
       { href: "/services/web-development", label: "Website design in Kolkata" },
       { href: "/works", label: "Hamara kaam" },
@@ -749,6 +750,7 @@ export const gapPages = [
           "Also: upanayan, sadh, griha pravesh, anniversaries and reunions",
           "A highlights film, a longer video and vertical clips for WhatsApp status",
         ],
+        links: [{ href: "/rice-ceremony-photography-kolkata", label: "Rice ceremony photography" }],
       },
       {
         id: "charges",

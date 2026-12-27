@@ -31,7 +31,7 @@ export default function sitemap() {
   return [
     page("/", 1, "weekly"), // https://so-digital.in/ (with the slash, matching the canonical and every Home link)
     page("/services", 0.9),
-    ...services.map((s) => page(`/services/${s.slug}`, 0.9)),
+    ...services.map((s) => page(`/services/${s.slug}`, 0.9, "monthly", s.updated || CONTENT_UPDATED)),
     page("/industries", 0.8),
     ...industries.map((i) => page(`/industries/${i.slug}`, 0.8, "monthly", i.updated || CONTENT_UPDATED)),
     page("/works", 0.8),

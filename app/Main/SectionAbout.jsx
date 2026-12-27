@@ -51,10 +51,19 @@ export const SectionAbout = () => (
         <Link href="/reel-editing-price" className="so-about-block-link">reel editing price list</Link>,{" "}
         <Link href="/social-media-handling-charges" className="so-about-block-link">low-cost page management</Link>, a{" "}
         <Link href="/reel-shoot-kolkata" className="so-about-block-link">reel shoot in Kolkata</Link> and{" "}
-        <Link href="/brochure-design-kolkata" className="so-about-block-link">brochure and catalogue design</Link>. Nearby? See
+        <Link href="/brochure-design-kolkata" className="so-about-block-link">brochure and catalogue design</Link>. Building something bigger? We develop{" "}
+        <Link href="/services/travel-portal-development" className="so-about-block-link">travel portals with API integration</Link>,{" "}
+        <Link href="/coaching-institute-website" className="so-about-block-link">coaching websites</Link> and{" "}
+        <Link href="/services/app-development" className="so-about-block-link">apps</Link>, and we&apos;re a{" "}
+        <Link href="/services/videography-reels-shoots" className="so-about-block-link">video production company</Link> filming{" "}
+        <Link href="/wedding-photographer-kolkata" className="so-about-block-link">weddings</Link>,{" "}
+        <Link href="/factory-video-shoot-kolkata" className="so-about-block-link">factories</Link> and{" "}
+        <Link href="/expo-event-video-shoot-kolkata" className="so-about-block-link">expo stalls</Link>. Nearby? See
         our work for <Link href="/digital-marketing-agency-salt-lake" className="so-about-block-link">Salt Lake and Sector 5</Link>,{" "}
         <Link href="/digital-marketing-agency-new-town-rajarhat" className="so-about-block-link">New Town and Rajarhat</Link>,{" "}
-        <Link href="/digital-marketing-agency-dum-dum" className="so-about-block-link">Dum Dum</Link> and{" "}
+        <Link href="/digital-marketing-agency-dum-dum" className="so-about-block-link">Dum Dum</Link>,{" "}
+        <Link href="/digital-marketing-agency-howrah" className="so-about-block-link">Howrah</Link>,{" "}
+        <Link href="/digital-marketing-agency-south-kolkata" className="so-about-block-link">South Kolkata</Link> and{" "}
         <Link href="/digital-marketing-agency-barasat" className="so-about-block-link">Barasat and Barrackpore</Link>.
       </p>
       <p className="big-description grey so-about-block-text">

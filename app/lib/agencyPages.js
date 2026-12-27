@@ -2,6 +2,7 @@ import { site } from "./site";
 import { gapPages } from "./gapPages";
 import { gapPages2 } from "./gapPages2";
 import { gapPages3 } from "./gapPages3";
+import { gapPages4 } from "./gapPages4";
 
 // Landing pages for the ways people qualify "digital marketing agency in Kolkata" (keyword research, 29 Nov 2026).
 // Google India autocomplete confirms each phrase is searched: "affordable digital marketing company in kolkata" (Google
@@ -353,7 +354,7 @@ const corePages = [
   },
 ];
 
-// Every landing page that lives at the root of the site: the four above plus the keyword-gap pages (app/lib/gapPages.js, gapPages2.js, gapPages3.js).
-export const agencyPages = [...corePages, ...gapPages, ...gapPages2, ...gapPages3];
+// Every landing page that lives at the root of the site: the four above plus the keyword-gap pages (app/lib/gapPages.js, gapPages2.js, gapPages3.js, gapPages4.js).
+export const agencyPages = [...corePages, ...gapPages, ...gapPages2, ...gapPages3, ...gapPages4];
 
 export const getAgencyPage = (slug) => agencyPages.find((p) => p.slug === slug);

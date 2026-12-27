@@ -1,0 +1,1030 @@
+import { site } from "./site";
+import { startingPrices, inr } from "./pricing";
+import { gapPages } from "./gapPages";
+import { photos } from "./photography";
+
+// Ten more gap pages (27–28 Dec 2026), same format and rules as app/lib/gapPages.js to gapPages3.js.
+// Why these: in Search Console (28 days to 25 Dec) the site already ranks for searches of the same kind,
+// "digital marketing agency in dum dum" (5.3), "… in salt lake" (7.0) and "website banane mein kitna kharcha aata hai"
+// (7.6). Google India autocomplete (27 Dec 2026) suggests each phrase below and no page here answered it:
+//   "digital marketing agency / company in howrah", "website designer in howrah"   → /digital-marketing-agency-howrah
+//   "digital marketing agency in garia / jadavpur / behala / tollygunge", "website design company in garia"
+//                                                                     → /digital-marketing-agency-south-kolkata
+//   "app banane ka kharcha", "ek app banane ka kharcha", "app banane ka kitna kharcha aata hai" (results are mostly
+//   machine-translated English articles)                                            → /app-banane-ka-kharcha
+//   "thumbnail design price in india", "youtube thumbnail design price"             → /youtube-thumbnail-design-price
+// South Kolkata is one page, not one per neighbourhood: near-identical town pages are doorway pages to Google.
+//   "coaching institute website (design)", "coaching centre website" (results are template sites, no agencies)
+//                                                                                  → /coaching-institute-website
+//   "factory video shoot", "plant shoot video"                                      → /factory-video-shoot-kolkata
+//   "exhibition stall video shoot kolkata" (we already ranked first with a page about something else), "corporate
+//   event video shoot in kolkata" (11)                                             → /expo-event-video-shoot-kolkata
+//   "wedding photographer in kolkata", "candid / bengali wedding photographer in kolkata" → /wedding-photographer-kolkata
+//   "rice ceremony photography kolkata", "annaprashan photography in kolkata"          → /rice-ceremony-photography-kolkata
+// No photography price is published yet: add one to pricing.js once the owner confirms it.
+// No client is named as being in Howrah or South Kolkata, because no case study says so.
+
+const phone = site.phoneDisplay;
+const post = startingPrices["graphic-design"].price;
+const reel = startingPrices["video-editing"].price;
+const hindiUi = gapPages.find((p) => p.slug === "website-banane-ka-kharcha").ui;
+
+export const gapPages4 = [
+  // ───────────── Local: Howrah ─────────────
+  {
+    slug: "digital-marketing-agency-howrah",
+    updated: "2026-12-27",
+    name: "Howrah",
+    eyebrow: "Howrah, Shibpur, Bally and Liluah",
+    areaId: "howrah",
+    metaTitle: "Digital Marketing Agency in Howrah",
+    metaDescription:
+      "Digital marketing agency for Howrah factories, wholesalers, shops and clinics: websites from ₹4,999, SEO from ₹1,999 a month, catalogues, factory films and ads.",
+    h1: "Digital Marketing Agency in Howrah for Factories, Wholesalers and Shops",
+    lead:
+      "SO Digital is a Kolkata agency that works with businesses in Howrah, from engineering units and garment wholesalers to clinics and coaching centres. Websites start at ₹4,999 and SEO at ₹1,999 a month. Our office is in Krishnapur, Kolkata, and we cross the river for shoots and meetings.",
+    places: ["Howrah", "Shibpur", "Bally", "Liluah", "Dasnagar", "Salkia", "Santragachi", "Belur"],
+    sections: [
+      {
+        id: "two-howrahs",
+        h2: "Howrah has two kinds of business, and they need different marketing",
+        table: {
+          columns: ["", "You sell to other businesses", "You sell to people nearby"],
+          rows: [
+            ["Examples", "Foundry, engineering unit, garment wholesaler", "Clinic, coaching centre, restaurant, showroom"],
+            ["Where the customer is", "Often another city or state", "Within a few kilometres"],
+            ["How they find you", "Searching a product or part on Google", "Searching “near me” on Google Maps"],
+            ["What they check first", "Your machines, sizes, capacity and catalogue", "Photos, reviews, timings and directions"],
+            ["Start with", "Website with a product catalogue", "Google Business Profile"],
+          ],
+        },
+      },
+      {
+        id: "factories",
+        h2: "For Howrah manufacturers and engineering units",
+        paras: [
+          "A buyer in Pune or Chennai can't drop in at Dasnagar or Liluah. Your website, catalogue and factory video have to answer the question they won't ask aloud: is this a real unit that can make what I need? We filmed SC Solar, a solar equipment manufacturer, on location in its factory, covering the team, production and testing, and ran Meta Ads to bring in leads.",
+        ],
+        cases: ["sc-solar"],
+        links: [
+          { href: "/industries/manufacturing-plants", label: "Marketing for manufacturers" },
+          { href: "/b2b-digital-marketing-agency-kolkata", label: "B2B digital marketing" },
+          { href: "/brochure-design-kolkata", label: "Catalogue and brochure design" },
+        ],
+      },
+      {
+        id: "wholesale",
+        h2: "For garment wholesalers and Mangla Haat traders",
+        paras: [
+          "Wholesale runs on photos sent at the right time. New stock needs clear pictures, a price or minimum order, and a way to reach every old buyer the same day.",
+        ],
+        list: [
+          "A WhatsApp Business catalogue with design numbers, so buyers order without a long chat",
+          "Clean product photos, shot in one session for the whole lot",
+          "Short reels of new arrivals, edited from your own phone clips from ₹299",
+          "A simple website that shows up when a retailer outside Bengal searches for your product",
+        ],
+        links: [
+          { href: "/services/whatsapp-marketing", label: "WhatsApp marketing" },
+          { href: "/services/product-photography", label: "Product photography" },
+        ],
+      },
+      {
+        id: "website-design",
+        h2: "Website design company for Howrah",
+        paras: [
+          "A starter business website costs ₹4,999, one time, with call and WhatsApp buttons. A product catalogue, online payment or a dealer login is quoted on what you need. You check the design on your phone as we build, so nobody has to travel.",
+        ],
+        links: [
+          { href: "/website-under-5000", label: "What you get for ₹4,999" },
+          { href: "/services/ecommerce-website-development", label: "Online store development" },
+        ],
+      },
+      {
+        id: "local",
+        h2: "For shops, clinics and coaching centres",
+        angles: [
+          { heading: "Show up on the map", text: "Right category, right pin, fresh photos and genuine reviews. In lanes where addresses confuse people, a correct pin alone brings customers.", href: "/services/google-business-profile", label: "Google Business Profile" },
+          { heading: "Advertise on your side of the river", text: "We set ads to Howrah areas only, so your money isn't spent on people who won't cross the bridge to visit.", href: "/services/meta-ads", label: "Meta Ads" },
+          { heading: "Fill seats before the session", text: "Admission campaigns for coaching centres, timed for the weeks when parents decide.", href: "/industries/coaching-institutes", label: "Marketing for coaching centres" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Do you have an office in Howrah?", a: `No. Our office is in Krishnapur, Kolkata 700101. Most work happens on phone and WhatsApp, and we come to Howrah for shoots and meetings. Call ${phone}.` },
+      { q: "Which is the best digital marketing agency in Howrah?", a: "Compare two or three. Ask each to show work for a business like yours, give prices in writing, keep your accounts in your name and report on enquiries, not just views. Then read their Google reviews. We're happy to be one of the names on your list." },
+      { q: "How much does a website cost in Howrah?", a: "With SO Digital, a starter business website is ₹4,999, one time. Domain and hosting are separate and renew every year. Catalogue sites and online stores are quoted within 24 hours." },
+      { q: "Can you make a video of our factory?", a: "Yes. We shoot factory and process videos in Howrah and edit them into a company film and short reels. Tell us the size of the unit and what you make, and we'll quote within 24 hours." },
+      { q: "Can we get orders from outside West Bengal?", a: "That's what a good product website and SEO are for. Buyers search for the item, not the city, so each product needs its own page with sizes, material and photos. It takes months, not days, and nobody can guarantee a position." },
+    ],
+    moreLinks: [
+      { href: "/digital-marketing-agency-south-kolkata", label: "South Kolkata" },
+      { href: "/digital-marketing-agency-salt-lake", label: "Salt Lake and Sector 5" },
+      { href: "/reviews", label: "Client reviews" },
+      { href: "/areas-we-serve", label: "All areas we serve" },
+    ],
+    ctaTitle: "Grow your Howrah business",
+  },
+
+  // ───────────── Local: South Kolkata ─────────────
+  {
+    slug: "digital-marketing-agency-south-kolkata",
+    updated: "2026-12-27",
+    name: "South Kolkata",
+    eyebrow: "Garia, Jadavpur, Behala and Tollygunge",
+    areaId: "south-kolkata",
+    metaTitle: "Digital Marketing Agency: Garia, Behala, Jadavpur",
+    metaDescription:
+      "Digital marketing agency for South Kolkata: Garia, Jadavpur, Behala, Tollygunge and Ballygunge. Websites from ₹4,999, SEO, Instagram, reels and local ads.",
+    h1: "Digital Marketing Agency for Garia, Jadavpur, Behala and South Kolkata",
+    lead:
+      "SO Digital helps boutiques, coaching centres, clinics and salons across South Kolkata get more calls, messages and walk-ins. Websites start at ₹4,999, reel editing at ₹299 and SEO at ₹1,999 a month. We're based in Krishnapur, Kolkata, work mostly over WhatsApp, and come to you for shoots.",
+    places: ["Garia", "Jadavpur", "Behala", "Tollygunge", "Ballygunge", "Gariahat", "Kasba", "Santoshpur", "New Alipore", "Bansdroni"],
+    sections: [
+      {
+        id: "by-area",
+        h2: "What works in each part of South Kolkata",
+        table: {
+          columns: ["Area", "Common businesses", "Where we'd start"],
+          rows: [
+            ["Garia and Bansdroni", "Tutors, clinics, new flats, home services", "Google Business Profile and nearby ads"],
+            ["Jadavpur and Santoshpur", "Cafés, coaching, PGs, student services", "Instagram reels and Google reviews"],
+            ["Behala", "Schools, showrooms, diagnostic centres", "Website and local SEO"],
+            ["Tollygunge and New Alipore", "Studios, salons, restaurants", "Reels and Instagram"],
+            ["Gariahat and Ballygunge", "Sarees, jewellery, boutiques", "Product photos, Instagram and an online store"],
+            ["Kasba", "Offices, gyms, clinics", "Google Ads and a clear enquiry page"],
+          ],
+        },
+      },
+      {
+        id: "boutiques",
+        h2: "Boutiques, sarees and jewellery",
+        paras: [
+          "Gariahat sells by touch, and Instagram has to replace that touch. Close-ups of the weave, a model wearing the piece and a price in the caption do more than a festival greeting. For Sui Dhaga, a fashion brand, we ran Meta Ads on Facebook and Instagram, and by the festive season the brand reported almost 12X growth since May.",
+        ],
+        cases: ["sui-dhaga", "kashmiri-assamese-jewellery"],
+        links: [
+          { href: "/industries/retail-stores", label: "Marketing for retail stores" },
+          { href: "/services/product-photography", label: "Product photography" },
+        ],
+      },
+      {
+        id: "coaching",
+        h2: "Coaching centres and tutors",
+        paras: [
+          "Parents compare three or four centres before they call. They look for results, the teacher's face and the distance from home. For Sougata Sir's Edutorial, our Meta Ads, SEO and video work tripled student enquiries, with a 4.8x return on ad spend.",
+        ],
+        cases: ["sougato-edutorial"],
+        links: [
+          { href: "/industries/coaching-institutes", label: "Marketing for coaching institutes" },
+          { href: "/industries/teachers-tutors", label: "Marketing for tutors" },
+        ],
+      },
+      {
+        id: "near-me",
+        h2: "Clinics, salons and home services",
+        angles: [
+          { heading: "Be on the map", text: "Someone in Garia searching “dentist near me” sees places close by. A complete profile with recent reviews gives you a fair chance.", href: "/services/google-business-profile", label: "Google Business Profile" },
+          { heading: "Pay only for your side of town", text: "Ads limited to a few kilometres, so a Behala parlour doesn't pay to be seen in Barasat.", href: "/services/meta-ads", label: "Meta Ads" },
+          { heading: "Reels without the hassle", text: "Send phone clips on WhatsApp and get an edited reel back, from ₹299. Or book us for a shoot.", href: "/reel-editing-price", label: "Reel editing price" },
+        ],
+      },
+      {
+        id: "website-design",
+        h2: "Website design for Garia, Jadavpur and Behala businesses",
+        paras: [
+          "A starter website is ₹4,999, one time, with your services, photos, map and WhatsApp button. We can add a page for each area you truly serve, with real details of your work there. Domain and hosting are separate, and stay in your name.",
+        ],
+        links: [
+          { href: "/website-under-5000", label: "What you get for ₹4,999" },
+          { href: "/services/web-development", label: "Website design in Kolkata" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Do you have an office in Garia, Jadavpur or Behala?", a: `No. Our only office is in Krishnapur, Kolkata 700101. We work with South Kolkata businesses over phone and WhatsApp and travel for shoots and meetings. Call ${phone}.` },
+      { q: "Which is the best digital marketing agency in South Kolkata?", a: "The one that shows results for a business like yours, writes its prices down and lets you own your accounts. Compare two or three, and read their Google reviews before you pay anyone." },
+      { q: "How much does digital marketing cost in South Kolkata?", a: "Our prices are the same everywhere: SEO from ₹1,999 a month, websites from ₹4,999, reel editing from ₹299 and post designs from ₹199. Ads management is quoted within 24 hours." },
+      { q: "Can you shoot reels at my shop in Gariahat or Behala?", a: "Yes. We plan the shots with you, come to the shop, and can film several reels in one visit so each costs less. Shoots are quoted on the time and place." },
+    ],
+    moreLinks: [
+      { href: "/digital-marketing-agency-howrah", label: "Howrah" },
+      { href: "/digital-marketing-agency-dum-dum", label: "Dum Dum" },
+      { href: "/reviews", label: "Client reviews" },
+      { href: "/areas-we-serve", label: "All areas we serve" },
+    ],
+    ctaTitle: "Grow your South Kolkata business",
+  },
+
+  // ───────────── Hindi: app cost ─────────────
+  {
+    slug: "app-banane-ka-kharcha",
+    updated: "2026-12-27",
+    name: "App banane ka kharcha",
+    lang: "hi-Latn",
+    ui: hindiUi,
+    eyebrow: "Mobile app ka kharcha",
+    metaTitle: "App Banane Ka Kharcha Kitna Aata Hai?",
+    metaDescription:
+      "Ek mobile app banane ka kharcha kin cheezon par depend karta hai, Play Store par daalne me kya lagta hai, aur kharcha kam kaise karein. Aasaan Hindi me.",
+    h1: "App Banane Ka Kharcha Kitna Aata Hai?",
+    lead:
+      "Seedha jawab: app ka koi ek fixed rate nahi hota. Kharcha teen cheezon se banta hai: kitni screens hain, kya-kya features chahiye (login, payment, map), aur app sirf Android par chahiye ya iPhone par bhi. SO Digital Kolkata ki team hai jisne Tumyto app banaya hai, jo Play Store aur App Store dono par live hai. Apna idea bhejiye, 24 ghante me likhit quote milega.",
+    service: { name: "Mobile app development", area: "india" },
+    sections: [
+      {
+        id: "kharcha",
+        h2: "Ek app banane me paisa kahan-kahan lagta hai?",
+        table: {
+          columns: ["Kharcha", "Kya hota hai", "Kitni baar"],
+          rows: [
+            ["Design", "Har screen ka design aur clickable demo", "Ek baar"],
+            ["App development", "Android, iPhone ya dono ke liye app banana", "Ek baar"],
+            ["Backend aur admin panel", "Jahan se aap order, user aur content sambhalte hain", "Ek baar"],
+            ["Server", "Jahan app ka data rehta hai", "Har mahine ya saal"],
+            ["Play Store account", "Google ki registration fee", "Ek baar"],
+            ["App Store account", "Apple ki membership fee", "Har saal"],
+            ["Update aur maintenance", "Naye phone, naye Android version, chhote badlaav", "Zaroorat ke hisaab se"],
+          ],
+        },
+        paras: [
+          "Zyada tar log sirf development ka paisa jodte hain aur server, store fee aur update bhool jaate hain. Quote lete waqt poochhiye: pehle saal ka total kitna, aur doosre saal ka kitna?",
+        ],
+      },
+      {
+        id: "features",
+        h2: "Kis feature se app ka kharcha badhta hai?",
+        table: {
+          columns: ["Feature", "Kaam kitna badhta hai", "Pehle version me chahiye?"],
+          rows: [
+            ["Product ya service ki list", "Kam", "Haan"],
+            ["WhatsApp ya call button", "Bahut kam", "Haan"],
+            ["OTP login", "Thoda", "Agar customer ka account chahiye"],
+            ["Online payment", "Beech ka", "Agar app se hi bechna hai"],
+            ["Live map aur delivery tracking", "Zyada", "Sirf delivery business me"],
+            ["Chat ya video call", "Zyada", "Aam taur par baad me"],
+            ["Alag-alag login: customer, delivery boy, dukaandaar", "Bahut zyada", "Sirf marketplace me"],
+          ],
+        },
+      },
+      {
+        id: "app-ya-website",
+        h2: "Aapko app chahiye ya website?",
+        paras: [
+          "Yeh sawaal aapka sabse zyada paisa bacha sakta hai. Agar customer saal me ek-do baar aata hai, to woh app download nahi karega. Uske liye website kaafi hai, jo SO Digital me ₹4,999 se shuru hoti hai.",
+        ],
+        table: {
+          columns: ["Aapka kaam", "Sahi shuruaat"],
+          rows: [
+            ["Dukaan, clinic, salon", "Website aur Google Business Profile"],
+            ["Tuition ya coaching", "Pehle website, roz ki class ho to app"],
+            ["Tiffin, grocery, delivery", "App, kyunki customer baar-baar order karta hai"],
+            ["Naya startup idea", "Clickable demo, phir chhota app"],
+            ["Apne staff ke liye", "Web software, jo phone par bhi chale"],
+          ],
+        },
+        links: [
+          { href: "/website-banane-ka-kharcha", label: "Website banane ka kharcha" },
+          { href: "/services/custom-software-development", label: "Custom software" },
+        ],
+      },
+      {
+        id: "tumyto",
+        h2: "Humara banaya hua app: Tumyto",
+        paras: [
+          "Tumyto Kolkata ka tiffin aur ghar ke khaane ka delivery app hai. Isse SO Digital ne banaya hai. Kisi bhi company ko paisa dene se pehle unka ek live app apne phone me download karke zaroor chalaiye.",
+        ],
+        cases: ["tumyto"],
+      },
+      {
+        id: "bachat",
+        h2: "App ka kharcha kam kaise karein?",
+        list: [
+          "Pehle version me sirf woh ek kaam rakhiye jiske liye log app kholenge",
+          "Android aur iPhone ke liye alag-alag app ki jagah ek hi code se dono banwaiye",
+          "Development se pehle clickable design dekhiye. Design badalna sasta hai, bana hua app badalna mehnga",
+          "Logo, photo, product list aur rate pehle se taiyaar rakhiye",
+          "Jo feature “kabhi kaam aayega” lage, use doosre version ke liye likh lijiye",
+        ],
+      },
+      {
+        id: "savdhani",
+        h2: "Paisa dene se pehle yeh paanch baatein likhwa lijiye",
+        list: [
+          "Play Store aur App Store account aapke naam par hoga",
+          "Source code aapko milega",
+          "Server ka kharcha kaun dega aur kitna",
+          "Bug theek karne ka samay aur uska kharcha",
+          "Payment kaam ke hisaab se kiston me hoga, poora pehle nahi",
+        ],
+      },
+      {
+        id: "kaise",
+        h2: "Hum app kaise banate hain?",
+        steps: [
+          { title: "Idea bataiye", text: `${phone} par call ya WhatsApp kijiye. Hindi, Bangla ya English, jo aasaan lage.` },
+          { title: "List aur quote", text: "Hum feature ki list banakar 24 ghante ke andar likhit quote dete hain." },
+          { title: "Design chala kar dekhiye", text: "Code likhne se pehle poora app phone par demo ki tarah chalta hai." },
+          { title: "App banta hai", text: "Beech-beech me test version milta hai, jo aap apne phone me install kar sakte hain." },
+          { title: "Store par live", text: "Play Store aur App Store par submit karne ka kaam bhi hum karte hain." },
+        ],
+        links: [{ href: "/services/app-development", label: "App development ki poori jaankari (English)" }],
+      },
+    ],
+    faqs: [
+      { q: "Ek app banane ka kharcha kitna aata hai?", a: "Yeh screens, features aur platform par depend karta hai, isliye bina poochhe bataya gaya rate aksar galat nikalta hai. SO Digital ko apna idea WhatsApp kijiye, 24 ghante me har kharcha alag-alag likhkar quote milega." },
+      { q: "Kya free me app ban sakta hai?", a: "App builder se ek simple app khud bana sakte hain, lekin free plan me aksar builder ka naam, kam features ya limit hoti hai. Play Store par daalne ke liye Google ki registration fee phir bhi lagti hai." },
+      { q: "App banne me kitna time lagta hai?", a: "Kam screens wala simple app kuch hafton me ban sakta hai. Payment, tracking ya bada admin panel ho to zyada time lagta hai. Timeline kaam samajhne ke baad likhit me dete hain." },
+      { q: "Pehle Android app banwayein ya iPhone?", a: "India me zyada log Android chalate hain, isliye kai business Android se shuru karte hain. Dono chahiye to ek hi code se dono app banane me aam taur par kam kharcha aata hai." },
+      { q: "Kya website ko app me badal sakte hain?", a: "Aksar haan. Aapki website ka content, login aur orders app me bhi istemaal ho sakte hain. Website ka link bhejiye, hum dekhkar batayenge ki kitna dobara kaam aa sakta hai." },
+    ],
+    moreLinks: [
+      { href: "/website-banane-ka-kharcha", label: "Website banane ka kharcha" },
+      { href: "/services/app-development", label: "App development in Kolkata" },
+      { href: "/works/tumyto", label: "Tumyto app case study" },
+      { href: "/pricing", label: "Hamari price list" },
+    ],
+    ctaTitle: "Apne app ka sahi kharcha jaaniye",
+  },
+
+  // ───────────── Thumbnail price ─────────────
+  {
+    slug: "youtube-thumbnail-design-price",
+    updated: "2026-12-27",
+    name: "YouTube thumbnail design price",
+    eyebrow: "Thumbnail design",
+    metaTitle: "YouTube Thumbnail Design Price in India: ₹199",
+    metaDescription:
+      "YouTube thumbnail design price in India: from ₹199 each at SO Digital. See monthly costs, what to send, the right size and how to get more clicks.",
+    h1: "YouTube Thumbnail Design Price in India: From ₹199",
+    lead:
+      "A YouTube thumbnail design starts at ₹199 at SO Digital, a digital marketing agency in Kolkata. You send the video link, a clear photo and the title, and we design it in your channel's style. Monthly packs cost less per thumbnail. Heavy photo editing or illustration is quoted before we start.",
+    priceTag: { ...startingPrices["graphic-design"], unit: "per thumbnail" },
+    service: { name: "YouTube thumbnail design", price: post, area: "india" },
+    noAudit: true,
+    sections: [
+      {
+        id: "monthly",
+        h2: "What thumbnails cost per month",
+        table: {
+          columns: ["Your channel", "Thumbnails a month", "Starts at"],
+          rows: [
+            ["One video a week", "4", inr(4 * post)],
+            ["Two videos a week", "8", inr(8 * post)],
+            ["Three videos a week", "12", inr(12 * post)],
+            ["Five videos a week", "20", inr(20 * post)],
+          ],
+        },
+        paras: [
+          `These are our single-design price multiplied out, so a monthly pack will cost less. If you need the video edited too, short edits start at ${inr(reel)} and long videos are quoted on the footage.`,
+        ],
+        links: [{ href: "/reel-editing-price", label: "Reel and video editing price" }],
+      },
+      {
+        id: "what-changes",
+        h2: "What makes a thumbnail cost more",
+        table: {
+          columns: ["Request", "Effect on price"],
+          rows: [
+            ["Your photo, cut out, with text and background", "Starting price"],
+            ["Same layout for a whole series", "Less per design in a pack"],
+            ["Two versions, to test which gets more clicks", "Counts as two designs, or ask for a pack"],
+            ["Several people or products combined in one scene", "Quoted first"],
+            ["Drawn characters or illustration", "Quoted first"],
+          ],
+        },
+      },
+      {
+        id: "size",
+        h2: "YouTube thumbnail size and safe areas",
+        list: [
+          "1280 × 720 pixels, in a 16:9 shape",
+          "Keep the bottom right corner empty: YouTube puts the video length there",
+          "Use three to five big words. Most viewers see it on a phone, smaller than a matchbox",
+          "Don't repeat the title. The thumbnail should add something to it",
+        ],
+      },
+      {
+        id: "by-channel",
+        h2: "What works for each kind of channel",
+        table: {
+          columns: ["Channel", "Show", "Avoid"],
+          rows: [
+            ["Teaching", "The teacher's face and the exact topic", "The whole syllabus in small text"],
+            ["Audio stories", "One mood, one character, the episode name", "Five characters at once"],
+            ["Food", "The finished dish, very close", "A table seen from far away"],
+            ["Business or factory", "The product or machine in use", "A logo on a plain background"],
+            ["Travel", "One place and one number: days or budget", "A collage of nine photos"],
+          ],
+        },
+        links: [
+          { href: "/sound-design-kolkata", label: "Sound design for audio stories" },
+          { href: "/industries/influencers-creators", label: "For creators" },
+        ],
+      },
+      {
+        id: "send",
+        h2: "What to send us",
+        steps: [
+          { title: "The video or its topic", text: "A link, a rough cut or two lines about what happens in it." },
+          { title: "One sharp photo", text: "Your face, the dish or the product, in good light. A screenshot from the video is often blurred." },
+          { title: "Two channels you like", text: "So we understand the style you want. We won't copy them." },
+          { title: "Your approval", text: `WhatsApp it all to ${phone}. You see the design before it's final.` },
+        ],
+      },
+      {
+        id: "honest",
+        h2: "Will a better thumbnail bring more views?",
+        paras: [
+          "It can bring more clicks from the same number of people who see it. It can't rescue a video that people leave after ten seconds, and a thumbnail that promises something the video doesn't show makes them leave faster. YouTube Studio shows your click-through rate, so change the thumbnail on an old video and compare the weeks before and after.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is the price of one YouTube thumbnail in India?", a: `Every designer sets their own rate. At SO Digital a thumbnail starts at ${inr(post)}, and monthly packs cost less per design.` },
+      { q: "How much do 10 thumbnails cost?", a: `At our single-design starting price, 10 thumbnails come to ${inr(10 * post)}. Ask for a pack price, which is lower per design.` },
+      { q: "Can I get the editable file?", a: "Ask when you order, and we'll include it in the quote. You always get a ready-to-upload image." },
+      { q: "Do you design thumbnails in Bengali and Hindi?", a: "Yes, in Bengali, Hindi and English. Send the exact spelling you want on the thumbnail." },
+      { q: "Do you also handle the full YouTube channel?", a: "Yes: topic ideas, titles, thumbnails, editing, uploads and Shorts. Channel management is quoted on the number of videos a month." },
+    ],
+    moreLinks: [
+      { href: "/poster-banner-design-price", label: "Poster and banner design price" },
+      { href: "/reel-editing-price", label: "Video editing price" },
+      { href: "/services/graphic-design", label: "Graphic design in Kolkata" },
+      { href: "/social-media-handling-charges", label: "Page handling charges" },
+    ],
+    ctaTitle: "Get a thumbnail for your next video",
+  },
+
+  // ───────────── Coaching institute website ─────────────
+  {
+    slug: "coaching-institute-website",
+    updated: "2026-12-27",
+    name: "Coaching institute website",
+    eyebrow: "Websites for coaching centres",
+    metaTitle: "Coaching Institute Website Design from ₹4,999",
+    metaDescription:
+      "Coaching institute website design and development from ₹4,999: subject, board and area pages, results, enquiry forms and WhatsApp. See a real tuition website.",
+    h1: "Coaching Institute Website Design That Brings Admissions",
+    lead:
+      "A website for a coaching institute or tutor starts at ₹4,999 at SO Digital, a web development agency in Kolkata. It should answer what parents ask first: which classes, which boards, where, when and what results. We manage the website of Sougata Sir's Edutorial, a Kolkata coaching centre, and build for institutes anywhere in India.",
+    priceTag: { ...startingPrices["web-development"], unit: "one-time, starter website" },
+    service: { name: "Coaching institute website development", price: startingPrices["web-development"].price, area: "india" },
+    sections: [
+      {
+        id: "pages",
+        h2: "The pages a coaching website needs",
+        table: {
+          columns: ["Page", "The question it answers", "Common mistake"],
+          rows: [
+            ["Home", "Is this for my child's class and board?", "A slider of stock photos"],
+            ["One page per subject", "How do you teach English or Maths?", "All subjects squeezed into one list"],
+            ["One page per board", "Do you follow the ICSE or CBSE pattern?", "Saying “all boards” and nothing more"],
+            ["Results", "Do students actually improve?", "Marks with no name, year or marksheet"],
+            ["Teachers", "Who will teach my child?", "No face and no qualification"],
+            ["Contact and centres", "How far is it, and when are the batches?", "No map pin or timings"],
+          ],
+        },
+      },
+      {
+        id: "example",
+        h2: "A real example: Sougata Sir's Edutorial",
+        paras: [
+          "Parents don't search “best coaching website”. They search “English tuition in Belgharia”. So this site has a page for each subject, board and area it teaches in, a results gallery, and WhatsApp and call buttons. In its first weeks, the new website averaged position 5.1 on Google (Search Console, November 2026).",
+        ],
+        cases: ["sougato-edutorial"],
+        links: [{ href: "https://sougataedutorial.com/", label: "Visit sougataedutorial.com ↗" }],
+      },
+      {
+        id: "cost",
+        h2: "Coaching website cost",
+        table: {
+          columns: ["What you need", "Price"],
+          rows: [
+            ["Starter website for a tutor or one centre", `From ${inr(startingPrices["web-development"].price)}, one time`],
+            ["Subject, board and area pages", "Quoted on the number of pages"],
+            ["Online fee payment or test registration", "Quoted on features"],
+            ["Student login, notes, tests and attendance", "Quoted as custom software"],
+            ["Monthly SEO", `From ${inr(startingPrices["seo-services-india"].price)} a month`],
+          ],
+        },
+        paras: ["Domain and hosting are separate and renew every year. Register both in your own name."],
+        links: [
+          { href: "/website-under-5000", label: "What ₹4,999 includes" },
+          { href: "/services/custom-software-development", label: "School and coaching software" },
+        ],
+      },
+      {
+        id: "template",
+        h2: "Free template or a proper website?",
+        paras: [
+          "A free template is fine if you teach one batch and get students by word of mouth. It stops being enough when parents compare you with two other centres, because the template looks the same as theirs and has no page for your subject or area. Start small, but start with real photos, real results and your own domain.",
+        ],
+      },
+      {
+        id: "timing",
+        h2: "When to get it ready",
+        list: [
+          "Two to three months before the new session, so Google has time to find it",
+          "Results page ready before board results come out, so you can add marks the same day",
+          "Admission page live before you spend anything on ads",
+          "Old results kept, not deleted: five years of marks is better proof than one",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much does a coaching institute website cost in India?", a: "At SO Digital, a starter website is ₹4,999, one time. More pages, online fees or a student login are quoted within 24 hours. Domain and hosting are separate." },
+      { q: "How long does it take to make?", a: "A starter site usually takes one to three weeks once we have your photos, subjects, timings and results." },
+      { q: "Can parents pay fees on the website?", a: "Yes. We can add a payment gateway. The gateway company charges its own fee on each payment, which goes to them, not to us." },
+      { q: "Can you add online tests and notes for students?", a: "Yes, as custom software with student logins. Start with the website and add this when you know students will use it." },
+      { q: "Will the website bring students by itself?", a: "Not on its own, and not straight away. It works with a Google Business Profile, reviews and admission ads. Nobody can guarantee a ranking or a number of admissions." },
+    ],
+    moreLinks: [
+      { href: "/industries/coaching-institutes", label: "Marketing for coaching institutes" },
+      { href: "/industries/teachers-tutors", label: "Marketing for teachers and tutors" },
+      { href: "/industries/schools-preschools", label: "Schools and preschools" },
+      { href: "/services/web-development", label: "Website development" },
+    ],
+    ctaTitle: "Get a website for your institute",
+  },
+
+  // ───────────── Factory video shoot ─────────────
+  {
+    slug: "factory-video-shoot-kolkata",
+    updated: "2026-12-27",
+    name: "Factory video shoot",
+    eyebrow: "Industrial video",
+    metaTitle: "Factory Video Shoot in Kolkata & Howrah",
+    metaDescription:
+      "Factory video shoot in Kolkata and Howrah: plant films, process videos and product reels. Watch our SC Solar factory film and get a quote in 24 hours.",
+    h1: "Factory Video Shoot in Kolkata and Howrah: Plant Films and Process Videos",
+    lead:
+      "SO Digital shoots and edits factory videos for manufacturers in Kolkata, Howrah and nearby. One planned visit can give you a company film, a process video and several reels. We filmed SC Solar's inverter factory, covering its team, production and testing. Send us your location and product for a quote within 24 hours.",
+    service: { name: "Factory and industrial video shoots", area: "kolkata" },
+    noAudit: true,
+    sections: [
+      {
+        id: "sc-solar",
+        h2: "What one factory shoot gave SC Solar",
+        paras: [
+          "SC Solar makes solar inverters and power systems. From filming at its factory we made a brand film, a fast-cut product reel from the testing floor and a behind-the-scenes reel, then ran Meta Ads to bring in enquiries.",
+        ],
+        cases: ["sc-solar"],
+      },
+      {
+        id: "films",
+        h2: "Which factory video do you need?",
+        table: {
+          columns: ["Video", "Who watches it", "Length that works"],
+          rows: [
+            ["Company film", "New buyers, banks, investors", "60 to 120 seconds"],
+            ["Process video", "Technical buyers and auditors", "Two to four minutes"],
+            ["Machine or product video", "Buyers comparing suppliers", "30 to 60 seconds"],
+            ["Testing and quality video", "Buyers worried about rejects", "Under a minute"],
+            ["Safety or training video", "Your own workers", "Short parts, one topic each"],
+            ["Reels", "Dealers and people searching for jobs", "15 to 40 seconds"],
+          ],
+        },
+      },
+      {
+        id: "prepare",
+        h2: "How to get your factory ready for a shoot",
+        list: [
+          "Choose a day when the line you're proudest of is running",
+          "Sweep the floor and move scrap out of the main lanes. The camera notices what you've stopped seeing",
+          "Give everyone clean uniforms, helmets and gloves. A missing helmet can lose you a foreign buyer",
+          "Tell us what can't be shown: drawings, client names on cartons, a special process",
+          "Pick one person who knows every machine to walk with us",
+        ],
+      },
+      {
+        id: "cost",
+        h2: "What decides the cost of a factory video shoot?",
+        table: {
+          columns: ["We ask", "Because"],
+          rows: [
+            ["Where is the plant?", "Travel time comes out of the shooting day"],
+            ["How many sections or units?", "Each needs its own lights and set-up"],
+            ["Will anyone speak on camera?", "Machine noise means a separate sound set-up"],
+            ["Do you want drone shots?", "They need permission and suitable weather"],
+            ["How many final videos and languages?", "Editing often takes longer than filming"],
+          ],
+        },
+        paras: ["You get one fixed quote, in writing, before the shoot. If you already have factory clips, we can edit those instead, from ₹299 for a reel."],
+        links: [
+          { href: "/services/drone-shoots", label: "Drone shoots" },
+          { href: "/reel-editing-price", label: "Editing prices" },
+        ],
+      },
+    ],
+    reels: ["sc-solar-manufacturing-film", "sc-solar-product-reel", "sc-solar-shoot-behind-the-scenes"],
+    reelsTitle: "Watch our factory videos",
+    faqs: [
+      { q: "How long does a factory video shoot take?", a: "A small unit can often be filmed in a day. Larger plants, or several locations, need more. We plan the order with your production team so work doesn't stop." },
+      { q: "Will production have to stop?", a: "Usually not. We film the line as it runs, and ask for a short pause only when a shot needs it." },
+      { q: "Do you shoot factories outside Kolkata?", a: "Yes. We're based in Krishnapur, Kolkata, and travel to Howrah and other places. Travel is included in the quote as a separate line." },
+      { q: "Can you add Hindi or English voice-over?", a: "Yes. We edit in English, Hindi and Bengali, with captions, so one film can work for local dealers and buyers elsewhere." },
+    ],
+    moreLinks: [
+      { href: "/services/videography-reels-shoots", label: "Video production company in Kolkata" },
+      { href: "/expo-event-video-shoot-kolkata", label: "Expo stall video shoots" },
+      { href: "/industries/manufacturing-plants", label: "Marketing for factories" },
+      { href: "/digital-marketing-agency-howrah", label: "Digital marketing in Howrah" },
+    ],
+    ctaTitle: "Plan your factory shoot",
+    ctaText: "Send us your location, what you make and which videos you need. We'll reply with a fixed price within 24 hours.",
+  },
+
+  // ───────────── Expo and event video shoot ─────────────
+  {
+    slug: "expo-event-video-shoot-kolkata",
+    updated: "2026-12-27",
+    name: "Expo and event video shoot",
+    eyebrow: "Expo, stall and event video",
+    metaTitle: "Exhibition Stall & Event Video Shoot, Kolkata",
+    metaDescription:
+      "Exhibition stall and corporate event video shoot in Kolkata: expo films, launch and activation reels. See our IndusFood 2026 and BIB Expo films for Fortune.",
+    h1: "Exhibition Stall and Corporate Event Video Shoot in Kolkata",
+    lead:
+      "SO Digital films exhibition stalls, product launches, brand activations and corporate events, then edits them into a film and short reels. We've made expo videos for Fortune, AWL Agri Business's food brand, at IndusFood 2026 and BIB Expo. Send us the date, venue and hours for a fixed quote within 24 hours.",
+    service: { name: "Exhibition stall and corporate event video shoots", area: "kolkata" },
+    noAudit: true,
+    sections: [
+      {
+        id: "fortune",
+        h2: "Expo films we made for Fortune",
+        paras: [
+          "At a food expo, everyone has a stall, so a video of the stall alone says little. For IndusFood 2026 we covered the stall, business meetings, live cooking demos and visitors. For BIB Expo we made a stall reel, and for Fortune Rice Bran Health a product sampling reel.",
+        ],
+        cases: ["fortune-awl"],
+      },
+      {
+        id: "shot-list",
+        h2: "What we film at a stall",
+        table: {
+          columns: ["When", "What we film", "What you use it for"],
+          rows: [
+            ["Before the gates open", "The clean stall, branding and products", "Website and next year's brochure"],
+            ["First hours", "The team, first visitors, the demo", "A same-week reel"],
+            ["Peak time", "Crowd, sampling, conversations", "Proof for dealers and head office"],
+            ["Quiet time", "Two or three visitors speaking to camera", "Testimonials"],
+            ["Close", "Handshakes, awards, team photo", "LinkedIn and staff"],
+          ],
+        },
+      },
+      {
+        id: "events",
+        h2: "Corporate events, launches and activations",
+        angles: [
+          { heading: "Product launches", text: "The reveal happens once. We agree the camera positions with the event team beforehand.", href: "/services/videography-reels-shoots", label: "Corporate video production" },
+          { heading: "Brand activations and sampling", text: "Real reactions from real people, cut into short reels for social media.", href: "/works/fortune-awl", label: "Fortune activation reel" },
+          { heading: "Annual days and staff events", text: "Awards, speeches and the dance nobody expected, in a film people will share.", href: "/videographer-kolkata", label: "Event videographer" },
+        ],
+      },
+      {
+        id: "cost",
+        h2: "What decides the price",
+        list: [
+          "How many days and hours, and whether it starts before the gates open",
+          "One camera or two. A stage programme usually needs two",
+          "How many final videos: one film, or a film and five reels",
+          "How quickly you need the first reel",
+          "The venue and the city",
+        ],
+        paras: ["If your own team has filmed the event on phones, send us the clips. Reel edits start at ₹299."],
+        links: [{ href: "/reel-editing-price", label: "Reel editing price" }],
+      },
+      {
+        id: "before",
+        h2: "Five things to sort out before the expo",
+        list: [
+          "Camera passes: many organisers issue them only in advance",
+          "Two charging points at the stall",
+          "The names of the three products that matter most",
+          "One person who can say yes or no to a shot",
+          "Permission from anyone who speaks on camera",
+        ],
+      },
+    ],
+    reels: ["fortune-indusfood-2026-stall-film", "fortune-bib-expo-reel", "fortune-brand-activation-reel"],
+    reelsTitle: "Watch our expo and activation videos",
+    faqs: [
+      { q: "How much does an event video shoot cost in Kolkata?", a: "It depends on the hours, cameras and number of finished videos, so we quote each event. Send the date, venue and timings, and you'll have a fixed price within 24 hours." },
+      { q: "Can we get a reel on the same day?", a: "Often, if you tell us before the event. We plan the shots for it and edit while the rest is being filmed. Same-day work is included in your quote." },
+      { q: "Do you cover expos outside Kolkata?", a: "Yes. Tell us the city and dates as early as you can, and we'll include travel in the quote as its own line." },
+      { q: "Do you also take photos?", a: "Yes. We can add a photographer. Ask when you request the quote, so the right people come." },
+    ],
+    moreLinks: [
+      { href: "/factory-video-shoot-kolkata", label: "Factory video shoots" },
+      { href: "/videographer-kolkata", label: "Videographer in Kolkata" },
+      { href: "/industries/fmcg-food-brands", label: "Marketing for food brands" },
+      { href: "/videos", label: "All our videos" },
+    ],
+    ctaTitle: "Book your expo or event shoot",
+    ctaText: "Send us the date, venue, hours and what you're showing. We'll reply with a fixed price within 24 hours.",
+  },
+
+  // ───────────── Pre-wedding shoot ─────────────
+  // Google India suggests "pre wedding shoot in kolkata" with "price", "location", "rajbari", "places" (27 Dec 2026).
+  // Venue rules and fees change, so none are quoted. Add couples' testimonials only when the owner sends real ones.
+  {
+    slug: "pre-wedding-shoot-kolkata",
+    updated: "2026-12-27",
+    name: "Pre-wedding shoot",
+    eyebrow: "Pre-wedding films",
+    metaTitle: "Pre-Wedding Shoot in Kolkata: Price & Places",
+    metaDescription:
+      "Pre-wedding shoot in Kolkata: what decides the price, the best places from Prinsep Ghat to rajbaris, a day plan and outfits. Watch our real pre-wedding film.",
+    h1: "Pre-Wedding Shoot in Kolkata: Price, Places and How to Plan It",
+    lead:
+      "SO Digital shoots and edits pre-wedding films in Kolkata, at ghats, heritage streets, parks and rajbaris outside the city. The price depends on hours, locations and the films you want, and we send a fixed quote within 24 hours. You can watch a pre-wedding film we made on this page before you call.",
+    service: { name: "Pre-wedding shoots in Kolkata", area: "kolkata" },
+    image: "/images/work/wedding-films-collage.webp",
+    imageAlt: "Frames from SO Digital's pre-wedding and Bengali wedding films: a couple by a yellow heritage building and by the water, a bride in a white mukut, and a couple on a flower-arch stage",
+    noAudit: true,
+    sections: [
+      {
+        id: "price",
+        h2: "Pre-wedding shoot price in Kolkata: what you're paying for",
+        table: {
+          columns: ["Plan", "Good for", "What raises the price"],
+          rows: [
+            ["Two or three hours, one place", "A save-the-date reel", "A venue fee, if there is one"],
+            ["Half a day, two places", "A reel and a short film", "Travel between places, outfit changes"],
+            ["Full day in the city", "A film with morning and evening light", "More crew and editing time"],
+            ["Rajbari outside Kolkata", "A grand, traditional film", "Venue booking, travel and an early start"],
+          ],
+        },
+        paras: [
+          "We quote pre-wedding shoots instead of publishing one price, because three hours at a ghat and a day at a rajbari are very different jobs. Venue fees are always shown on their own line. If you book us for the wedding too, which starts at ₹9,999 a day, ask for one quote for both.",
+        ],
+        links: [{ href: "/services/wedding-videography", label: "Wedding videography from ₹9,999" }],
+      },
+      {
+        id: "places",
+        h2: "Pre-wedding shoot places in Kolkata",
+        table: {
+          columns: ["Place", "The look", "Best time"],
+          rows: [
+            ["Riverside by Howrah Bridge", "The bridge in mist, boats and pigeons", "Early morning"],
+            ["Prinsep Ghat and the riverside", "White columns, boats, the bridge behind you", "Sunrise, before the crowd"],
+            ["Maidan and around Victoria Memorial", "Open green, tram lines, winter mist", "Early winter morning"],
+            ["North Kolkata lanes", "Old houses, green shutters, hand-pulled rickshaws", "Morning, in soft shade"],
+            ["Park Street", "Lights, cafés, a night-out mood", "After sunset, and in December"],
+            ["Eco Park and New Town", "Water, wide roads, modern lines", "Late afternoon"],
+            ["Kumartuli", "Clay idols and studios, very Bengali", "Weeks before Durga Puja"],
+          ],
+        },
+        paras: [
+          "Many places have a ticket, a shoot fee or a rule about professional cameras, and these change. We check before we fix the date, so you aren't stopped at the gate in full make-up.",
+        ],
+      },
+      {
+        id: "photos",
+        h2: "Couple photos we've taken",
+        paras: ["We shoot stills as well as film, so one outing can give you both. Tap a photo to see it larger."],
+        gallery: [photos.bridge, photos.forestGown, photos.forestKiss, photos.rings],
+        links: [{ href: "/wedding-photographer-kolkata", label: "Wedding photography in Kolkata" }],
+      },
+      {
+        id: "rajbari",
+        h2: "Rajbari pre-wedding shoots near Kolkata",
+        paras: [
+          "Old family palaces such as Itachuna Rajbari in Hooghly and Rajbari Bawali, south of the city, give you courtyards, long verandas and thakurdalans that no studio can copy. Book the venue first, because wedding-season dates go early, and ask three things: the shoot fee, the hours you're allowed, and whether you get a room to change in.",
+        ],
+      },
+      {
+        id: "outfits",
+        h2: "What to wear",
+        list: [
+          "Two outfits are enough for half a day. Each change takes about half an hour",
+          "Match the mood, not the colour. Two people in identical red look like a uniform",
+          "Plain fabrics film better than tiny checks and stripes",
+          "Bring flat shoes for walking and the good shoes for the shot",
+          "Dhuti and saree for a rajbari, simple western clothes for the riverside",
+        ],
+      },
+      {
+        id: "shy",
+        h2: "“We're both camera-shy”",
+        paras: [
+          "Nearly every couple says it. So we don't ask you to pose for the first half hour. You walk, you talk, one of you tells the story of how you met, and the camera stays back. The best shot is usually the laugh after something goes wrong.",
+        ],
+      },
+      {
+        id: "how",
+        h2: "How to book",
+        steps: [
+          { title: "Send your wedding date", text: `WhatsApp it to ${phone}, with two or three films you like.` },
+          { title: "Choose places", text: "We suggest places for your budget and check the rules." },
+          { title: "Get a fixed quote", text: "Within 24 hours, with venue fees shown separately." },
+          { title: "Shoot, then relax", text: "Plan it four to eight weeks before the wedding, so the film is ready to share with the invitation." },
+        ],
+      },
+    ],
+    reels: ["pre-wedding-shoot-film", "bengali-wedding-film"],
+    reelsTitle: "Our pre-wedding and wedding films",
+    faqs: [
+      { q: "How much does a pre-wedding shoot cost in Kolkata?", a: "It depends on the hours, the number of places, any venue fee and whether you want a reel, a film or both. Tell SO Digital your date and ideas, and we'll send a fixed quote within 24 hours." },
+      { q: "Which is the best place for a pre-wedding shoot in Kolkata?", a: "For a riverside look, Prinsep Ghat at sunrise. For old Kolkata, the lanes of the north. For something grand, a rajbari outside the city. The best one is a place that already means something to both of you." },
+      { q: "Do we need permission to shoot?", a: "Often, yes. Monuments, parks and private properties have their own rules and fees. We check for each place before confirming the date." },
+      { q: "When is the best season?", a: "November to February has soft light and cool weather, but it's also wedding season, so dates fill up. The monsoon gives dramatic skies if you can keep a spare date." },
+      { q: "Can you make a save-the-date video from it?", a: "Yes. We can cut a short vertical save-the-date reel from the same shoot, with titles in Bengali or English." },
+    ],
+    moreLinks: [
+      { href: "/services/wedding-videography", label: "Wedding videography in Kolkata" },
+      { href: "/videographer-kolkata", label: "Birthdays and family events" },
+      { href: "/services/drone-shoots", label: "Drone shoots" },
+      { href: "/reviews", label: "Client reviews" },
+    ],
+    ctaTitle: "Plan your pre-wedding shoot",
+    ctaText: "Send us your wedding date and the places you like. We'll reply with a fixed price within 24 hours.",
+  },
+
+  // ───────────── Wedding photography ─────────────
+  {
+    slug: "wedding-photographer-kolkata",
+    updated: "2026-12-28",
+    name: "Wedding photographer",
+    eyebrow: "Wedding photography",
+    metaTitle: "Wedding Photographer in Kolkata: Bengali & Candid",
+    metaDescription:
+      "Wedding photographer in Kolkata for Bengali weddings, candid portraits, engagements and couple shoots. See our real photos and get a fixed quote in 24 hours.",
+    h1: "Wedding Photographer in Kolkata for Bengali Weddings and Candid Portraits",
+    lead:
+      "SO Digital photographs Bengali weddings, engagements and couple shoots across Kolkata and Howrah. We shoot photos and film with one team, so you don't have two crews standing in each other's way. Every photo on this page is our own work. Send your dates for a fixed quote within 24 hours.",
+    image: "/images/work/wedding-photography-hero.webp",
+    imageAlt: "Bengali wedding photography by SO Digital: the bride and groom offering khoi in a ritual, and laughing together in mukut and topor",
+    service: { name: "Wedding photography in Kolkata", area: "kolkata" },
+    noAudit: true,
+    sections: [
+      {
+        id: "photos",
+        h2: "Our wedding, couple and portrait photography",
+        paras: ["Tap a photo to see it larger."],
+        gallery: [photos.laughing, photos.portrait, photos.khoi, photos.rings, photos.forestGown, photos.bridge, photos.forestKiss, photos.rain],
+      },
+      {
+        id: "moments",
+        h2: "Bengali wedding moments we plan for",
+        table: {
+          columns: ["Moment", "Why it's easy to miss", "How we cover it"],
+          rows: [
+            ["Gaye holud", "Everyone moves, and turmeric gets on everything", "Wide shots first, then hands and faces"],
+            ["Shubho drishti", "It lasts a few seconds", "One camera ready on the bride before the leaves come down"],
+            ["Mala bodol", "Friends lift the couple and block the view", "We agree a side with the family beforehand"],
+            ["Sindoor daan", "Low light, and heads bent close together", "Fast lens, no harsh flash in the face"],
+            ["Khoi and saat paak", "Smoke, movement and a crowd", "We shoot from the edge of the mandap"],
+            ["Bidaay", "People forget the camera, and so they should", "From a distance, quietly"],
+          ],
+        },
+      },
+      {
+        id: "style",
+        h2: "Candid or traditional photography?",
+        table: {
+          columns: ["", "Candid", "Traditional"],
+          rows: [
+            ["What you get", "Laughter, tears, small glances", "Every guest and group, properly lined up"],
+            ["Who asks for it", "The couple", "The parents"],
+            ["What goes wrong", "Your aunt isn't in any photo", "The album looks like an attendance sheet"],
+            ["Our advice", "Choose both: candid through the rituals, a planned half hour for family groups", "Give us a list of the groups you must have"],
+          ],
+        },
+      },
+      {
+        id: "price",
+        h2: "Wedding photography price in Kolkata: what decides it",
+        list: [
+          "How many events: gaye holud, wedding, reception, pre-wedding",
+          "How many hours, and how many photographers",
+          "The number of edited photos, and whether you want a printed album",
+          "Photos only, or photos and film together",
+          "How soon you need the first pictures",
+        ],
+        paras: [
+          "We quote photography on these five answers, in writing, within 24 hours. Our wedding videography starts at ₹9,999 a day, so ask for one quote if you want both. Whoever you hire, ask how many edited photos are included, not how many will be clicked.",
+        ],
+        links: [
+          { href: "/services/wedding-videography", label: "Wedding videography from ₹9,999" },
+          { href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoots" },
+        ],
+      },
+      {
+        id: "colour",
+        h2: "How we edit your photos",
+        paras: [
+          "Wedding halls mix red cloth, yellow bulbs and blue LEDs, and cameras struggle with all three. We correct the colour of each photo so whites look white and reds keep their detail. Skin stays the colour it is. We don't lighten faces or reshape anyone.",
+        ],
+      },
+      {
+        id: "book",
+        h2: "How to book",
+        steps: [
+          { title: "Send your dates", text: `WhatsApp ${phone} with the dates, venues and events.` },
+          { title: "Get a fixed quote", text: "Within 24 hours, with the number of edited photos and the delivery date." },
+          { title: "Share the family list", text: "Who's who, which rituals your family follows, and the group photos you must have." },
+          { title: "Choose your album photos", text: "You get the edited photos online, and pick your favourites for printing." },
+        ],
+      },
+    ],
+    reels: ["bengali-wedding-film", "pre-wedding-shoot-film"],
+    reelsTitle: "Wedding films by the same team",
+    faqs: [
+      { q: "How much does a wedding photographer cost in Kolkata?", a: "It depends on the events, hours, number of photographers and edited photos. SO Digital sends a fixed quote within 24 hours of getting your dates, and one combined quote if you want film as well." },
+      { q: "Do you do candid wedding photography?", a: "Yes. We shoot candid photos through the rituals and set aside time for family portraits, so the couple and the parents both get what they want." },
+      { q: "Can one team do both photography and videography?", a: "Yes, and it usually works better. The photographer and videographer plan their positions together and don't block each other at the big moments." },
+      { q: "Do you cover weddings in Howrah, Barasat and Dum Dum?", a: "Yes. Our office is in Krishnapur, Kolkata, and we travel across the city, to Howrah, Dum Dum, Barasat, Salt Lake and Behala. Travel further out is shown separately in the quote." },
+      { q: "Will you post our photos online?", a: "Only if you agree. Tell us when you book, or at any time later." },
+    ],
+    moreLinks: [
+      { href: "/services/wedding-videography", label: "Wedding videography" },
+      { href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoot: price and places" },
+      { href: "/rice-ceremony-photography-kolkata", label: "Rice ceremony photography" },
+      { href: "/reviews", label: "Client reviews" },
+    ],
+    ctaTitle: "Check your wedding date",
+    ctaText: "Send us your dates, venues and events. We'll reply with a fixed price within 24 hours.",
+  },
+
+  // ───────────── Rice ceremony photography ─────────────
+  {
+    slug: "rice-ceremony-photography-kolkata",
+    updated: "2026-12-28",
+    name: "Rice ceremony photography",
+    eyebrow: "Annaprashan photography",
+    metaTitle: "Rice Ceremony Photography in Kolkata",
+    metaDescription:
+      "Rice ceremony (annaprashan) photography in Kolkata: the first spoon, the topor, family portraits and a short film. Tips for a calm baby and a 24-hour quote.",
+    h1: "Rice Ceremony (Annaprashan) Photography in Kolkata",
+    lead:
+      "SO Digital photographs and films rice ceremonies at homes and halls across Kolkata and Howrah. We plan around the baby's sleep and feeding, get the first spoon from the right angle, and take the family portraits before anyone is tired. Send the date and venue for a fixed quote within 24 hours.",
+    service: { name: "Rice ceremony photography in Kolkata", area: "kolkata" },
+    noAudit: true,
+    sections: [
+      {
+        id: "shots",
+        h2: "The photos you'll want from the day",
+        table: {
+          columns: ["Photo", "When", "Tip"],
+          rows: [
+            ["Baby in the topor", "Right after dressing", "Take it first. It may come off within minutes"],
+            ["The first spoon of payesh", "The main ritual", "Keep other phones back for ten seconds"],
+            ["The tray of choices: pen, soil, gold, book", "After the ritual", "Leave the front of the tray clear"],
+            ["Parents and baby", "Before the guests arrive", "Ten quiet minutes is enough"],
+            ["Grandparents", "Early", "They tire as quickly as the baby does"],
+            ["Guests and blessings", "Lunch time", "Candid, so nobody has to queue"],
+          ],
+        },
+      },
+      {
+        id: "work",
+        h2: "Portraits, not only poses",
+        paras: [
+          "Some of the best pictures of the day aren't of the baby at all. This one is a mother in the middle of a conversation, at her child's rice ceremony. We don't put children's photos online unless the parents have agreed, so ask us to show you more privately.",
+        ],
+        gallery: [photos.mother],
+      },
+      {
+        id: "calm-baby",
+        h2: "How to keep the baby happy",
+        list: [
+          "Fix the ritual close to the usual feeding time, not in the middle of a nap",
+          "Change into a cotton outfit after the heavy one, and take the family photos in that",
+          "Bring one favourite toy, and keep it hidden until we ask for it",
+          "Keep the music low until the first spoon is over",
+          "Choose soft lights for the stage. Flashing LEDs frighten babies and spoil photos",
+        ],
+      },
+      {
+        id: "price",
+        h2: "What decides the price",
+        list: [
+          "Two or three hours for the ritual, or the whole day with lunch",
+          "Photos only, or photos and a short film",
+          "The number of edited photos, and an album if you want one",
+          "The venue and the distance",
+        ],
+        paras: ["We quote within 24 hours, in writing. For a small ceremony at home, one photographer is usually enough."],
+        links: [
+          { href: "/videographer-kolkata", label: "Annaprashan and birthday videography" },
+          { href: "/reel-editing-price", label: "Turn your phone clips into a reel" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much does rice ceremony photography cost in Kolkata?", a: "It depends on the hours, whether you want film too, and the number of edited photos. Send SO Digital the date, venue and timings for a fixed quote within 24 hours." },
+      { q: "How many hours do we need a photographer?", a: "Two to three hours usually covers the dressing, the ritual and family portraits. Add time if you want the guests and lunch covered." },
+      { q: "Will you put our baby's photos on your website or Instagram?", a: "Not unless you say yes. Tell us your choice when you book, and you can change it later." },
+      { q: "Do you come home for a small ceremony?", a: "Yes. A room with one large window is enough. We'll ask for a phone photo of the space beforehand to plan the light." },
+    ],
+    moreLinks: [
+      { href: "/wedding-photographer-kolkata", label: "Wedding photography" },
+      { href: "/videographer-kolkata", label: "Videographer for family events" },
+      { href: "/services/wedding-videography", label: "Wedding videography" },
+      { href: "/reviews", label: "Client reviews" },
+    ],
+    ctaTitle: "Book your baby's big day",
+    ctaText: "Send us the date, venue and timings. We'll reply with a fixed price within 24 hours.",
+  },
+];

@@ -21,7 +21,7 @@ const featuredWorks = [
   {
     slug: "waggish-travels",
     client: "Waggish Travels",
-    tags: ["Travel Portal Development", "Full-Stack Web"],
+    tags: ["Travel Portal", "API Integration", "CRM"],
     // Hand-sized variants (800px card, 640px phones) kept from the original card.
     imgProps: {
       src: "/images/waggish-travel-800.webp",
@@ -42,7 +42,7 @@ const featuredWorks = [
   {
     slug: "sougato-edutorial",
     client: "Sougata Sir's Edutorial",
-    tags: ["Graphic Design", "Video Editing", "Meta & Google Ads"],
+    tags: ["Website Development", "Video Editing", "Meta & Google Ads"],
     image: "/images/sougata-testimonial.webp",
     alt: "Sougata Sir's Edutorial social media profile managed by SO Digital",
   },

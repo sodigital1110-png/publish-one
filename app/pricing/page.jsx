@@ -133,6 +133,10 @@ export default function PricingPage() {
                 poster and banner design prices
               </Link>
               ,{" "}
+              <Link href="/youtube-thumbnail-design-price" className={styles.inlineLink}>
+                YouTube thumbnail design price
+              </Link>
+              ,{" "}
               <Link href="/reel-editing-price" className={styles.inlineLink}>
                 reel and video editing prices
               </Link>

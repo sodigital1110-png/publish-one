@@ -136,6 +136,7 @@ export const keywordAdditions = {
           "Business apps for staff: attendance, field visits, orders and reports",
           "Hybrid (cross-platform) apps that run on Android and iOS from one codebase, to save cost",
         ],
+        links: [{ href: "/app-banane-ka-kharcha", label: "App banane ka kharcha (Hindi)" }],
       },
     ],
     faqs: [

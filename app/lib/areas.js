@@ -30,6 +30,8 @@ export const areas = [
   },
   {
     id: "south-kolkata",
+    page: "/digital-marketing-agency-south-kolkata",
+    pageLabel: "Digital marketing agency for Garia, Jadavpur and Behala",
     name: "South Kolkata",
     places: ["Ballygunge", "Gariahat", "Jadavpur", "Tollygunge", "Behala", "Garia"],
     text: "South Kolkata's shopping streets, such as Gariahat, are known for saree, jewellery and boutique shops, and the area is packed with schools, coaching centres, clinics and salons. These businesses grow fastest with Instagram marketing and Meta Ads aimed at nearby customers, online stores for boutiques and saree shops, admission campaigns before each session, and festive campaigns for Durga Puja and wedding season.",
@@ -46,6 +48,8 @@ export const areas = [
   },
   {
     id: "howrah",
+    page: "/digital-marketing-agency-howrah",
+    pageLabel: "Digital marketing agency in Howrah",
     name: "Howrah",
     places: ["Howrah", "Shibpur", "Bally", "Liluah", "Dasnagar"],
     text: "Howrah has a long industrial history, with engineering units, foundries and small factories, plus large wholesale markets such as Mangla Haat for garments. Manufacturers and wholesalers here need B2B websites and product catalogues, factory and process videos that show buyers what they can produce, Google Ads and B2B lead generation for dealer and distributor enquiries, and SEO so buyers searching from other cities find them.",

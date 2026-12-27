@@ -960,13 +960,13 @@ const baseContent = [
   {
     slug: "videography-reels-shoots",
     name: "Videography & Photo Shoots",
-    metaTitle: "Corporate Video Production Company Kolkata",
+    metaTitle: "Video Production Company & Video Shoot in Kolkata",
     metaDescription:
-      "Corporate videos, factory and product shoots, expo coverage and Reels shoots in Kolkata by SO Digital: concept, shoot and edit by one team.",
-    h1: "Corporate Video Production, Brand Shoots and Reels Shoots in Kolkata",
+      "Video production company in Kolkata for corporate videos, ad shoots, product videos and reels. One team plans, shoots and edits, across Kolkata and Howrah.",
+    h1: "Video Production Company in Kolkata for Corporate, Ad and Reel Shoots",
     summary: "Corporate videos, brand films and Reels shoots in Kolkata, planned, shot and edited by one team.",
     intro:
-      "Corporate video production is planning, shooting and editing videos that present a business: brand films, company profiles, founder stories, testimonials and the short Reels that keep social channels busy. SO Digital shoots in Kolkata and edits in-house, so every video is planned for where it will run, from LinkedIn and your website to Instagram and Meta ads.",
+      "SO Digital is a video production company in Kolkata. We plan, shoot and edit corporate videos, ad films, product videos and reels, and have worked with brands such as Fortune (AWL Agri Business) and SC Solar. We shoot across Kolkata and Howrah and edit in-house, so every video is planned for where it will run, from LinkedIn and your website to Instagram and Meta ads.",
     image: "/images/work/fortune-hero.webp",
     imageAlt: "Frames from SO Digital's expo and activation videos for Fortune at IndusFood 2026 and BIB Expo",
     deliverables: [
@@ -1153,6 +1153,7 @@ export const services = serviceIndex.map(({ slug, name }) => {
     slug,
     name,
     group: serviceIndex.find((x) => x.slug === slug).group,
+    updated: extra4.updated, // when this page changed after the site-wide CONTENT_UPDATED
     sections: [...(page.sections || []), ...(extra.sections || []), ...(extra2.sections || []), ...(extra3.sections || []), ...(extra4.sections || [])],
     relatedCaseStudies: extra3.relatedCaseStudies || page.relatedCaseStudies,
     faqs: [...page.faqs, ...(extra.faqs || []), ...(extra2.faqs || []), ...(extra3.faqs || []), ...(extra4.faqs || []), ...(nearMeFaqs[slug] ? [nearMeFaqs[slug]] : []), bengaliFaq],
