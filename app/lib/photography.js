@@ -1,6 +1,7 @@
 // SO Digital's own photographs, sent by the owner on 27–28 Dec 2026 and colour graded (exposure, white balance, contrast,
 // colour only; no change to anyone's face or body). Files: public/images/work/photography, each with a "-thumb" twin.
-// The owner also sent rice ceremony photos of a baby. They stay off the site until the parents have agreed.
+// The owner confirmed on 28 Dec 2026 that the couples and models, and the baby's parents, agreed to these being public.
+// If anyone changes their mind, delete the entry here and both image files.
 const photo = (name, width, height, client, kind, alt) => ({
   src: `/images/work/photography/${name}.webp`,
   thumb: `/images/work/photography/${name}-thumb.webp`,
@@ -31,4 +32,10 @@ export const photos = {
   walkway: photo("couple-shoot-garden-walkway", 1200, 768, "Couple shoot", "Garden", "Couple in a green kurta and a yellow saree under a bamboo-roofed garden walkway"),
   silhouette: photo("couple-silhouette", 1200, 829, "Couple shoot", "Silhouette", "Silhouette of a man kissing a woman's forehead against a dim wall"),
   redLight: photo("bride-in-red-light", 1200, 1345, "Bengali wedding", "Creative light", "Bride's profile in darkness, lit by two beams of red light"),
+  babySmile: photo("annaprashan-baby-topor-smile", 1200, 1273, "Annaprashan", "Baby portrait", "Smiling baby in a decorated topor and white flower garland at his annaprashan"),
+  babyTopor: photo("annaprashan-baby-topor-portrait", 1200, 1287, "Annaprashan", "Baby portrait", "Baby in a topor and jasmine garland looking to the side at a rice ceremony"),
+  babyFunny: photo("annaprashan-baby-funny-face", 1200, 1267, "Annaprashan", "Candid", "Baby in a topor making a funny face after tasting food at the rice ceremony"),
+  babyParents: photo("annaprashan-parents-and-baby", 1200, 969, "Annaprashan", "Family", "Parents sitting on stage with their baby at his annaprashan, the mother in a gold saree"),
+  babyFamily: photo("annaprashan-family-portrait", 1200, 917, "Annaprashan", "Family", "Family portrait of parents and baby in front of a red flower wall at an annaprashan"),
+  babyFather: photo("annaprashan-father-kiss", 1200, 1083, "Annaprashan", "Candid", "Father kissing his baby on the cheek at the annaprashan"),
 };

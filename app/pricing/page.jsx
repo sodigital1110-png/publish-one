@@ -133,6 +133,10 @@ export default function PricingPage() {
                 poster and banner design prices
               </Link>
               ,{" "}
+              <Link href="/photographer-in-kolkata" className={styles.inlineLink}>
+                photoshoots from ₹4,999
+              </Link>
+              ,{" "}
               <Link href="/youtube-thumbnail-design-price" className={styles.inlineLink}>
                 YouTube thumbnail design price
               </Link>

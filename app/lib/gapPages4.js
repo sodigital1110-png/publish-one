@@ -1,5 +1,5 @@
 import { site } from "./site";
-import { startingPrices, inr } from "./pricing";
+import { startingPrices, photoshoot, inr } from "./pricing";
 import { gapPages } from "./gapPages";
 import { photos } from "./photography";
 
@@ -24,7 +24,7 @@ import { photos } from "./photography";
 //   "portfolio / model / saree photoshoot in kolkata", "fashion photographer in kolkata" → /portfolio-photoshoot-kolkata
 //   "haldi photography", "gaye holud photo shoot"                                      → /haldi-photography-kolkata
 //   "rice ceremony photography kolkata", "annaprashan photography in kolkata"          → /annaprashan-photography-kolkata
-// No photography price is published yet: add one to pricing.js once the owner confirms it.
+// Photoshoots start at ₹4,999 (owner, 28 Dec 2026, in pricing.js). Full wedding-day photography is quoted.
 // No client is named as being in Howrah or South Kolkata, because no case study says so.
 
 const phone = site.phoneDisplay;
@@ -732,7 +732,7 @@ export const gapPages4 = [
   // Venue rules and fees change, so none are quoted. Add couples' testimonials only when the owner sends real ones.
   {
     slug: "pre-wedding-shoot-kolkata",
-    updated: "2026-12-27",
+    updated: "2026-12-28",
     name: "Pre-wedding shoot",
     eyebrow: "Pre-wedding films",
     metaTitle: "Pre-Wedding Shoot in Kolkata: Price & Places",
@@ -741,7 +741,8 @@ export const gapPages4 = [
     h1: "Pre-Wedding Shoot in Kolkata: Price, Places and How to Plan It",
     lead:
       "SO Digital shoots and edits pre-wedding films in Kolkata, at ghats, heritage streets, parks and rajbaris outside the city. The price depends on hours, locations and the films you want, and we send a fixed quote within 24 hours. You can watch a pre-wedding film we made on this page before you call.",
-    service: { name: "Pre-wedding shoots in Kolkata", area: "kolkata" },
+    priceTag: photoshoot,
+    service: { name: "Pre-wedding shoots in Kolkata", price: photoshoot.price, area: "kolkata" },
     image: "/images/work/wedding-films-collage.webp",
     imageAlt: "Frames from SO Digital's pre-wedding and Bengali wedding films: a couple by a yellow heritage building and by the water, a bride in a white mukut, and a couple on a flower-arch stage",
     noAudit: true,
@@ -759,7 +760,7 @@ export const gapPages4 = [
           ],
         },
         paras: [
-          "We quote pre-wedding shoots instead of publishing one price, because three hours at a ghat and a day at a rajbari are very different jobs. Venue fees are always shown on their own line. If you book us for the wedding too, which starts at ₹9,999 a day, ask for one quote for both.",
+          "A pre-wedding photoshoot starts at ₹4,999. Films and longer days are quoted, because three hours at a ghat and a day at a rajbari are very different jobs. Venue fees are always shown on their own line. If you book us for the wedding too, which starts at ₹9,999 a day, ask for one quote for both.",
         ],
         links: [{ href: "/services/wedding-videography", label: "Wedding videography from ₹9,999" }],
       },
@@ -828,7 +829,7 @@ export const gapPages4 = [
     reels: ["pre-wedding-shoot-film", "bengali-wedding-film"],
     reelsTitle: "Our pre-wedding and wedding films",
     faqs: [
-      { q: "How much does a pre-wedding shoot cost in Kolkata?", a: "It depends on the hours, the number of places, any venue fee and whether you want a reel, a film or both. Tell SO Digital your date and ideas, and we'll send a fixed quote within 24 hours." },
+      { q: "How much does a pre-wedding shoot cost in Kolkata?", a: "A pre-wedding photoshoot with SO Digital starts at ₹4,999. The final price depends on the hours, the number of places, any venue fee and whether you want a reel, a film or both. Tell SO Digital your date and ideas, and we'll send a fixed quote within 24 hours." },
       { q: "Which is the best place for a pre-wedding shoot in Kolkata?", a: "For a riverside look, Prinsep Ghat at sunrise. For old Kolkata, the lanes of the north. For something grand, a rajbari outside the city. The best one is a place that already means something to both of you." },
       { q: "Do we need permission to shoot?", a: "Often, yes. Monuments, parks and private properties have their own rules and fees. We check for each place before confirming the date." },
       { q: "When is the best season?", a: "November to February has soft light and cool weather, but it's also wedding season, so dates fill up. The monsoon gives dramatic skies if you can keep a spare date." },
@@ -906,7 +907,7 @@ export const gapPages4 = [
           "How soon you need the first pictures",
         ],
         paras: [
-          "We quote photography on these five answers, in writing, within 24 hours. Our wedding videography starts at ₹9,999 a day, so ask for one quote if you want both. Whoever you hire, ask how many edited photos are included, not how many will be clicked.",
+          "Our photoshoots start at ₹4,999, for example for a haldi or a couple shoot. Full wedding days are quoted on these five answers, in writing, within 24 hours. Our wedding videography starts at ₹9,999 a day, so ask for one quote if you want both. Whoever you hire, ask how many edited photos are included, not how many will be clicked.",
         ],
         links: [
           { href: "/services/wedding-videography", label: "Wedding videography from ₹9,999" },
@@ -934,7 +935,7 @@ export const gapPages4 = [
     reels: ["bengali-wedding-film", "pre-wedding-shoot-film"],
     reelsTitle: "Wedding films by the same team",
     faqs: [
-      { q: "How much does a wedding photographer cost in Kolkata?", a: "It depends on the events, hours, number of photographers and edited photos. SO Digital sends a fixed quote within 24 hours of getting your dates, and one combined quote if you want film as well." },
+      { q: "How much does a wedding photographer cost in Kolkata?", a: "Our photoshoots start at ₹4,999, and full wedding days are quoted. The price depends on the events, hours, number of photographers and edited photos. SO Digital sends a fixed quote within 24 hours of getting your dates, and one combined quote if you want film as well." },
       { q: "Do you do candid wedding photography?", a: "Yes. We shoot candid photos through the rituals and set aside time for family portraits, so the couple and the parents both get what they want." },
       { q: "Can one team do both photography and videography?", a: "Yes, and it usually works better. The photographer and videographer plan their positions together and don't block each other at the big moments." },
       { q: "Do you cover weddings in Howrah, Barasat and Dum Dum?", a: "Yes. Our office is in Krishnapur, Kolkata, and we travel across the city, to Howrah, Dum Dum, Barasat, Salt Lake and Behala. Travel further out is shown separately in the quote." },
@@ -958,15 +959,24 @@ export const gapPages4 = [
     updated: "2026-12-28",
     name: "Annaprashan photography",
     eyebrow: "Onnoprason · অন্নপ্রাশন",
-    metaTitle: "Annaprashan (Onnoprason) Photography in Kolkata",
+    metaTitle: "Annaprashan Photography in Kolkata from ₹4,999",
     metaDescription:
-      "Annaprashan (onnoprason) photography in Kolkata: the first spoon, the topor, family portraits and a short film. Rice ceremony tips and a quote in 24 hours.",
+      "Annaprashan (onnoprason) photography in Kolkata from ₹4,999: the first spoon, the topor and family portraits. See our rice ceremony photos and planning tips.",
     h1: "Annaprashan (Onnoprason) Photography in Kolkata",
     lead:
-      "SO Digital photographs and films annaprashan, also written onnoprason, mukhe bhat or rice ceremony, at homes and halls across Kolkata and Howrah. We plan around the baby's sleep and feeding, get the first spoon from the right angle, and take the family portraits before anyone is tired. Send the date and venue for a fixed quote within 24 hours.",
-    service: { name: "Annaprashan (rice ceremony) photography in Kolkata", area: "kolkata" },
+      "SO Digital photographs and films annaprashan, also written onnoprason, mukhe bhat or rice ceremony, at homes and halls across Kolkata and Howrah. We plan around the baby's sleep and feeding, get the first spoon from the right angle, and take the family portraits before anyone is tired. Photoshoots start at ₹4,999. Send the date and venue for a fixed quote within 24 hours.",
+    priceTag: photoshoot,
+    image: "/images/work/annaprashan-photography-hero.webp",
+    imageAlt: "Annaprashan photography by SO Digital: a smiling baby in a topor and garland, and the baby with his parents on stage",
+    service: { name: "Annaprashan (rice ceremony) photography in Kolkata", price: photoshoot.price, area: "kolkata" },
     noAudit: true,
     sections: [
+      {
+        id: "photos",
+        h2: "Annaprashan photos we've taken",
+        paras: ["Tap a photo to see it larger. Shared with the parents' permission."],
+        gallery: [photos.babySmile, photos.babyTopor, photos.babyParents, photos.babyFather, photos.babyFunny, photos.babyFamily],
+      },
       {
         id: "shots",
         h2: "Annaprashan photos you'll want from the day",
@@ -986,7 +996,7 @@ export const gapPages4 = [
         id: "work",
         h2: "Portraits, not only poses",
         paras: [
-          "Some of the best pictures of the day aren't of the baby at all. This one is a mother in the middle of a conversation, at her child's annaprashan. We don't put children's photos online unless the parents have agreed, so ask us to show you more privately.",
+          "Some of the best pictures of the day aren't of the baby at all. This one is a mother in the middle of a conversation, at her child's annaprashan.",
         ],
         gallery: [photos.mother],
       },
@@ -1010,7 +1020,7 @@ export const gapPages4 = [
           "The number of edited photos, and an album if you want one",
           "The venue and the distance",
         ],
-        paras: ["We quote within 24 hours, in writing. For a small ceremony at home, one photographer is usually enough."],
+        paras: ["We quote within 24 hours, in writing. Photoshoots start at ₹4,999. For a small ceremony at home, one photographer is usually enough."],
         links: [
           { href: "/videographer-kolkata", label: "Annaprashan and birthday videography" },
           { href: "/reel-editing-price", label: "Turn your phone clips into a reel" },
@@ -1018,7 +1028,7 @@ export const gapPages4 = [
       },
     ],
     faqs: [
-      { q: "How much does annaprashan photography cost in Kolkata?", a: "It depends on the hours, whether you want film too, and the number of edited photos. Send SO Digital the date, venue and timings for a fixed quote within 24 hours." },
+      { q: "How much does annaprashan photography cost in Kolkata?", a: "SO Digital's photoshoots start at ₹4,999. The final price depends on the hours, whether you want film too, and the number of edited photos. Send SO Digital the date, venue and timings for a fixed quote within 24 hours." },
       { q: "অন্নপ্রাশনের ছবি তোলার জন্য কি বাড়িতে আসেন?", a: `হ্যাঁ। কলকাতা ও হাওড়ায় বাড়িতে বা হলে গিয়ে আমরা অন্নপ্রাশনের ছবি ও ভিডিও তুলি। তারিখ, জায়গা আর সময় জানিয়ে ${phone} নম্বরে WhatsApp করুন, ২৪ ঘণ্টার মধ্যে খরচ জানিয়ে দেব।` },
       { q: "Is annaprashan the same as a rice ceremony?", a: "Yes. Annaprashan, onnoprason, mukhe bhat and rice ceremony all mean the day a baby eats rice for the first time." },
       { q: "How many hours do we need a photographer?", a: "Two to three hours usually covers the dressing, the ritual and family portraits. Add time if you want the guests and lunch covered." },
@@ -1041,20 +1051,21 @@ export const gapPages4 = [
     updated: "2026-12-28",
     name: "Photographer in Kolkata",
     eyebrow: "Photography",
-    metaTitle: "Photographer in Kolkata: Weddings to Portfolios",
+    metaTitle: "Photographer in Kolkata with Price, from ₹4,999",
     metaDescription:
       "Photographer in Kolkata for weddings, haldi, pre-wedding, annaprashan, portfolios, portraits and products. See real photos and get a quote in 24 hours.",
     h1: "Photographer in Kolkata for Weddings, Families, Portfolios and Products",
     lead:
-      "SO Digital is a photography and video team in Krishnapur, Kolkata. We shoot weddings, haldi, pre-wedding and annaprashan, model portfolios, single portraits and products, across Kolkata and Howrah. The photos below are all our own work. Tell us the occasion, date and place for a fixed quote within 24 hours.",
-    service: { name: "Photography in Kolkata", area: "kolkata" },
+      "SO Digital is a photography and video team in Krishnapur, Kolkata. We shoot weddings, haldi, pre-wedding and annaprashan, model portfolios, single portraits and products, across Kolkata and Howrah. Photoshoots start at ₹4,999, and the photos below are all our own work. Tell us the occasion, date and place for a fixed quote within 24 hours.",
+    priceTag: photoshoot,
+    service: { name: "Photography in Kolkata", price: photoshoot.price, area: "kolkata" },
     noAudit: true,
     sections: [
       {
         id: "photos",
         h2: "Photos we've taken",
         paras: ["Tap a photo to see it larger."],
-        gallery: [photos.bride, photos.haldiLaugh, photos.bridge, photos.muralWalk, photos.redGown, photos.rain, photos.khoi, photos.nightCouple, photos.mother],
+        gallery: [photos.bride, photos.haldiLaugh, photos.bridge, photos.babySmile, photos.muralWalk, photos.redGown, photos.rain, photos.khoi, photos.nightCouple, photos.babyFather],
       },
       {
         id: "types",
@@ -1081,7 +1092,7 @@ export const gapPages4 = [
             ["What costs extra?", "Travel, album, extra hours", "“Nothing”, until the bill"],
           ],
         },
-        paras: ["Photography is quoted on hours, place, people and edited photos. Ours comes in writing within 24 hours, with travel on its own line."],
+        paras: ["Our photoshoots start at ₹4,999. The final price depends on hours, place, people and edited photos, and comes in writing within 24 hours, with travel on its own line."],
       },
       {
         id: "near",
@@ -1093,7 +1104,7 @@ export const gapPages4 = [
       },
     ],
     faqs: [
-      { q: "How much does a photographer charge in Kolkata?", a: "It depends on the occasion, hours, place and number of edited photos. A one-hour portrait shoot and a three-day wedding can't share a price. Send SO Digital the details and you'll have a fixed quote within 24 hours." },
+      { q: "How much does a photographer charge in Kolkata?", a: "With SO Digital, photoshoots start at ₹4,999. The final price depends on the occasion, hours, place and number of edited photos. A one-hour portrait shoot and a three-day wedding can't share a price. Send SO Digital the details and you'll have a fixed quote within 24 hours." },
       { q: "Which is the best photographer in Kolkata?", a: "The one whose past photos of your kind of event you love. Ask to see a full set from one event, not only the ten best pictures, and check who will actually come on the day." },
       { q: "Can I book a photographer for one or two hours?", a: "Yes, for portraits, portfolios, small family ceremonies and product shoots." },
       { q: "Do you shoot video as well?", a: "Yes. We're a photo and video team, so we can give you photos, a film and reels from the same day." },
@@ -1115,15 +1126,16 @@ export const gapPages4 = [
     updated: "2026-12-28",
     name: "Haldi photography",
     eyebrow: "Haldi and gaye holud",
-    metaTitle: "Haldi (Gaye Holud) Photography in Kolkata",
+    metaTitle: "Haldi & Gaye Holud Photography Kolkata, ₹4,999",
     metaDescription:
       "Haldi and gaye holud photography in Kolkata: real photos, poses that look natural, what to wear, the best time of day, and a fixed quote within 24 hours.",
     h1: "Haldi and Gaye Holud Photography in Kolkata",
     lead:
-      "Haldi is the loudest, messiest and most honest part of a wedding, and it's over in an hour. SO Digital photographs haldi and gaye holud ceremonies across Kolkata and Howrah, for the bride, the groom or both. See our photos below, then send your date for a fixed quote within 24 hours.",
+      "Haldi is the loudest, messiest and most honest part of a wedding, and it's over in an hour. SO Digital photographs haldi and gaye holud ceremonies across Kolkata and Howrah, for the bride, the groom or both. Photoshoots start at ₹4,999. See our photos below, then send your date for a fixed quote within 24 hours.",
     image: "/images/work/haldi-photography-hero.webp",
     imageAlt: "Haldi photography by SO Digital: hands putting turmeric on a smiling bride, and family showering her with petals",
-    service: { name: "Haldi photography in Kolkata", area: "kolkata" },
+    priceTag: photoshoot,
+    service: { name: "Haldi photography in Kolkata", price: photoshoot.price, area: "kolkata" },
     noAudit: true,
     sections: [
       {
@@ -1171,7 +1183,7 @@ export const gapPages4 = [
       },
     ],
     faqs: [
-      { q: "How much does haldi photography cost in Kolkata?", a: "It depends on the hours, the place, the number of edited photos, and whether you want video too. Send SO Digital your date for a fixed quote within 24 hours. Booking it with the wedding means one combined quote." },
+      { q: "How much does haldi photography cost in Kolkata?", a: "Our photoshoots start at ₹4,999. The final price depends on the hours, the place, the number of edited photos, and whether you want video too. Send SO Digital your date for a fixed quote within 24 hours. Booking it with the wedding means one combined quote." },
       { q: "What is the difference between haldi and gaye holud?", a: "They're the same idea. Gaye holud is the Bengali ceremony, with turmeric, gifts and its own rituals. Haldi is the common Hindi name for the turmeric ceremony." },
       { q: "Will turmeric damage your cameras?", a: "We keep a safe distance and use longer lenses, so throw as much as you like." },
       { q: "Can we get a haldi reel?", a: "Yes. We can film short clips during the ceremony and edit a reel. Ask when you book." },
@@ -1192,15 +1204,16 @@ export const gapPages4 = [
     updated: "2026-12-28",
     name: "Portfolio photoshoot",
     eyebrow: "Models, portfolios and portraits",
-    metaTitle: "Portfolio & Model Photoshoot in Kolkata",
+    metaTitle: "Portfolio & Model Photoshoot Kolkata, from ₹4,999",
     metaDescription:
       "Portfolio photoshoot in Kolkata for models, actors and creators, plus saree, fashion and single portrait shoots. See our photos and get a quote in 24 hours.",
     h1: "Portfolio, Model and Saree Photoshoots in Kolkata",
     lead:
-      "SO Digital shoots portfolios for new models and actors, saree and fashion looks for brands and boutiques, and single portraits for anyone who wants a good photo of themselves. We mostly shoot outdoors around Kolkata. Send us two or three photos you like, and we'll reply with a plan and a fixed quote within 24 hours.",
+      "SO Digital shoots portfolios for new models and actors, saree and fashion looks for brands and boutiques, and single portraits for anyone who wants a good photo of themselves. Photoshoots start at ₹4,999, and we mostly shoot outdoors around Kolkata. Send us two or three photos you like, and we'll reply with a plan and a fixed quote within 24 hours.",
     image: "/images/work/model-photoshoot-hero.webp",
     imageAlt: "Saree photoshoot by SO Digital: a model in a black and white jamdani saree beside a wall painted with Durga's face",
-    service: { name: "Portfolio and model photoshoots in Kolkata", area: "kolkata" },
+    priceTag: photoshoot,
+    service: { name: "Portfolio and model photoshoots in Kolkata", price: photoshoot.price, area: "kolkata" },
     noAudit: true,
     sections: [
       {
@@ -1262,7 +1275,7 @@ export const gapPages4 = [
       },
     ],
     faqs: [
-      { q: "How much does a portfolio shoot cost in Kolkata?", a: "It depends on the number of looks, places and edited photos, and on whether you need a make-up artist. Tell SO Digital what you need and we'll send a fixed quote within 24 hours." },
+      { q: "How much does a portfolio shoot cost in Kolkata?", a: "SO Digital's photoshoots start at ₹4,999. The final price depends on the number of looks, places and edited photos, and on whether you need a make-up artist. Tell SO Digital what you need and we'll send a fixed quote within 24 hours." },
       { q: "I've never modelled before. Can I still do a shoot?", a: "Yes, most people haven't. We show you how to stand and what to do with your hands, and the first twenty minutes are only for warming up." },
       { q: "Where do you shoot in Kolkata?", a: "Old lanes, ghats, parks and quiet roads, usually early in the morning. Some places need permission or a ticket, so we check first." },
       { q: "Do you shoot for fashion brands and boutiques?", a: "Yes. We shoot clothes and jewellery on models for shops and online stores, and can edit reels from the same day." },

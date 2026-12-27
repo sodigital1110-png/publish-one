@@ -63,6 +63,10 @@ export const startingPrices = {
   },
 };
 
+// Photoshoots: set by the owner on 28 Dec 2026. Covers haldi, annaprashan, pre-wedding and couple photos, portfolios and
+// portraits. Full wedding-day photography is still quoted on events and hours.
+export const photoshoot = { price: 4999, unit: "per photoshoot", label: "Photoshoots" };
+
 export const priceFor = (slug) => startingPrices[slug];
 
 // Shown on the homepage, /pricing and llms.txt (the four headline prices).
