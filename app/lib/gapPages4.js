@@ -3,7 +3,7 @@ import { startingPrices, inr } from "./pricing";
 import { gapPages } from "./gapPages";
 import { photos } from "./photography";
 
-// Ten more gap pages (27–28 Dec 2026), same format and rules as app/lib/gapPages.js to gapPages3.js.
+// Thirteen more gap pages (27–28 Dec 2026), same format and rules as app/lib/gapPages.js to gapPages3.js.
 // Why these: in Search Console (28 days to 25 Dec) the site already ranks for searches of the same kind,
 // "digital marketing agency in dum dum" (5.3), "… in salt lake" (7.0) and "website banane mein kitna kharcha aata hai"
 // (7.6). Google India autocomplete (27 Dec 2026) suggests each phrase below and no page here answered it:
@@ -20,7 +20,10 @@ import { photos } from "./photography";
 //   "exhibition stall video shoot kolkata" (we already ranked first with a page about something else), "corporate
 //   event video shoot in kolkata" (11)                                             → /expo-event-video-shoot-kolkata
 //   "wedding photographer in kolkata", "candid / bengali wedding photographer in kolkata" → /wedding-photographer-kolkata
-//   "rice ceremony photography kolkata", "annaprashan photography in kolkata"          → /rice-ceremony-photography-kolkata
+//   "photographer in kolkata / near me", "photography company in kolkata"               → /photographer-in-kolkata
+//   "portfolio / model / saree photoshoot in kolkata", "fashion photographer in kolkata" → /portfolio-photoshoot-kolkata
+//   "haldi photography", "gaye holud photo shoot"                                      → /haldi-photography-kolkata
+//   "rice ceremony photography kolkata", "annaprashan photography in kolkata"          → /annaprashan-photography-kolkata
 // No photography price is published yet: add one to pricing.js once the owner confirms it.
 // No client is named as being in Howrah or South Kolkata, because no case study says so.
 
@@ -783,7 +786,7 @@ export const gapPages4 = [
         id: "photos",
         h2: "Couple photos we've taken",
         paras: ["We shoot stills as well as film, so one outing can give you both. Tap a photo to see it larger."],
-        gallery: [photos.bridge, photos.forestGown, photos.forestKiss, photos.rings],
+        gallery: [photos.bridge, photos.redGown, photos.forestGown, photos.walkway, photos.closeUp, photos.forestKiss, photos.silhouette, photos.rings],
         links: [{ href: "/wedding-photographer-kolkata", label: "Wedding photography in Kolkata" }],
       },
       {
@@ -860,9 +863,9 @@ export const gapPages4 = [
     sections: [
       {
         id: "photos",
-        h2: "Our wedding, couple and portrait photography",
+        h2: "Our wedding photography",
         paras: ["Tap a photo to see it larger."],
-        gallery: [photos.laughing, photos.portrait, photos.khoi, photos.rings, photos.forestGown, photos.bridge, photos.forestKiss, photos.rain],
+        gallery: [photos.bride, photos.nightCouple, photos.khoi, photos.laughing, photos.haldiHands, photos.haldiPetals, photos.portrait, photos.redLight, photos.rings, photos.bridge],
       },
       {
         id: "moments",
@@ -940,7 +943,9 @@ export const gapPages4 = [
     moreLinks: [
       { href: "/services/wedding-videography", label: "Wedding videography" },
       { href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoot: price and places" },
-      { href: "/rice-ceremony-photography-kolkata", label: "Rice ceremony photography" },
+      { href: "/haldi-photography-kolkata", label: "Haldi photography" },
+      { href: "/annaprashan-photography-kolkata", label: "Annaprashan photography" },
+      { href: "/photographer-in-kolkata", label: "All our photography" },
       { href: "/reviews", label: "Client reviews" },
     ],
     ctaTitle: "Check your wedding date",
@@ -949,22 +954,22 @@ export const gapPages4 = [
 
   // ───────────── Rice ceremony photography ─────────────
   {
-    slug: "rice-ceremony-photography-kolkata",
+    slug: "annaprashan-photography-kolkata",
     updated: "2026-12-28",
-    name: "Rice ceremony photography",
-    eyebrow: "Annaprashan photography",
-    metaTitle: "Rice Ceremony Photography in Kolkata",
+    name: "Annaprashan photography",
+    eyebrow: "Onnoprason · অন্নপ্রাশন",
+    metaTitle: "Annaprashan (Onnoprason) Photography in Kolkata",
     metaDescription:
-      "Rice ceremony (annaprashan) photography in Kolkata: the first spoon, the topor, family portraits and a short film. Tips for a calm baby and a 24-hour quote.",
-    h1: "Rice Ceremony (Annaprashan) Photography in Kolkata",
+      "Annaprashan (onnoprason) photography in Kolkata: the first spoon, the topor, family portraits and a short film. Rice ceremony tips and a quote in 24 hours.",
+    h1: "Annaprashan (Onnoprason) Photography in Kolkata",
     lead:
-      "SO Digital photographs and films rice ceremonies at homes and halls across Kolkata and Howrah. We plan around the baby's sleep and feeding, get the first spoon from the right angle, and take the family portraits before anyone is tired. Send the date and venue for a fixed quote within 24 hours.",
-    service: { name: "Rice ceremony photography in Kolkata", area: "kolkata" },
+      "SO Digital photographs and films annaprashan, also written onnoprason, mukhe bhat or rice ceremony, at homes and halls across Kolkata and Howrah. We plan around the baby's sleep and feeding, get the first spoon from the right angle, and take the family portraits before anyone is tired. Send the date and venue for a fixed quote within 24 hours.",
+    service: { name: "Annaprashan (rice ceremony) photography in Kolkata", area: "kolkata" },
     noAudit: true,
     sections: [
       {
         id: "shots",
-        h2: "The photos you'll want from the day",
+        h2: "Annaprashan photos you'll want from the day",
         table: {
           columns: ["Photo", "When", "Tip"],
           rows: [
@@ -981,7 +986,7 @@ export const gapPages4 = [
         id: "work",
         h2: "Portraits, not only poses",
         paras: [
-          "Some of the best pictures of the day aren't of the baby at all. This one is a mother in the middle of a conversation, at her child's rice ceremony. We don't put children's photos online unless the parents have agreed, so ask us to show you more privately.",
+          "Some of the best pictures of the day aren't of the baby at all. This one is a mother in the middle of a conversation, at her child's annaprashan. We don't put children's photos online unless the parents have agreed, so ask us to show you more privately.",
         ],
         gallery: [photos.mother],
       },
@@ -998,7 +1003,7 @@ export const gapPages4 = [
       },
       {
         id: "price",
-        h2: "What decides the price",
+        h2: "Annaprashan photography cost: what decides it",
         list: [
           "Two or three hours for the ritual, or the whole day with lunch",
           "Photos only, or photos and a short film",
@@ -1013,7 +1018,9 @@ export const gapPages4 = [
       },
     ],
     faqs: [
-      { q: "How much does rice ceremony photography cost in Kolkata?", a: "It depends on the hours, whether you want film too, and the number of edited photos. Send SO Digital the date, venue and timings for a fixed quote within 24 hours." },
+      { q: "How much does annaprashan photography cost in Kolkata?", a: "It depends on the hours, whether you want film too, and the number of edited photos. Send SO Digital the date, venue and timings for a fixed quote within 24 hours." },
+      { q: "অন্নপ্রাশনের ছবি তোলার জন্য কি বাড়িতে আসেন?", a: `হ্যাঁ। কলকাতা ও হাওড়ায় বাড়িতে বা হলে গিয়ে আমরা অন্নপ্রাশনের ছবি ও ভিডিও তুলি। তারিখ, জায়গা আর সময় জানিয়ে ${phone} নম্বরে WhatsApp করুন, ২৪ ঘণ্টার মধ্যে খরচ জানিয়ে দেব।` },
+      { q: "Is annaprashan the same as a rice ceremony?", a: "Yes. Annaprashan, onnoprason, mukhe bhat and rice ceremony all mean the day a baby eats rice for the first time." },
       { q: "How many hours do we need a photographer?", a: "Two to three hours usually covers the dressing, the ritual and family portraits. Add time if you want the guests and lunch covered." },
       { q: "Will you put our baby's photos on your website or Instagram?", a: "Not unless you say yes. Tell us your choice when you book, and you can change it later." },
       { q: "Do you come home for a small ceremony?", a: "Yes. A room with one large window is enough. We'll ask for a phone photo of the space beforehand to plan the light." },
@@ -1026,5 +1033,248 @@ export const gapPages4 = [
     ],
     ctaTitle: "Book your baby's big day",
     ctaText: "Send us the date, venue and timings. We'll reply with a fixed price within 24 hours.",
+  },
+
+  // ───────────── Photography hub ─────────────
+  {
+    slug: "photographer-in-kolkata",
+    updated: "2026-12-28",
+    name: "Photographer in Kolkata",
+    eyebrow: "Photography",
+    metaTitle: "Photographer in Kolkata: Weddings to Portfolios",
+    metaDescription:
+      "Photographer in Kolkata for weddings, haldi, pre-wedding, annaprashan, portfolios, portraits and products. See real photos and get a quote in 24 hours.",
+    h1: "Photographer in Kolkata for Weddings, Families, Portfolios and Products",
+    lead:
+      "SO Digital is a photography and video team in Krishnapur, Kolkata. We shoot weddings, haldi, pre-wedding and annaprashan, model portfolios, single portraits and products, across Kolkata and Howrah. The photos below are all our own work. Tell us the occasion, date and place for a fixed quote within 24 hours.",
+    service: { name: "Photography in Kolkata", area: "kolkata" },
+    noAudit: true,
+    sections: [
+      {
+        id: "photos",
+        h2: "Photos we've taken",
+        paras: ["Tap a photo to see it larger."],
+        gallery: [photos.bride, photos.haldiLaugh, photos.bridge, photos.muralWalk, photos.redGown, photos.rain, photos.khoi, photos.nightCouple, photos.mother],
+      },
+      {
+        id: "types",
+        h2: "What do you need photographed?",
+        angles: [
+          { heading: "Weddings", text: "Rituals, candid moments and family portraits, with film by the same team if you want it.", href: "/wedding-photographer-kolkata", label: "Wedding photographer" },
+          { heading: "Haldi and gaye holud", text: "Turmeric, petals and a lot of laughing, caught before everyone washes it off.", href: "/haldi-photography-kolkata", label: "Haldi photography" },
+          { heading: "Pre-wedding and couples", text: "By the river, in a garden or at a rajbari, with a plan for the light.", href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoots" },
+          { heading: "Annaprashan (onnoprason)", text: "The first spoon, the topor and the grandparents, planned around nap time.", href: "/annaprashan-photography-kolkata", label: "Annaprashan photography" },
+          { heading: "Models and portfolios", text: "Portfolio, saree and fashion shoots, and single portraits outdoors.", href: "/portfolio-photoshoot-kolkata", label: "Portfolio photoshoots" },
+          { heading: "Products", text: "Jewellery, food, clothes and packshots for shops, websites and marketplaces.", href: "/services/product-photography", label: "Product photography" },
+        ],
+      },
+      {
+        id: "price",
+        h2: "Photographer price in Kolkata: how to compare quotes",
+        table: {
+          columns: ["Ask", "A clear answer sounds like", "Be careful if"],
+          rows: [
+            ["How many hours?", "“Four hours, from 5 pm”", "“Full coverage”, with no times"],
+            ["How many edited photos?", "A number, in writing", "They only count the clicks"],
+            ["Who will come?", "A name, and that person's own photos", "“Someone from the team”"],
+            ["When do I get them?", "A date", "“Very soon”"],
+            ["What costs extra?", "Travel, album, extra hours", "“Nothing”, until the bill"],
+          ],
+        },
+        paras: ["Photography is quoted on hours, place, people and edited photos. Ours comes in writing within 24 hours, with travel on its own line."],
+      },
+      {
+        id: "near",
+        h2: "Photographer near you",
+        paras: [
+          "Our office is in Krishnapur, close to VIP Road, Salt Lake, New Town, Lake Town and Dum Dum. We also travel to South Kolkata, Howrah, Barasat and Barrackpore. For a short portrait shoot, a place near you with open shade is often better than a studio, and we'll help you find one.",
+        ],
+        links: [{ href: "/areas-we-serve", label: "Areas we serve" }],
+      },
+    ],
+    faqs: [
+      { q: "How much does a photographer charge in Kolkata?", a: "It depends on the occasion, hours, place and number of edited photos. A one-hour portrait shoot and a three-day wedding can't share a price. Send SO Digital the details and you'll have a fixed quote within 24 hours." },
+      { q: "Which is the best photographer in Kolkata?", a: "The one whose past photos of your kind of event you love. Ask to see a full set from one event, not only the ten best pictures, and check who will actually come on the day." },
+      { q: "Can I book a photographer for one or two hours?", a: "Yes, for portraits, portfolios, small family ceremonies and product shoots." },
+      { q: "Do you shoot video as well?", a: "Yes. We're a photo and video team, so we can give you photos, a film and reels from the same day." },
+      { q: "Do you share clients' photos online?", a: "Only with their permission, and with the parents' permission for children." },
+    ],
+    moreLinks: [
+      { href: "/videographer-kolkata", label: "Videographer in Kolkata" },
+      { href: "/services/wedding-videography", label: "Wedding videography" },
+      { href: "/reel-shoot-kolkata", label: "Reel shoots" },
+      { href: "/reviews", label: "Client reviews" },
+    ],
+    ctaTitle: "Tell us what you're celebrating",
+    ctaText: "Send us the occasion, date and place. We'll reply with a fixed price within 24 hours.",
+  },
+
+  // ───────────── Haldi ─────────────
+  {
+    slug: "haldi-photography-kolkata",
+    updated: "2026-12-28",
+    name: "Haldi photography",
+    eyebrow: "Haldi and gaye holud",
+    metaTitle: "Haldi (Gaye Holud) Photography in Kolkata",
+    metaDescription:
+      "Haldi and gaye holud photography in Kolkata: real photos, poses that look natural, what to wear, the best time of day, and a fixed quote within 24 hours.",
+    h1: "Haldi and Gaye Holud Photography in Kolkata",
+    lead:
+      "Haldi is the loudest, messiest and most honest part of a wedding, and it's over in an hour. SO Digital photographs haldi and gaye holud ceremonies across Kolkata and Howrah, for the bride, the groom or both. See our photos below, then send your date for a fixed quote within 24 hours.",
+    image: "/images/work/haldi-photography-hero.webp",
+    imageAlt: "Haldi photography by SO Digital: hands putting turmeric on a smiling bride, and family showering her with petals",
+    service: { name: "Haldi photography in Kolkata", area: "kolkata" },
+    noAudit: true,
+    sections: [
+      {
+        id: "photos",
+        h2: "Haldi photos we've taken",
+        paras: ["Tap a photo to see it larger."],
+        gallery: [photos.haldiHands, photos.haldiLaugh, photos.haldiPetals, photos.haldiGlasses],
+      },
+      {
+        id: "poses",
+        h2: "Haldi photo poses that don't look posed",
+        table: {
+          columns: ["Idea", "How to do it", "Who's in it"],
+          rows: [
+            ["Four hands", "Everyone reaches in at once, and the bride looks at the camera", "Mother, aunts, sisters"],
+            ["The petal shower", "Count to three and throw up, not at the face", "Everyone"],
+            ["Sunglasses on", "Turmeric on the cheeks, and an attitude", "Bride or groom"],
+            ["The revenge", "Bride or groom puts haldi back on a cousin", "Whoever started it"],
+            ["Only the hands", "Mehndi, bangles and turmeric, very close", "Bride and mother"],
+            ["The quiet one", "Eyes closed while an elder gives a blessing", "Grandmother"],
+          ],
+        },
+      },
+      {
+        id: "light",
+        h2: "Time, place and clothes",
+        list: [
+          "Morning, before eleven, in open shade. Midday sun makes everyone squint",
+          "A yellow cloth canopy turns every face yellow. White or cream above and colour behind works better",
+          "Yellow on everyone hides the bride, so give her red, white or pink, or a gamcha over the shoulders",
+          "Real flower jewellery wilts within hours. Take portraits before the ritual starts",
+          "Keep a bowl of water and a towel nearby, for hands before anyone touches a phone",
+        ],
+      },
+      {
+        id: "book",
+        h2: "Haldi only, or the whole wedding?",
+        paras: [
+          "You can book us for the haldi alone, usually two to three hours, or add it to wedding photography and film. If both families hold it at the same time in different houses, tell us early, because that needs two photographers.",
+        ],
+        links: [
+          { href: "/wedding-photographer-kolkata", label: "Wedding photography" },
+          { href: "/services/wedding-videography", label: "Wedding videography from ₹9,999" },
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much does haldi photography cost in Kolkata?", a: "It depends on the hours, the place, the number of edited photos, and whether you want video too. Send SO Digital your date for a fixed quote within 24 hours. Booking it with the wedding means one combined quote." },
+      { q: "What is the difference between haldi and gaye holud?", a: "They're the same idea. Gaye holud is the Bengali ceremony, with turmeric, gifts and its own rituals. Haldi is the common Hindi name for the turmeric ceremony." },
+      { q: "Will turmeric damage your cameras?", a: "We keep a safe distance and use longer lenses, so throw as much as you like." },
+      { q: "Can we get a haldi reel?", a: "Yes. We can film short clips during the ceremony and edit a reel. Ask when you book." },
+    ],
+    moreLinks: [
+      { href: "/wedding-photographer-kolkata", label: "Wedding photographer" },
+      { href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoots" },
+      { href: "/photographer-in-kolkata", label: "All our photography" },
+      { href: "/reviews", label: "Client reviews" },
+    ],
+    ctaTitle: "Book your haldi",
+    ctaText: "Send us the date, time and place. We'll reply with a fixed price within 24 hours.",
+  },
+
+  // ───────────── Models, portfolios, portraits ─────────────
+  {
+    slug: "portfolio-photoshoot-kolkata",
+    updated: "2026-12-28",
+    name: "Portfolio photoshoot",
+    eyebrow: "Models, portfolios and portraits",
+    metaTitle: "Portfolio & Model Photoshoot in Kolkata",
+    metaDescription:
+      "Portfolio photoshoot in Kolkata for models, actors and creators, plus saree, fashion and single portrait shoots. See our photos and get a quote in 24 hours.",
+    h1: "Portfolio, Model and Saree Photoshoots in Kolkata",
+    lead:
+      "SO Digital shoots portfolios for new models and actors, saree and fashion looks for brands and boutiques, and single portraits for anyone who wants a good photo of themselves. We mostly shoot outdoors around Kolkata. Send us two or three photos you like, and we'll reply with a plan and a fixed quote within 24 hours.",
+    image: "/images/work/model-photoshoot-hero.webp",
+    imageAlt: "Saree photoshoot by SO Digital: a model in a black and white jamdani saree beside a wall painted with Durga's face",
+    service: { name: "Portfolio and model photoshoots in Kolkata", area: "kolkata" },
+    noAudit: true,
+    sections: [
+      {
+        id: "photos",
+        h2: "Model, saree and portrait photos we've taken",
+        paras: ["Tap a photo to see it larger. The upside-down one is a reflection on still water, shot that way on purpose."],
+        gallery: [photos.muralWalk, photos.rain, photos.reflection, photos.muralGreen, photos.bride],
+      },
+      {
+        id: "portfolio",
+        h2: "What a first modelling portfolio needs",
+        table: {
+          columns: ["Photo", "Why agencies want it", "Common mistake"],
+          rows: [
+            ["Clean headshot", "To see your real face", "Heavy make-up and filters"],
+            ["Full length, plain clothes", "To see your height and posture", "A gown that hides everything"],
+            ["Side profile", "Camera angles differ", "Leaving it out"],
+            ["Indian look", "Saree and jewellery work is common here", "Borrowed blouse that doesn't fit"],
+            ["Western or casual look", "For catalogue and ads", "Loud logos"],
+            ["One expression or action shot", "To see if you can act", "The same smile in every photo"],
+          ],
+        },
+        paras: [
+          "Eight to twelve strong photos beat fifty average ones. And one warning: a real agency doesn't ask a new model to pay for a job. You pay a photographer for photos, and that's all.",
+        ],
+      },
+      {
+        id: "saree",
+        h2: "Saree and Durga Puja photoshoots",
+        paras: [
+          "A saree needs movement: a walk, a turn, a bit of wind. Old walls, ghats, tram lines and rain-wet roads all suit it better than a plain backdrop. Book Puja shoots by early September. By Mahalaya, good mornings are gone and so are the empty lanes.",
+        ],
+        links: [
+          { href: "/services/product-photography", label: "Saree and jewellery photos for shops" },
+          { href: "/industries/salons-makeup-artists", label: "Shoots for make-up artists" },
+        ],
+      },
+      {
+        id: "price",
+        h2: "Portfolio shoot price in Kolkata: what changes it",
+        list: [
+          "The number of looks, because each change of clothes and hair takes time",
+          "One place or several",
+          "How many edited photos you need",
+          "Make-up artist and outfits, if you'd like us to arrange them",
+          "Personal use, or advertising by a brand",
+        ],
+        paras: ["Tell us your budget openly. With a small one, it's better to shoot two looks well than five in a hurry."],
+      },
+      {
+        id: "safe",
+        h2: "Feeling comfortable on a shoot",
+        list: [
+          "Bring a friend or a parent. Anyone under 18 must come with a parent",
+          "You choose the clothes, and you can say no to any pose",
+          "We agree the place and the look in writing before the day",
+          "Nothing goes online without your permission",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much does a portfolio shoot cost in Kolkata?", a: "It depends on the number of looks, places and edited photos, and on whether you need a make-up artist. Tell SO Digital what you need and we'll send a fixed quote within 24 hours." },
+      { q: "I've never modelled before. Can I still do a shoot?", a: "Yes, most people haven't. We show you how to stand and what to do with your hands, and the first twenty minutes are only for warming up." },
+      { q: "Where do you shoot in Kolkata?", a: "Old lanes, ghats, parks and quiet roads, usually early in the morning. Some places need permission or a ticket, so we check first." },
+      { q: "Do you shoot for fashion brands and boutiques?", a: "Yes. We shoot clothes and jewellery on models for shops and online stores, and can edit reels from the same day." },
+      { q: "How many photos will I get?", a: "We agree the number of edited photos in the quote. You choose which ones from a preview." },
+    ],
+    moreLinks: [
+      { href: "/photographer-in-kolkata", label: "All our photography" },
+      { href: "/services/personal-branding", label: "Personal branding" },
+      { href: "/reel-shoot-kolkata", label: "Reel shoots" },
+      { href: "/industries/influencers-creators", label: "For creators" },
+    ],
+    ctaTitle: "Plan your shoot",
+    ctaText: "Send us two or three photos you like and a date. We'll reply with a plan and a fixed price within 24 hours.",
   },
 ];

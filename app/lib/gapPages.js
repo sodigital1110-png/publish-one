@@ -750,7 +750,7 @@ export const gapPages = [
           "Also: upanayan, sadh, griha pravesh, anniversaries and reunions",
           "A highlights film, a longer video and vertical clips for WhatsApp status",
         ],
-        links: [{ href: "/rice-ceremony-photography-kolkata", label: "Rice ceremony photography" }],
+        links: [{ href: "/annaprashan-photography-kolkata", label: "Annaprashan photography" }],
       },
       {
         id: "charges",
@@ -809,6 +809,7 @@ export const gapPages = [
     moreLinks: [
       { href: "/reel-shoot-kolkata", label: "Reel shoots" },
       { href: "/services/wedding-videography", label: "Wedding videography" },
+      { href: "/photographer-in-kolkata", label: "Photographer in Kolkata" },
       { href: "/services/product-photography", label: "Product and food photography" },
       { href: "/videos", label: "Watch our videos" },
     ],

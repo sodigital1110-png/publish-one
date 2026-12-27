@@ -28,6 +28,7 @@ const nextConfig = {
       { source: "/blog/post-3", destination: "/works/biswas-retail-group", permanent: true },
       { source: "/blog/ecommerce-brand-3x-revenue-90-days", destination: "/works/biswas-retail-group", permanent: true },
       { source: "/works/casestudy1", destination: "/works", permanent: true },
+      { source: "/rice-ceremony-photography-kolkata", destination: "/annaprashan-photography-kolkata", permanent: true },
       { source: "/casestudies", destination: "/works", permanent: true },
     ];
   },

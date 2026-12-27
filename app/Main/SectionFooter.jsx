@@ -44,6 +44,7 @@ const popularLinks = [
   { href: "/industries/plant-nurseries", label: "Plant nurseries" },
   { href: "/industries/manufacturing-plants", label: "Factories" },
   { href: "/industries/influencers-creators", label: "Influencers" },
+  { href: "/photographer-in-kolkata", label: "Photography" },
   { href: "/digital-marketing-agency-salt-lake", label: "Salt Lake" },
   { href: "/digital-marketing-agency-new-town-rajarhat", label: "New Town" },
   { href: "/digital-marketing-agency-dum-dum", label: "Dum Dum" },
