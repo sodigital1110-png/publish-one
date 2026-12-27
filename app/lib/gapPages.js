@@ -822,6 +822,7 @@ export const gapPages = [
   // ───────────── Brochure and catalogue design ─────────────
   {
     slug: "brochure-design-kolkata",
+    updated: "2026-12-28",
     name: "Brochure design in Kolkata",
     eyebrow: "Brochure and catalogue design",
     metaTitle: "Brochure & Catalogue Design Company in Kolkata",
@@ -874,6 +875,20 @@ export const gapPages = [
           "Most catalogues today are opened on a phone, inside WhatsApp, by a dealer who wants a code and a price. So we design them for both: pages that print well, and a PDF small enough to send, with text big enough to read without zooming. Each product gets the same clean layout, with the code, size and price always in the same place, so a buyer can order without calling you to ask.",
           "If your range changes often, we set the catalogue up in sections, so you can update one part next season instead of paying for a whole new design.",
           "We design product and corporate catalogues for manufacturers and wholesalers across Kolkata and Howrah, including Shibpur, Bally and Liluah. Drafts come to you on WhatsApp and email, so you don't need to visit us.",
+        ],
+        table: {
+          columns: ["Catalogue", "Best for", "What matters most"],
+          rows: [
+            ["WhatsApp PDF", "Wholesalers and repeat buyers", "A small file, with a code on every item"],
+            ["Printed catalogue", "Showrooms, dealers and expos", "Photos in one style, and paper that survives handling"],
+            ["Industrial catalogue", "Engineering units and factories", "Sizes, material, load and drawings in tables"],
+            ["Jewellery or fashion catalogue", "Boutiques and jewellers", "Large photos, worn by a model"],
+          ],
+        },
+        links: [
+          { href: "/services/product-photography", label: "Product photos for your catalogue" },
+          { href: "/packaging-design-kolkata", label: "Packaging design" },
+          { href: "/digital-marketing-agency-howrah", label: "For Howrah manufacturers" },
         ],
       },
       {

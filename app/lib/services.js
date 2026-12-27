@@ -416,9 +416,9 @@ const baseContent = [
     slug: "seo-geo-aeo",
     priceName: "SEO",
     name: "SEO, GEO & AEO",
-    metaTitle: "SEO & AI SEO Company in Kolkata",
+    metaTitle: "SEO Company in Kolkata: Local & AI SEO, ₹1,999",
     metaDescription:
-      "SEO, GEO and AEO services in Kolkata from SO Digital: rank on Google, get cited by ChatGPT and Perplexity, and win featured snippets.",
+      "SEO company in Kolkata from ₹1,999 a month: local SEO, Google Maps and AI search. See a real client result, our own Google positions, and get a free audit.",
     h1: "SEO & AI SEO Company in Kolkata for Google and AI Search",
     summary: "Dominate search engines, AI-powered answer engines, and local/global discovery with our multi-layer SEO strategy.",
     intro:
