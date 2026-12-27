@@ -26,6 +26,7 @@ const SEO_TITLES = {
   "bengali-wedding-film": "Bengali Wedding Highlights Film",
   "sougato-edutorial-10-ka-dum-reel": "Sougata Sir's Edutorial 10 Ka Dum Mock Test Reel",
   "sougato-edutorial-board-exam-reel": "Sougata Sir's Edutorial Board Exam Reel",
+  "toxic-baabu-after-dark-reel": "Toxic Baabu After Dark: Cinematic Night Bike Reel",
   "shaadi-season-gifting-ad": "Shaadi Season Gifting Ad: Dry Fruits and Seeds",
 };
 
@@ -233,6 +234,19 @@ export const videos = [
     description:
       "A short promotional reel SO Digital made for its own brand, with presenters, motion graphics and a web development message.",
     duration: "PT39S",
+  }),
+  // Published without its soundtrack on purpose: the rights to the music and film dialogue aren't confirmed. Don't
+  // replace this file with a version that has sound until they are.
+  reel({
+    slug: "toxic-baabu-after-dark-reel",
+    services: ["video-editing", "social-media-marketing"],
+    client: "Toxic Baabu",
+    title: "After Dark: a cinematic night bike reel",
+    type: "Cinematic reel",
+    description:
+      "A 24-second cinematic bike reel SO Digital edited for Toxic Baabu: night road shots, split screens, a dark steel-blue grade, glowing helmet eyes and bold “After Dark” titles. Shown here without sound.",
+    duration: "PT24S",
+    uploadDate: "2026-12-28",
   }),
   // Video editing work of our own, not made for a client: listed under SO Digital, with no case study.
   reel({
