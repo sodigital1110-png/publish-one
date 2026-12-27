@@ -70,6 +70,13 @@ export default async function ServicePage({ params }) {
   const serviceClients = caseStudies.filter((c) => c.services.includes(service.slug)).slice(0, 5);
   const india = service.geo === "india";
   const hd = serviceHeadings(service);
+  const names = serviceClients.slice(0, 3).map((c) => c.client);
+  const inShort = [
+    `SO Digital is a digital marketing, design and development agency in ${site.address.streetLines[1].split(", ").pop()}, ${site.address.locality}, offering ${hd.topic} ${india ? "to businesses across India" : "in Kolkata, Howrah and nearby areas"}.`,
+    price ? `Prices start at ${inr(price.price)} ${price.unit.replace(/^starting, /, "")}, with a written quote within 24 hours.` : "Each project is quoted in writing within 24 hours.",
+    names.length > 0 && `Its clients for this service include ${names.length > 1 ? `${names.slice(0, -1).join(", ")} and ${names.at(-1)}` : names[0]}.`,
+    `The team works in Bengali, Hindi and English. Phone and WhatsApp: ${site.phoneDisplay}.`,
+  ].filter(Boolean).join(" ");
   const areaServed = india ? { "@type": "Country", name: "India" } : serviceArea;
   // Where this service appears on industry pages ("SEO for e-commerce websites", "Meta Ads for solar companies"...)
   const industryLinks = industries.flatMap((ind) =>
@@ -130,6 +137,12 @@ export default async function ServicePage({ params }) {
           )}
           <p className={styles.meta}>
             By the <Link href="/about">SO Digital team</Link>, {site.address.locality} · Updated <time dateTime={service.updated || CONTENT_UPDATED}>{longDate(service.updated || CONTENT_UPDATED)}</time>
+          </p>
+
+          {/* One self-contained summary per service: who, what, where, price and proof, so a person or an AI answer can quote it
+              without the rest of the page. Built only from data the site already publishes. */}
+          <p className={styles.text} id="in-short">
+            <strong>In short:</strong> {inShort}
           </p>
 
           {/* At a glance: what people comparing agencies (directory listings, "top 10" lists) look for first. */}
