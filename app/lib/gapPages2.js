@@ -21,7 +21,7 @@ export const gapPages2 = [
   // ───────────── Page handling charges ─────────────
   {
     slug: "social-media-handling-charges",
-    updated: "2026-12-26",
+    updated: "2026-12-28",
     name: "Social media page handling charges",
     eyebrow: "Low-cost page management",
     metaTitle: "Instagram & Facebook Page Handling Charges",
@@ -142,6 +142,7 @@ export const gapPages2 = [
       { q: "What are Instagram page handling charges in India?", a: `There's no standard rate, because some pages need four posts and others need a full team. With SO Digital, posts start at ${inr(post)} and reels at ${inr(reel)}, so 8 posts and 2 reels begin at ${plan(8, 2)}. Posting and replies are quoted separately.` },
       { q: "How much does Facebook page management cost per month?", a: `If you need only designs, 8 posts start at ${plan(8, 0)} a month. Posting, replying and ads are extra and optional. Tell us what you need and we'll quote within 24 hours.` },
       { q: "Who has the cheapest social media page management in Kolkata?", a: "We can't see everyone's prices, so we publish ours: posts from ₹199 and reels from ₹299. Ask others for their price per post and per reel, then compare the quality too." },
+      { q: "What does a social media account handling service include?", a: `Usually a monthly plan, post designs, reel editing, captions, posting and a report, with replies and ads as extras. Ask for each one separately. With SO Digital, 8 posts and 2 reels start at ${plan(8, 2)} a month, and posting and replies are quoted on top.` },
       { q: "Is there a social media handler near me?", a: "Our office is in Krishnapur, Kolkata 700101, and most work happens on WhatsApp, so it doesn't matter which part of the city you're in. We handle pages for businesses anywhere in India." },
       { q: "Do you need my Instagram password?", a: "No. You can give us access through Meta Business Suite and remove it any time. Please don't share your password with anyone." },
       { q: "How many posts a month does my page need?", a: "For most local businesses, two or three posts a week, with a reel among them, is plenty. Being regular matters more than being constant." },

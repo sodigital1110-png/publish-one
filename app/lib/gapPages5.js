@@ -506,6 +506,22 @@ export const gapPages5 = [
         links: [{ href: "/poster-banner-design-price", label: "Full design price list and sizes" }],
       },
       {
+        id: "making",
+        h2: "Banner maker near you: design and printing are two jobs",
+        paras: [
+          "“Banner making” usually means both the design and the flex print. We're the design half. Many flex shops add a free design, and you get what you pay for: the same background as the shop next door. Get the design right once, then print it wherever is nearest and cheapest.",
+        ],
+        table: {
+          columns: ["", "Design (us)", "Printing (your flex shop)"],
+          rows: [
+            ["How it's charged", "Per design, from ₹199 for social and web banners", "Usually per square foot"],
+            ["To work out the size", "Tell us width × height in feet", "Width × height = square feet, so 6 × 3 ft is 18"],
+            ["Check before paying", "Spelling, phone number, readable from far", "Material, eyelets, frame and fitting, each with its own price"],
+            ["Next time", "Reuse the file with a new offer", "Print again from the same file"],
+          ],
+        },
+      },
+      {
         id: "shop",
         h2: "What makes a shop banner work",
         list: [
@@ -539,6 +555,7 @@ export const gapPages5 = [
     ],
     faqs: [
       { q: "What is the banner design price in Kolkata?", a: `At SO Digital, a social media, offer or web banner design starts at ${inr(post)}. Flex, standee and hoarding artwork is quoted by size. Printing is separate and paid to your printer.` },
+      { q: "What is the banner making price per square foot?", a: "That's the printing charge, and it depends on the material, the size and the shop, so ask two flex printers near you. Our part is the design, from ₹199 for a social media or web banner. Print artwork is quoted by size." },
       { q: "Is there a banner designer near me?", a: "Our office is in Krishnapur, Kolkata, but you don't need to visit. Send the details on WhatsApp from any part of the city and approve the design on your phone." },
       { q: "Do you design banners in Bengali?", a: "Yes, in Bengali, Hindi and English, or two languages together. Please send the exact spelling of names." },
       { q: "Do you also print flex banners?", a: "No, we design them. You get a print-ready file in the right size, which any flex printer can use." },
@@ -680,6 +697,24 @@ export const gapPages5 = [
         paras: ["We quote after seeing the product, in writing, within 24 hours. Printing, plates or cylinders are paid to your printer, so ask them for that price too before you choose five colours."],
       },
       {
+        id: "labels",
+        h2: "Product label, sticker and listing image design",
+        paras: ["Not every product needs a new box. A good label on a plain jar, or better pictures on Amazon, can be the cheaper first step."],
+        table: {
+          columns: ["Design", "Good for", "Send us"],
+          rows: [
+            ["Label or sticker", "Pickles, honey, oils, candles, cosmetics", "The jar's height and the distance around it"],
+            ["Pouch front and back", "Masala, tea, snacks, dry fruits", "The pouch maker's size sheet"],
+            ["Marketplace listing images", "Amazon, Flipkart and Meesho sellers", "Product photos and five selling points"],
+            ["Product poster or shelf card", "Dealers, counters and expos", "One photo and one message"],
+          ],
+        },
+        links: [
+          { href: "/services/product-photography", label: "Product photography" },
+          { href: "/banner-design-kolkata", label: "Product banners from ₹199" },
+        ],
+      },
+      {
         id: "shelf",
         h2: "What a pack must do in three seconds",
         list: [
@@ -718,6 +753,7 @@ export const gapPages5 = [
     ],
     faqs: [
       { q: "How much does packaging design cost in Kolkata?", a: "It depends on the pack's shape, the number of products, and whether you need a logo, illustration or 3D pictures. Send SO Digital your product and size, and we'll send a written quote within 24 hours." },
+      { q: "What is the product label design price in India?", a: "It depends on the label's size, the number of flavours or sizes, and whether you need a logo or illustration too. Send SO Digital a photo of the product for a written quote within 24 hours. Printing is separate." },
       { q: "Do you print the packets too?", a: "No. We design and give print-ready files. Your pouch, box or label maker prints them, and we can answer their questions about the file." },
       { q: "Can you design packaging for food, masala or tea?", a: "Yes. We'll need your ingredients, weight and licence details for the back of the pack." },
       { q: "Can you design only a label for a jar or bottle?", a: "Yes. Send the jar's height and the distance around it, or its photo with a ruler beside it." },

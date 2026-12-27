@@ -5,7 +5,30 @@
 
 export const keywordAdditions4 = {
   "social-media-marketing": {
+    updated: "2026-12-28",
     sections: [
+      {
+        id: "management-company",
+        h2: "Social media management company in Kolkata: profile and account handling",
+        paras: [
+          "Social media management means someone looks after your profile every week, so it never goes quiet. We handle Instagram, Facebook, LinkedIn, YouTube and your WhatsApp catalogue for businesses in Kolkata. For Sougata Sir's Edutorial, student enquiries tripled and organic reach grew three times within 60 days, through ads, SEO, content and social media together.",
+        ],
+        table: {
+          columns: ["Part of the job", "What we do", "What you do"],
+          rows: [
+            ["Profile set-up", "Name, bio, highlights, contact buttons, cover", "Approve it once"],
+            ["Monthly plan", "Topics, offers and festival dates", "Tell us what's new in your business"],
+            ["Posts and reels", "Design from ₹199, reel edits from ₹299", "Send photos and phone clips, or book a shoot"],
+            ["Posting", "On schedule, with captions", "Nothing"],
+            ["Comments and messages", "Replies, if you want us to", "Answer price or stock questions"],
+            ["Report", "Reach, messages and what to change", "Ten minutes on a call"],
+          ],
+        },
+        links: [
+          { href: "/social-media-handling-charges", label: "Page handling charges and monthly costs" },
+          { href: "/works/sougato-edutorial", label: "Sougata Sir's Edutorial" },
+        ],
+      },
       {
         id: "youtube-channel-management",
         h2: "YouTube channel management",
@@ -32,6 +55,10 @@ export const keywordAdditions4 = {
       },
     ],
     faqs: [
+      {
+        q: "Which is the best social media management company in Kolkata?",
+        a: "Pick the one whose client pages you'd follow yourself. Ask to see three live pages they manage now, who writes the replies, and what a normal month includes. SO Digital manages Sougata Sir's Edutorial's pages, and you can see the work and results in the case study.",
+      },
       {
         q: "What are social media handling charges per month in India?",
         a: "They vary a lot, because “handling” can mean four posts or a full team. Ask what's included: number of posts and reels, who shoots and edits, replies to messages, and ad management. We quote on those within 24 hours. As a guide, our designs start at ₹199 and reel edits at ₹299 each.",
