@@ -40,6 +40,20 @@ const featuredWorks = [
     alt: "Tumyto logo: the tiffin service and food delivery app developed by SO Digital",
   },
   {
+    slug: "stay-safe",
+    client: "Stay Safe",
+    tags: ["Product Branding", "Packaging Design"],
+    image: "/images/work/stay-safe-hero.webp",
+    alt: "Stay Safe sanitary pad packaging and logo designed by SO Digital",
+  },
+  {
+    slug: "luxekart",
+    client: "Luxekart",
+    tags: ["Shopify Store", "E-commerce"],
+    image: "/images/work/luxekart-store.webp",
+    alt: "Luxekart home and kitchen online store, built on Shopify by SO Digital",
+  },
+  {
     slug: "sougato-edutorial",
     client: "Sougata Sir's Edutorial",
     tags: ["Website Development", "Video Editing", "Meta & Google Ads"],

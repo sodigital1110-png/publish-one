@@ -66,7 +66,20 @@ export const keywordAdditions4 = {
   },
 
   "ecommerce-website-development": {
+    updated: "2026-12-28",
     sections: [
+      {
+        id: "luxekart",
+        h2: "A Shopify store we built: Luxekart",
+        paras: [
+          "Luxekart sells home and kitchen products such as oil dispensers, dusters and cleaning brushes. Its Shopify store has quantity choices on the product page, cash on delivery and Shopify's secure checkout. You can open it and go through the whole buying process yourself.",
+        ],
+        links: [
+          { href: "/works/luxekart", label: "Luxekart case study" },
+          { href: "/shopify-developer-kolkata", label: "Shopify store cost" },
+          { href: "https://luxekartt.shop/", label: "Visit the Luxekart store ↗" },
+        ],
+      },
       {
         id: "jewellery-website",
         h2: "Jewellery website design in Kolkata",
@@ -205,7 +218,7 @@ export const keywordAdditions4 = {
   },
 
   "web-development": {
-    updated: "2026-12-27",
+    updated: "2026-12-28",
     sections: [
       {
         id: "development-projects",
@@ -218,13 +231,15 @@ export const keywordAdditions4 = {
           rows: [
             ["Waggish Travels", "Travel portal, CRM module and brand identity", "TBO API, Razorpay payments and booking search"],
             ["Tumyto", "Tiffin and home-food delivery app for Android and iPhone", "One service, live on both app stores"],
-            ["Sougata Sir's Edutorial", "Coaching website with subject, board and area pages", "Being found by parents near each centre"],
+            ["Luxekart", "Shopify store for home and kitchen products", "Making low-priced products quick to trust and buy"],
+            ["Sougata Sir's Edutorial", "Coaching website, plus exam and teaching software", "Online exams with handwritten answers"],
             ["K.C. Ghosh & Associates", "Branding and website for a consultancy", "Earning trust before the first call"],
           ],
         },
         links: [
           { href: "/works/waggish-travels", label: "Waggish Travels portal" },
           { href: "/works/tumyto", label: "Tumyto app" },
+          { href: "/works/luxekart", label: "Luxekart store" },
           { href: "/works/sougato-edutorial", label: "Sougata Sir's Edutorial" },
           { href: "/works/kc-ghosh-associates", label: "K.C. Ghosh & Associates" },
           { href: "/coaching-institute-website", label: "Websites for coaching institutes" },
@@ -301,18 +316,45 @@ export const keywordAdditions4 = {
   },
 
   "custom-software-development": {
-    updated: "2026-12-27",
+    updated: "2026-12-28",
     sections: [
+      {
+        id: "coaching-software",
+        h2: "Coaching and exam software: what we built for Sougata Sir",
+        paras: [
+          "Ready-made exam software usually means multiple choice. Sougata Sir teaches English and the arts, where students must write. So we built his portal around handwriting: students read the paper on screen, write on real answer sheets, and upload photos or a scan before time runs out.",
+        ],
+        image: {
+          src: "/images/work/edutorial-exam-portal.webp",
+          width: 1224,
+          height: 688,
+          alt: "Student sign-in page of the examination and learning portal SO Digital built for Sougata Sir's Edutorial",
+          caption: "The student entrance to Sougata Sir's portal. What's inside is private to his students.",
+        },
+        list: [
+          "Online exams with timing and handwritten answer uploads",
+          "Automated copy checking",
+          "Student insights and diagnosis, to see where each student is weak",
+          "Branded notes and print-ready question papers",
+          "A class organiser for students and schedules",
+          "Separate private logins for students and the teacher",
+        ],
+        links: [
+          { href: "/works/sougato-edutorial", label: "Sougata Sir's Edutorial case study" },
+          { href: "/coaching-institute-website", label: "Websites for coaching institutes" },
+        ],
+      },
       {
         id: "software-proof",
         h2: "Custom development we've done",
         paras: [
-          "For Waggish Travels we built a travel portal with TBO API integration, Razorpay payments, a CRM module and custom features. For Tumyto we developed a tiffin delivery app that's live on Google Play and the App Store. If your project joins several systems together, that's the kind of work these two needed.",
+          "For Waggish Travels we built a travel portal with TBO API integration, Razorpay payments, a CRM module and custom features. For Tumyto we developed a tiffin delivery app that's live on Google Play and the App Store. For Sougata Sir's Edutorial we built the exam and teaching portal above.",
         ],
         links: [
           { href: "/works/waggish-travels", label: "Waggish Travels portal" },
           { href: "/works/tumyto", label: "Tumyto app" },
           { href: "/services/travel-portal-development", label: "Travel portal development" },
+          { href: "/software-banane-ka-kharcha", label: "Software banane ka kharcha (Hindi)" },
         ],
       },
     ],
@@ -336,6 +378,50 @@ export const keywordAdditions4 = {
         links: [
           { href: "/works/waggish-travels", label: "Waggish Travels case study" },
           { href: "/services/travel-portal-development", label: "Travel portal development" },
+        ],
+      },
+    ],
+  },
+
+  "logo-brand-identity": {
+    updated: "2026-12-28",
+    sections: [
+      {
+        id: "product-branding",
+        h2: "Product branding: from the name to the pack on the shelf",
+        paras: [
+          "A service business can live with a logo and a website. A product can't: its packet is the salesperson. For Stay Safe, a sanitary pad brand, we designed the logo, an illustration, colours, four patterns, the outer pack and the inner wrapper as one family, so any piece is recognisable without the others.",
+        ],
+        table: {
+          columns: ["Stage", "What we design", "Why it matters"],
+          rows: [
+            ["1. The mark", "Logo in colour, one colour, and on dark", "It has to work on a tiny wrapper and a banner"],
+            ["2. The look", "Colours, fonts, illustration, pattern", "Customers remember colour before the name"],
+            ["3. The pack", "Front, back, sides and inner wrapper", "This is what people pick up"],
+            ["4. The launch", "Product photos, banners, social posts", "The ad and the shelf should match"],
+          ],
+        },
+        links: [
+          { href: "/works/stay-safe", label: "Stay Safe branding case study" },
+          { href: "/packaging-design-kolkata", label: "Packaging design in Kolkata" },
+          { href: "/logo-design-price-kolkata", label: "Logo design price" },
+        ],
+      },
+    ],
+  },
+
+  "graphic-design": {
+    updated: "2026-12-28",
+    sections: [
+      {
+        id: "packaging-proof",
+        h2: "Packaging we've designed: Stay Safe",
+        paras: [
+          "For Stay Safe sanitary pads we designed the whole pack: front, back, base and a pink inner wrapper, plus print files with bleed and cutting lines. The name also sits on the base, so the packs still sell when they're stacked.",
+        ],
+        links: [
+          { href: "/works/stay-safe", label: "See the Stay Safe packaging" },
+          { href: "/packaging-design-kolkata", label: "Packaging design: process and price" },
         ],
       },
     ],

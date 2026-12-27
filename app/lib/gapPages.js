@@ -307,6 +307,8 @@ export const gapPages = [
     moreLinks: [
       { href: "/website-under-5000", label: "Website under ₹5,000 (English)" },
       { href: "/app-banane-ka-kharcha", label: "App banane ka kharcha" },
+      { href: "/software-banane-ka-kharcha", label: "Software banane ka kharcha" },
+      { href: "/ecommerce-website-banane-ka-kharcha", label: "Ecommerce website ka kharcha" },
       { href: "/bn/website-toiri-khoroch", label: "ওয়েবসাইট তৈরির খরচ (বাংলা)" },
       { href: "/services/web-development", label: "Website design in Kolkata" },
       { href: "/works", label: "Hamara kaam" },

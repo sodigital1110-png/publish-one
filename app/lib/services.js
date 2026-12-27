@@ -324,7 +324,7 @@ const baseContent = [
     ],
     relatedPosts: ["logo-is-not-your-brand"],
     relatedServices: ["graphic-design", "ui-ux-design", "web-development"],
-    relatedCaseStudies: ["waggish-travels", "kc-ghosh-associates"],
+    relatedCaseStudies: ["stay-safe", "waggish-travels", "kc-ghosh-associates"],
   },
   {
     slug: "graphic-design",

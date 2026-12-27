@@ -462,7 +462,7 @@ export const gapPages4 = [
   // ───────────── Coaching institute website ─────────────
   {
     slug: "coaching-institute-website",
-    updated: "2026-12-27",
+    updated: "2026-12-28",
     name: "Coaching institute website",
     eyebrow: "Websites for coaching centres",
     metaTitle: "Coaching Institute Website Design from ₹4,999",
@@ -497,6 +497,21 @@ export const gapPages4 = [
         ],
         cases: ["sougato-edutorial"],
         links: [{ href: "https://sougataedutorial.com/", label: "Visit sougataedutorial.com ↗" }],
+      },
+      {
+        id: "software",
+        h2: "Exam and teaching software for coaching centres",
+        paras: [
+          "Once the website brings students in, the next problem is copies, notes and tests. For Sougata Sir we built a portal where students take exams on screen, write by hand and upload their answers. It automates copy checking, shows student insights and diagnosis, and helps him make branded notes and question papers.",
+        ],
+        image: {
+          src: "/images/work/edutorial-exam-portal.webp",
+          width: 1224,
+          height: 688,
+          alt: "Student sign-in page of the examination and learning portal SO Digital built for Sougata Sir's Edutorial",
+          caption: "The student entrance to Sougata Sir's portal. What's inside is private to his students.",
+        },
+        links: [{ href: "/services/custom-software-development", label: "Custom software development" }],
       },
       {
         id: "cost",
@@ -782,6 +797,7 @@ export const gapPages4 = [
         paras: [
           "Many places have a ticket, a shoot fee or a rule about professional cameras, and these change. We check before we fix the date, so you aren't stopped at the gate in full make-up.",
         ],
+        links: [{ href: "/pre-wedding-shoot-location-charges-kolkata", label: "Eco Park, Princep Ghat and rajbari charges" }],
       },
       {
         id: "photos",
@@ -1075,6 +1091,7 @@ export const gapPages4 = [
           { heading: "Haldi and gaye holud", text: "Turmeric, petals and a lot of laughing, caught before everyone washes it off.", href: "/haldi-photography-kolkata", label: "Haldi photography" },
           { heading: "Pre-wedding and couples", text: "By the river, in a garden or at a rajbari, with a plan for the light.", href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoots" },
           { heading: "Annaprashan (onnoprason)", text: "The first spoon, the topor and the grandparents, planned around nap time.", href: "/annaprashan-photography-kolkata", label: "Annaprashan photography" },
+          { heading: "Birthdays", text: "First birthdays, children's parties and grown-up ones, at home or in a hall.", href: "/birthday-photographer-kolkata", label: "Birthday photographer" },
           { heading: "Models and portfolios", text: "Portfolio, saree and fashion shoots, and single portraits outdoors.", href: "/portfolio-photoshoot-kolkata", label: "Portfolio photoshoots" },
           { heading: "Products", text: "Jewellery, food, clothes and packshots for shops, websites and marketplaces.", href: "/services/product-photography", label: "Product photography" },
         ],

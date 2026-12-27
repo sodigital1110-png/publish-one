@@ -566,7 +566,7 @@ export const growthContent = [
     ],
     relatedPosts: [],
     relatedServices: ["web-development", "app-development", "ui-ux-design", "website-development-india"],
-    relatedCaseStudies: [],
+    relatedCaseStudies: ["sougato-edutorial", "waggish-travels", "tumyto"],
   },
   {
     slug: "ecommerce-website-development",
@@ -634,7 +634,7 @@ export const growthContent = [
     ],
     relatedPosts: ["website-mistakes-killing-conversion-rate"],
     relatedServices: ["web-development", "product-photography", "meta-ads", "graphic-design"],
-    relatedCaseStudies: ["blue-gen"],
+    relatedCaseStudies: ["luxekart", "blue-gen"],
   },
   {
     slug: "lead-generation",

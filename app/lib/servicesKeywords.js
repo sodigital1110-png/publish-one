@@ -448,6 +448,8 @@ export const keywordAdditions = {
         ],
         links: [
           { href: "/brochure-design-kolkata", label: "Brochure and catalogue design in Kolkata" },
+          { href: "/banner-design-kolkata", label: "Banner design in Kolkata: see our banners" },
+          { href: "/coaching-admission-banner-design", label: "Coaching and admission banners" },
           { href: "/poster-banner-design-price", label: "Poster and banner design price list" },
         ],
       },

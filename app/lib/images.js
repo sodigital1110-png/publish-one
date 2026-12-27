@@ -15,6 +15,8 @@ const FULL_WIDTH = {
   "/images/work/haldi-photography-hero.webp": 1600,
   "/images/work/kashmiri-assamese-jewellery-hero.webp": 1600,
   "/images/work/tumyto-hero.webp": 1600,
+  "/images/work/stay-safe-hero.webp": 1600,
+  "/images/work/luxekart-store.webp": 1224,
   "/images/work/social-media-collage.webp": 1600,
   "/images/work/meta-ads-collage.webp": 1600,
   "/images/work/graphic-design-collage.webp": 1600,
@@ -65,6 +67,8 @@ const SIZES = {
   "/images/work/haldi-photography-hero.webp": [1600, 900],
   "/images/work/kashmiri-assamese-jewellery-hero.webp": [1600, 900],
   "/images/work/tumyto-hero.webp": [1600, 900],
+  "/images/work/stay-safe-hero.webp": [1600, 900],
+  "/images/work/luxekart-store.webp": [1224, 688],
   "/images/work/social-media-collage.webp": [1600, 900],
   "/images/work/app-prototype-screens.webp": [1600, 900],
 };

@@ -327,6 +327,7 @@ export const gapPages3 = [
           ],
         },
         links: [
+          { href: "/banner-design-kolkata", label: "See our banner designs" },
           { href: "/brochure-design-kolkata", label: "Brochure and catalogue design" },
           { href: "/services/logo-brand-identity", label: "Logo design" },
         ],

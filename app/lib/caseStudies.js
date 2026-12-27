@@ -54,14 +54,16 @@ export const caseStudies = [
     title: "Sougata Sir's Edutorial: 4.8x ROAS and Three Times the Student Enquiries",
     cardTitle: "4.8x ROAS and 3x student enquiries",
     metaTitle: "Sougata Sir's Edutorial: 4.8x ROAS on Meta Ads",
-    updated: "2026-12-27",
+    // The exam and teaching software is from the owner (28 Dec 2026) and its public sign-in pages. Student data is private:
+    // never publish names, marks or screens from inside it.
+    updated: "2026-12-28",
     metaDescription:
       "How SO Digital's website, Meta Ads, SEO and video helped Sougata Sir's Edutorial reach 4.8x ROAS, triple enquiries and grow organic reach 3x.",
-    summary: "Website development, Meta Ads, SEO, video and graphic design for an education brand: a consistent 4.8x ROAS and student enquiries tripled.",
+    summary: "A website, custom exam and teaching software, Meta Ads, SEO, video and graphic design for an education brand: a consistent 4.8x ROAS and student enquiries tripled.",
     image: "/images/sougata-testimonial.webp",
     imageAlt: "Sougata Sir's Edutorial social media profile designed and managed by SO Digital",
-    services: ["meta-ads", "seo-geo-aeo", "web-development", "video-editing", "graphic-design", "social-media-marketing", "google-ads"],
-    scope: ["Website development", "Meta & Google Ads", "SEO", "Social media strategy", "Video editing", "Graphic design"],
+    services: ["meta-ads", "seo-geo-aeo", "web-development", "custom-software-development", "video-editing", "graphic-design", "social-media-marketing", "google-ads"],
+    scope: ["Website development", "Custom exam and teaching software", "Meta & Google Ads", "SEO", "Social media strategy", "Video editing", "Graphic design"],
     brief:
       "Sougata Sir's Edutorial, an education brand led by teacher and founder Sougata Pal, wanted to attract more students online and turn its social media presence into a steady source of enquiries.",
     approach: [
@@ -69,6 +71,8 @@ export const caseStudies = [
       "Revamped the brand's SEO and social media strategy.",
       "Produced video content and graphic design for social channels, end to end.",
       "Worked on the brand's new website, which we manage: separate pages for each subject, board and area, a results gallery, and WhatsApp and call buttons.",
+      "Built custom software for his classes: students read the exam on screen, write by hand and upload photos of their answers, and the software automates copy checking and shows student insights and diagnosis.",
+      "Gave the teacher a private workspace to make branded notes and question papers and organise students and schedules.",
       "Handled SEO for that website, launched in mid-November 2026: 548 Google impressions and 35 clicks at an average position of 5.1 in its first weeks (Google Search Console, 28 days to 27 November 2026).",
     ],
     results: [
@@ -261,6 +265,71 @@ export const caseStudies = [
       "Photographed a model wearing a full set (maang tikka, earrings, necklaces and bangles) so customers can see how the pieces look when worn.",
       "Shot outdoor portraits of a model in pink and purple silk in natural light, styling a crescent pendant necklace, a sunburst pendant on green beads, drop earrings and gold bangles.",
       "Used the shoot in a poster in Assamese, 'Asomiya Gohona: Amar Sanskriti, Amar Gourav' (Assamese jewellery: our culture, our pride), for Assamese-speaking customers.",
+    ],
+  },
+  // From the owner's packaging presentation (28 Dec 2026). It shows mockups and print artwork, with the client's company
+  // details and barcode still to come, so nothing here says the pack is printed or on sale.
+  {
+    slug: "stay-safe",
+    updated: "2026-12-28",
+    client: "Stay Safe",
+    industry: "Personal Care · Packaging",
+    title: "Stay Safe: Logo, Product Branding and Packaging Design for Sanitary Pads",
+    cardTitle: "Logo, branding and packaging for sanitary pads",
+    metaTitle: "Stay Safe: Product Branding & Packaging",
+    metaDescription:
+      "How SO Digital designed Stay Safe's sanitary pad packaging: logo in nine versions, illustration, patterns, front, back, inner wrapper and print artwork.",
+    summary: "A complete product brand for a sanitary pad: the logo, an original illustration, colours, patterns, the outer pack, the inner wrapper and print-ready artwork.",
+    image: "/images/work/stay-safe-hero.webp",
+    imageAlt: "Stay Safe sanitary pad pack and pink inner wrapper designed by SO Digital, on a pink background",
+    services: ["logo-brand-identity", "graphic-design"],
+    scope: ["Logo design", "Product branding", "Packaging design", "Illustration", "Patterns", "Print artwork"],
+    results: [
+      { value: "9", label: "Logo versions, for every background and size" },
+      { value: "4", label: "Repeating patterns for packs, cartons and leaflets" },
+      { value: "308 × 332 mm", label: "Whole wrapper laid out flat as print artwork" },
+    ],
+    brief:
+      "Sanitary pads are often bought quickly, from a crowded shelf, by someone who doesn't want to stand and read. The pack had to be found fast, feel calm and clean, and say the size and count without any searching.",
+    approach: [
+      "Drew an original illustration of a relaxed woman whose hair and ribbon form a heart around the name.",
+      "Set the name in large navy letters on white, so it reads from a distance.",
+      "Showed the product plainly, with its wings and blue core, instead of hiding it.",
+      "Kept the size and pad count together in one badge, always in the same corner.",
+      "Put the name on the base too, so stacked packs still sell.",
+      "Made the inner wrapper pink, so a single pad is easy to spot in a bag.",
+      "Added three simple steps on the back, with clear places for product details and the barcode.",
+      "Prepared CMYK print files with bleed and cutting lines, editable artwork, patterns, colours and fonts.",
+    ],
+  },
+  // Client confirmed by the owner, 28 Dec 2026. Everything below was checked on the live store that day; its footer says
+  // "Website by SO Digital". No sales figures or quotes: add them only when the client or owner sends real ones.
+  {
+    slug: "luxekart",
+    updated: "2026-12-28",
+    client: "Luxekart",
+    website: "https://luxekartt.shop/",
+    websiteTerm: "Online store",
+    industry: "E-commerce · Home & Kitchen",
+    title: "Luxekart: Shopify Store for Home and Kitchen Essentials",
+    cardTitle: "Shopify store for home and kitchen products",
+    metaTitle: "Luxekart: Shopify Store for Home & Kitchen",
+    metaDescription:
+      "Luxekart's Shopify store by SO Digital: a calm homepage, clear product pages with quantity choices, cash on delivery and Shopify's secure checkout.",
+    summary: "A Shopify store for a home and kitchen brand, with a calm homepage, clear product pages, cash on delivery and Shopify's secure checkout.",
+    image: "/images/work/luxekart-store.webp",
+    imageAlt: "Luxekart online store homepage by SO Digital: home and kitchen essentials on a warm cream background",
+    services: ["ecommerce-website-development", "web-development", "ui-ux-design"],
+    scope: ["Shopify store", "Homepage design", "Product pages", "Cart and checkout"],
+    results: [{ value: "Live", label: "Home and kitchen store on Shopify" }],
+    brief:
+      "Luxekart sells low-priced, practical products such as oil dispensers, dusters and cleaning brushes. Shoppers decide on products like these in seconds, usually on a phone, so the store had to look trustworthy and make buying quick.",
+    approach: [
+      "Built the store on Shopify, so orders, stock and payments are managed from one dashboard.",
+      "Designed a calm cream and green look that sets it apart from crowded discount stores.",
+      "Put the bestsellers on the homepage, with an Add to cart button on each.",
+      "Put price, quantity, Add to cart and Buy now together at the top of each product page.",
+      "Answered the usual worries beside the buy button: returns, cash on delivery, dispatch and secure checkout.",
     ],
   },
   {
