@@ -6,7 +6,7 @@ import { absoluteUrl } from "../lib/site";
 import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID } from "../lib/seo";
 import styles from "../components/content.module.css";
 import { ReelGallery } from "../components/ReelGallery";
-import { videos } from "../lib/videos";
+import { publicVideos } from "../lib/videos";
 import { creatives } from "../lib/portfolio";
 import { CreativeGallery } from "../components/CreativeGallery";
 
@@ -54,7 +54,7 @@ const Works = () => {
             Tap the speaker on any video to hear it, or tap its title to open it on its own page.{" "}
             <Link href="/videos" className={styles.inlineLink}>See all our videos</Link>.
           </p>
-          <ReelGallery videos={videos} label="Reels and videos by SO Digital" />
+          <ReelGallery videos={publicVideos} label="Reels and videos by SO Digital" />
         </section>
         <section className={styles.container} style={{ paddingTop: 0 }} aria-labelledby="designs-title">
           <p className={styles.eyebrow}>Banners &amp; creatives</p>

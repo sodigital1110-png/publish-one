@@ -644,7 +644,7 @@ export const gapPages = [
           { heading: "Shop, showroom and boutique reels", text: "New arrivals, festive collections and shop tours. One visit can give you several reels to post through the month.", href: "/industries/retail-stores", label: "Marketing for shops" },
           { heading: "Café and restaurant reels", text: "The sizzle, the plating and the first bite, shot at your tables with the place looking its best.", href: "/industries/fmcg-food-brands", label: "Marketing for food brands" },
           { heading: "Factory and process reels", text: "How it's made, shot safely around your production, like our on-location shoot at SC Solar's factory.", href: "/works/sc-solar", label: "See the SC Solar shoot" },
-          { heading: "Event and expo reels", text: "Stall films and crowd reels that are out while people still remember the event, like our work for Fortune at IndusFood and BIB Expo.", href: "/works/fortune-awl", label: "See the Fortune films" },
+          { heading: "Event and expo reels", text: "Stall films and crowd reels that are out while people still remember the event, like our work for Fortune at IndusFood and BIB Expo.", href: "/videos/fortune-indusfood-2026-stall-film", label: "Watch the Fortune stall film" },
           { heading: "Founder and expert reels", text: "Sit down for an hour, answer ten questions, and leave with a batch of talking-head reels. We help with the script.", href: "/services/social-media-marketing", label: "Social media marketing" },
           { heading: "Pre-wedding and wedding reels", text: "Short vertical films from your pre-wedding shoot or the big day, to share with family.", href: "/services/wedding-videography", label: "Wedding videography" },
         ],
@@ -734,7 +734,7 @@ export const gapPages = [
         angles: [
           { heading: "Business and promotional videos", text: "Company profiles, ads, product videos, testimonials and shop or office tours.", href: "/services/videography-reels-shoots", label: "Corporate video and reels" },
           { heading: "Instagram reels", text: "Car deliveries, cafés, shops, gyms and founders, shot vertically and edited to post.", href: "/reel-shoot-kolkata", label: "Reel shoots" },
-          { heading: "Events, expos and annual functions", text: "Stage programmes, school functions, product launches and exhibition stalls.", href: "/works/fortune-awl", label: "Our expo films for Fortune" },
+          { heading: "Events, expos and annual functions", text: "Stage programmes, school functions, product launches and exhibition stalls.", href: "/videos/fortune-indusfood-2026-stall-film", label: "Watch our expo film for Fortune" },
           { heading: "Weddings and pre-weddings", text: "Bengali weddings, receptions and pre-wedding films, from ₹9,999 a day.", href: "/services/wedding-videography", label: "Wedding videography" },
           { heading: "Property, interiors and hotels", text: "Walkthroughs of flats, homes, showrooms, hotels and homestays.", href: "/industries/real-estate", label: "Real estate videos" },
           { heading: "Drone videos", text: "Aerial shots of venues, factories and projects, where flying is permitted.", href: "/services/drone-shoots", label: "Drone shoots" },

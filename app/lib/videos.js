@@ -2,7 +2,9 @@
 // own watch page at /videos/<slug> (app/videos/[slug]/page.jsx): Google only indexes a video on a page whose main
 // content is that video, so the galleries link there and the VideoObject markup lives there.
 // Files: /public/videos/work/<slug>.mp4 (540x960 H.264, compressed for the web) and /public/images/work/<slug>.webp
-// (poster). The homepage strip shows the reels listed in `homepageReels` (bottom of this file). Add new work the same way.
+// (poster). `videoPagesOnly: true` keeps a video off the general pages (homepage, /works, /videos, case studies and other
+// videos' "More videos"); it still plays on the video service and shoot pages and on its own watch page.
+// The homepage strip shows the reels listed in `homepageReels` (bottom of this file). Add new work the same way.
 const UPLOADED = "2026-11-15"; // date these were published on so-digital.in
 
 // Short, unique names for each video's watch page (its <title> and H1).
@@ -95,6 +97,7 @@ export const videos = [
     services: ["videography-reels-shoots", "video-editing"],
     client: "Fortune (AWL)",
     caseStudy: "fortune-awl",
+    videoPagesOnly: true,
     title: "IndusFood 2026 stall film",
     type: "Expo film",
     description:
@@ -106,6 +109,7 @@ export const videos = [
     services: ["videography-reels-shoots", "video-editing"],
     client: "Fortune (AWL)",
     caseStudy: "fortune-awl",
+    videoPagesOnly: true,
     title: "BIB Expo stall reel",
     type: "Expo reel",
     description: "An expo reel from Fortune's stall at BIB Expo, produced by SO Digital for social media.",
@@ -116,6 +120,7 @@ export const videos = [
     services: ["videography-reels-shoots", "video-editing"],
     client: "Fortune Rice Bran Health",
     caseStudy: "fortune-awl",
+    videoPagesOnly: true,
     title: "Brand activation and sampling reel",
     type: "Activation reel",
     description: "A brand activation reel for Fortune Rice Bran Health featuring product sampling, produced by SO Digital.",
@@ -289,6 +294,9 @@ export const videos = [
   }),
 ];
 
+// What the general pages may show: everything not marked `videoPagesOnly`.
+export const publicVideos = videos.filter((v) => !v.videoPagesOnly);
+
 export const getVideo = (slug) => videos.find((v) => v.slug === slug);
 
 // "PT1M26S" -> 86 seconds, and a reader-friendly "1 min 26 s".
@@ -313,7 +321,7 @@ export const videoMetaDescription = (v) => {
 // Other videos for a watch page: same client first, then the same services, then the rest.
 export const relatedVideos = (v, n = 6) => {
   const score = (o) => (o.caseStudy && o.caseStudy === v.caseStudy ? 2 : 0) + (o.services || []).filter((s) => (v.services || []).includes(s)).length * 0.1;
-  return videos.filter((o) => o.slug !== v.slug).sort((a, b) => score(b) - score(a)).slice(0, n);
+  return (v.videoPagesOnly ? videos : publicVideos).filter((o) => o.slug !== v.slug).sort((a, b) => score(b) - score(a)).slice(0, n);
 };
 
 export const videosFor = (slugs) => slugs.map((s) => videos.find((v) => v.slug === s)).filter(Boolean);
@@ -324,7 +332,7 @@ export const homepageReels = videosFor([
   "sc-solar-manufacturing-film",
   "sougato-edutorial-bijoya-2026",
   "blue-gen-ad-reel",
-  "fortune-indusfood-2026-stall-film",
+  "shaadi-season-gifting-ad",
   "carbonex-founder-reel",
 ]);
 const extraRules = {
@@ -336,4 +344,4 @@ const extraRules = {
   "lead-generation": (v) => v.services?.includes("meta-ads") && ["sc-solar", "sougato-edutorial", "blue-gen"].includes(v.caseStudy),
 };
 export const videosForService = (slug) => videos.filter((v) => v.services?.includes(slug) || extraRules[slug]?.(v));
-export const videosForCaseStudy = (slug) => videos.filter((v) => v.caseStudy === slug);
+export const videosForCaseStudy = (slug) => publicVideos.filter((v) => v.caseStudy === slug);

@@ -319,7 +319,7 @@ export const moreIndustries2 = [
         ],
         links: [
           { href: "/brochure-design-kolkata", label: "Brochure and catalogue design" },
-          { href: "/works/fortune-awl", label: "Our expo films for Fortune" },
+          { href: "/works/fortune-awl", label: "Our expo work for Fortune" },
         ],
       },
     ],

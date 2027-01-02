@@ -1003,7 +1003,7 @@ const baseContent = [
         paras: [
           "We shot Fortune (AWL Agri Business) at IndusFood 2026 and BIB Expo: stall films, brand activation reels and visitor moments, edited fast enough to post while the event is still running.",
         ],
-        links: [{ href: "/works/fortune-awl", label: "Fortune expo videos case study" }],
+        links: [{ href: "/videos/fortune-indusfood-2026-stall-film", label: "Watch the Fortune stall film" }],
       },
       {
         id: "product-video",

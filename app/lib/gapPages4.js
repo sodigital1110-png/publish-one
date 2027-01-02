@@ -695,7 +695,7 @@ export const gapPages4 = [
         h2: "Corporate events, launches and activations",
         angles: [
           { heading: "Product launches", text: "The reveal happens once. We agree the camera positions with the event team beforehand.", href: "/services/videography-reels-shoots", label: "Corporate video production" },
-          { heading: "Brand activations and sampling", text: "Real reactions from real people, cut into short reels for social media.", href: "/works/fortune-awl", label: "Fortune activation reel" },
+          { heading: "Brand activations and sampling", text: "Real reactions from real people, cut into short reels for social media.", href: "/videos/fortune-brand-activation-reel", label: "Fortune activation reel" },
           { heading: "Annual days and staff events", text: "Awards, speeches and the dance nobody expected, in a film people will share.", href: "/videographer-kolkata", label: "Event videographer" },
         ],
       },

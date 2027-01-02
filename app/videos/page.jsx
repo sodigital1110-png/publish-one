@@ -4,21 +4,21 @@ import { SectionFooter } from "../Main/SectionFooter";
 import { Breadcrumbs } from "../components/Breadcrumbs";
 import { ContactCta } from "../components/ContactCta";
 import { VideoGrid } from "../components/VideoGrid";
-import { videos } from "../lib/videos";
+import { publicVideos } from "../lib/videos";
 import { absoluteUrl } from "../lib/site";
 import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID } from "../lib/seo";
 
 export const metadata = pageMetadata({
   title: "Video Portfolio: Reels, Ads and Films",
   description:
-    "Reels, video ads, brand films, expo films and wedding films made by SO Digital in Kolkata. Watch each video and see who we made it for.",
+    "Reels, video ads, brand films, event films and wedding films made by SO Digital in Kolkata. Watch each video and see who we made it for.",
   path: "/videos",
 });
 
-// The video library: every video SO Digital shows on the site, each linking to its own watch page.
+// The video library: every video not marked `videoPagesOnly`, each linking to its own watch page.
 export default function VideosPage() {
-  const tall = videos.filter((v) => v.height >= v.width);
-  const wide = videos.filter((v) => v.width > v.height);
+  const tall = publicVideos.filter((v) => v.height >= v.width);
+  const wide = publicVideos.filter((v) => v.width > v.height);
   const crumbs = [
     { name: "Home", path: "/" },
     { name: "Videos", path: "/videos" },
@@ -35,7 +35,7 @@ export default function VideosPage() {
             about: { "@id": ORG_ID },
             mainEntity: {
               "@type": "ItemList",
-              itemListElement: videos.map((v, i) => ({
+              itemListElement: publicVideos.map((v, i) => ({
                 "@type": "ListItem",
                 position: i + 1,
                 name: v.seoTitle,
@@ -53,7 +53,7 @@ export default function VideosPage() {
           <h1 className={styles.title}>Reels, Video Ads and Films by SO Digital</h1>
           <p className={styles.lead}>
             Every video here was shot, edited or both by SO Digital for a real client: Instagram Reels, short video ads,
-            brand and factory films, expo films and wedding films. Open any video to watch it and see the work behind it.
+            brand and factory films, event films and wedding films. Open any video to watch it and see the work behind it.
           </p>
 
           <section className={styles.section} aria-labelledby="reels">
