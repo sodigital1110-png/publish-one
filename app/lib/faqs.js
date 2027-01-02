@@ -96,3 +96,23 @@ export const contactFaqs = [
     a: "Some services have published starting prices: banner design from ₹199, video editing from ₹299, SEO from ₹1,999 a month and websites from ₹4,999. Everything else is quoted per project or per month on the scope you need. You get a written quote with the scope, timeline and price before any work starts, plus a free SEO audit report of your website.",
   },
 ];
+
+// FAQ on /about: who SO Digital is.
+export const aboutFaqs = [
+  {
+    q: "What is SO Digital?",
+    a: "SO Digital is a digital marketing agency in Krishnapur, Kolkata. We design and build websites and apps, run SEO, Meta Ads and Google Ads, manage social media, design logos, banners and packaging, and shoot and edit videos and photos for businesses in Kolkata and across India.",
+  },
+  {
+    q: "Can I visit your office?",
+    a: "Yes. We're at Anita Apartment, 2A, 2nd Floor, AD-271, Rabindra Pally, Krishnapur, Kolkata 700101. Call or WhatsApp +91 79809 54724 first, so someone is there to meet you and not out on a shoot.",
+  },
+  {
+    q: "Is SO Digital the same as other companies with a similar name?",
+    a: "No. We are SO Digital of Krishnapur, Kolkata, and our only website is so-digital.in. Our phone number is +91 79809 54724 and our email is sodigital1110@gmail.com. Check these before you pay anyone using our name.",
+  },
+  {
+    q: "Can I start with something small?",
+    a: "Yes. Many people begin with one banner from ₹199 or one reel edit from ₹299, see how we work, and then decide about a website, SEO or ads.",
+  },
+];

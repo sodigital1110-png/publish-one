@@ -1,7 +1,9 @@
 import "./about.css";
 import { AboutPageSection } from "./AboutPageSection";
+import { AboutDetails } from "./AboutDetails";
+import { aboutFaqs } from "../lib/faqs";
 import { absoluteUrl } from "../lib/site";
-import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID /*, personId */ } from "../lib/seo";
+import { pageMetadata, JsonLd, graph, breadcrumbSchema, faqSchema, ORG_ID /*, personId */ } from "../lib/seo";
 // import { site } from "../lib/site";
 
 export const metadata = pageMetadata({
@@ -23,16 +25,21 @@ const About = () => {
             "@id": `${absoluteUrl("/about")}#webpage`,
             url: absoluteUrl("/about"),
             name: "About SO Digital",
+            dateModified: "2027-01-02",
             about: { "@id": ORG_ID },
+            mainEntity: { "@id": ORG_ID },
             // mentions: site.founders.map((f) => ({ "@id": personId(f.id) })),
           },
           breadcrumbSchema([
             { name: "Home", path: "/" },
             { name: "About", path: "/about" },
-          ])
+          ]),
+          faqSchema(aboutFaqs)
         )}
       />
-      <AboutPageSection />
+      <AboutPageSection>
+        <AboutDetails />
+      </AboutPageSection>
     </>
   );
 };

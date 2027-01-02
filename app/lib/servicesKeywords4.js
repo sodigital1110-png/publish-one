@@ -569,6 +569,7 @@ export const keywordAdditions4 = {
           { href: "/works/kashmiri-assamese-jewellery", label: "Our jewellery shoots" },
           { href: "/shopify-developer-kolkata", label: "Need a store for the photos?" },
           { href: "/photographer-in-kolkata", label: "All our photography" },
+          { href: "/portfolio-photoshoot-kolkata", label: "Portfolio and model photoshoots" },
         ],
       },
       {
@@ -695,6 +696,8 @@ export const keywordAdditions4 = {
         links: [
           { href: "/wedding-photographer-kolkata", label: "Wedding photography: see our photos" },
           { href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoot: price and places" },
+          { href: "/haldi-photography-kolkata", label: "Haldi and gaye holud photography" },
+          { href: "/pre-wedding-shoot-location-charges-kolkata", label: "Pre-wedding shoot location charges" },
         ],
       },
     ],

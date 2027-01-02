@@ -10,7 +10,8 @@ import { useIsomorphicLayoutEffect } from "../lib/intro";
 import { pageEntrance } from "../lib/entrance";
 // import { site } from "../lib/site";
 
-export const AboutPageSection = () => {
+// `children` is the server-rendered detail block (AboutDetails.jsx), so its text and data stay out of the client bundle.
+export const AboutPageSection = ({ children }) => {
     const titleRef = useRef()
     const titleRef2 = useRef()
     const descriptionRef = useRef()
@@ -91,6 +92,8 @@ export const AboutPageSection = () => {
                 <p className="subheadline about-whyus-subheadline white" ref={titleRef2} >We don&apos;t believe in one-size-fits-all. Every brand we work with gets a custom strategy built from scratch — combining deep market research, sharp creatives, and relentless optimisation to deliver measurable outcomes. From launching startups to scaling established brands, we approach every project with the same obsession: your growth.</p>
             </div>
             <div className="about-divider" />
+            {children}
+            <div className="about-divider" />
             <div className="about-sticky-container">
 				<div className="about-sticky-item" ref={item1Ref} >
                     <div className="about-sticky-item-left">
@@ -111,7 +114,7 @@ export const AboutPageSection = () => {
                     <div className="about-sticky-item-left">
                         <div className="about-sticky-item-left-textbox">
                             <h2 className="headline white" >Performance <br /> Digital Marketing</h2>
-                            <p className="description about-sticky-item-left-textbox-description grey" >Meta Ads, Google Ads, SEO, GEO, and AEO — we run data-driven campaigns that consistently outperform benchmarks. Every rupee tracked, every conversion optimised.</p>
+                            <p className="description about-sticky-item-left-textbox-description grey" >Meta Ads, Google Ads, SEO, GEO and AEO, measured on leads and sales. For Sougata Sir&apos;s Edutorial, Meta Ads bring in a consistent 4.8x return on ad spend.</p>
                             <Link href="/services/meta-ads" className="description white hover-text-white link-reset">Explore Meta Ads →</Link>
                         </div>
                         <div className="headline white" style={{ fontWeight: "bold" }} aria-hidden="true" >(02)</div>

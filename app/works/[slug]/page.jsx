@@ -4,7 +4,7 @@ import styles from "../../components/content.module.css";
 import { SectionFooter } from "../../Main/SectionFooter";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
 import { ContactCta } from "../../components/ContactCta";
-import { caseStudies, publicCaseStudies, getCaseStudy } from "../../lib/caseStudies";
+import { caseStudies, relatedCaseStudies, getCaseStudy } from "../../lib/caseStudies";
 import { services } from "../../lib/services";
 import { absoluteUrl } from "../../lib/site";
 import { responsiveImage, imageSize } from "../../lib/images";
@@ -42,7 +42,7 @@ export default async function CaseStudyPage({ params }) {
     { name: cs.client, path },
   ];
   const usedServices = services.filter((s) => cs.services.includes(s.slug));
-  const others = publicCaseStudies.filter((c) => c.slug !== cs.slug);
+  const others = relatedCaseStudies(cs);
   const reels = videosForCaseStudy(cs.slug);
   const protos = prototypesForCaseStudy(cs.slug);
   const creatives = creativesForCaseStudy(cs.slug).filter((c) => c.src !== cs.image);
@@ -202,17 +202,19 @@ export default async function CaseStudyPage({ params }) {
           </section>
 
           <section className={styles.section} aria-labelledby="more-work">
-            <h2 id="more-work" className={styles.h2}>More client work</h2>
+            <h2 id="more-work" className={styles.h2}>Related client work</h2>
             <div className={styles.cardGrid}>
               {others.map((c) => (
                 <Link key={c.slug} href={`/works/${c.slug}`} className={styles.card}>
                   <span className={styles.cardMeta}>{c.industry}</span>
                   <h3 className={styles.cardTitle}>{c.client}</h3>
-                  <p className={styles.cardText}>{c.summary}</p>
                   <span className={styles.cardCta}>Read the {c.client} case study →</span>
                 </Link>
               ))}
             </div>
+            <p className={styles.text} style={{ marginTop: 20 }}>
+              <Link href="/works">See all our client work</Link>
+            </p>
           </section>
 
           <ContactCta title="Want results like these?" />

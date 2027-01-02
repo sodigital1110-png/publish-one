@@ -12,9 +12,9 @@ export const moreIndustries = [
     updated: "2026-12-25",
     name: "Doctors, Dentists & Clinics",
     shortName: "doctors and clinics",
-    metaTitle: "Digital Marketing Agency for Doctors & Clinics, Kolkata",
+    metaTitle: "Digital Marketing for Doctors & Clinics, Kolkata",
     metaDescription:
-      "Digital marketing for doctors, dentists, clinics, hospitals and diagnostic centres in Kolkata: healthcare SEO, Google Maps, websites from ₹4,999, medical content and videos.",
+      "Digital marketing for doctors, dentists, clinics and hospitals in Kolkata: healthcare SEO, Google Maps, websites from ₹4,999, medical content and videos.",
     h1: "Digital Marketing and Personal Branding for Doctors, Dentists, Clinics and Hospitals in Kolkata",
     intro:
       "Digital marketing for doctors means being easy to find and easy to trust before the first visit. Patients look up your name on Google, check the clinic on Maps, and watch how you explain things. SO Digital builds doctor websites, manages Google profiles, films short educational videos and runs SEO for doctors, dentists, clinics, hospitals and diagnostic centres in Kolkata.",
@@ -394,7 +394,7 @@ export const moreIndustries = [
         paras: [
           "A tuition poster is read from a moving bicycle. It needs five things: subject, class, your name, the area and a phone number, with your photo if you're comfortable. Everything else can go on WhatsApp. We design it in Bengali, English or both, in sizes for printing, WhatsApp status and Instagram, from ₹199.",
         ],
-        links: [{ href: "/services/graphic-design", label: "Poster and banner design" }],
+        links: [{ href: "/services/graphic-design", label: "Poster and banner design" }, { href: "/coaching-admission-banner-design", label: "Coaching admission banner design" }],
       },
       {
         id: "personal-branding-for-teachers",
@@ -1127,6 +1127,7 @@ export const moreIndustries = [
         ],
         links: [
           { href: "/services/graphic-design", label: "Poster design" },
+          { href: "/coaching-admission-banner-design", label: "Coaching admission banner design" },
           { href: "/brochure-design-kolkata", label: "Prospectus and brochure design" },
         ],
       },
@@ -1194,7 +1195,7 @@ export const moreIndustries = [
           "Pictures get you noticed; the person gets you booked. Couples spend a whole day with you, so let them meet you first: a short video of how you work, two complete weddings rather than fifty best shots, and honest answers about delivery time and albums.",
           "For search, give each shoot its own page with the venue's name. People look for “wedding at [their venue]” more often than you'd think, and few photographers have a page for it.",
         ],
-        links: [{ href: "/services/personal-branding", label: "Personal branding service" }],
+        links: [{ href: "/services/personal-branding", label: "Personal branding service" }, { href: "/pre-wedding-shoot-location-charges-kolkata", label: "Pre-wedding shoot location charges" }, { href: "/birthday-photographer-kolkata", label: "Birthday photographer" }],
       },
       {
         id: "planners",

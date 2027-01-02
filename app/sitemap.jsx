@@ -39,7 +39,7 @@ export default function sitemap() {
     ...videos.map((v) => page(v.watchPath, 0.6, "yearly", v.uploadDate, { videos: [videoEntry(v)] })),
     ...caseStudies.map((c) => page(`/works/${c.slug}`, 0.7, "monthly", c.updated || CONTENT_UPDATED)),
     ...agencyPages.map((p) => page(`/${p.slug}`, 0.8, "monthly", p.updated || CONTENT_UPDATED, { lang: p.lang })),
-    page("/about", 0.7, "monthly", "2026-12-26"),
+    page("/about", 0.7, "monthly", "2027-01-02"),
     page("/contact", 0.7),
     page("/pricing", 0.8),
     page("/free-seo-audit", 0.8),

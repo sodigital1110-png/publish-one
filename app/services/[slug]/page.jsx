@@ -58,13 +58,17 @@ export default async function ServicePage({ params }) {
   const reels = videosForService(service.slug);
   const work = creativesFor(service.slug);
   const videoFirst = reels.length >= work.length;
-  // showPrototypes: true = every prototype; "Website" or "App" = only that kind
+  // showPrototypes: true = every prototype; "Website" or "App" = only that kind; a list of slugs = just those,
+  // so the website pages don't all repeat the same gallery
   const protos =
     service.showPrototypes === true
       ? prototypes
+      : Array.isArray(service.showPrototypes)
+        ? service.showPrototypes.map((s) => prototypes.find((p) => p.slug === s)).filter(Boolean)
       : service.showPrototypes
         ? prototypes.filter((p) => p.kind === service.showPrototypes)
         : [];
+  const protoKind = protos.every((p) => p.kind === protos[0].kind) ? protos[0]?.kind : undefined;
   const price = priceFor(service.slug);
   // Clients we've done this service for (from the case studies), named in the "at a glance" box.
   const serviceClients = caseStudies.filter((c) => c.services.includes(service.slug)).slice(0, 5);
@@ -320,11 +324,11 @@ export default async function ServicePage({ params }) {
           {protos.length > 0 && (
             <section className={styles.section} aria-labelledby="prototypes">
               <h2 id="prototypes" className={styles.h2}>
-                {service.showPrototypes === "App" ? "Interactive app prototype: try it live" : service.showPrototypes === "Website" ? "Interactive website templates: try them live" : "Interactive Figma prototypes: try them live"}
+                {protoKind === "App" ? "Interactive app prototype: try it live" : protoKind === "Website" ? "Interactive website templates: try them live" : "Interactive Figma prototypes: try them live"}
               </h2>
               <p className={styles.text} style={{ marginBottom: 24 }}>
                 Click any design to open the real, clickable prototype right here on our website: tap through the pages just like a
-                finished {service.showPrototypes === "App" ? "app" : service.showPrototypes === "Website" ? "website" : "website or app"}. This is how our clients review a design
+                finished {protoKind === "App" ? "app" : protoKind === "Website" ? "website" : "website or app"}. This is how our clients review a design
                 before a line of code is written. Template-based demos are marked as such.
               </p>
               <PrototypeGallery items={protos} label="Interactive Figma prototypes" />

@@ -220,7 +220,7 @@ export const growthContent = [
       "Affordable website development means getting a fast, professional website that brings in enquiries without overpaying for features you don't need. SO Digital builds business websites, online stores and landing pages for small businesses across India, starting at ₹4,999, and runs the whole project remotely, so it doesn't matter which city you're in.",
     image: "/images/work/designs/waggish-design-home.webp",
     imageAlt: "Website page designed by SO Digital for Waggish Travels, shown in Figma",
-    showPrototypes: "Website",
+    showPrototypes: ["tour-booking-website", "travel-website-mountains"],
     priceName: "a website",
     deliverables: [
       "Starter business websites from ₹4,999",

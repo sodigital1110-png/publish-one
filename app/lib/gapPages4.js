@@ -570,6 +570,7 @@ export const gapPages4 = [
       { q: "Will the website bring students by itself?", a: "Not on its own, and not straight away. It works with a Google Business Profile, reviews and admission ads. Nobody can guarantee a ranking or a number of admissions." },
     ],
     moreLinks: [
+      { href: "/coaching-admission-banner-design", label: "Coaching admission banner design" },
       { href: "/industries/coaching-institutes", label: "Marketing for coaching institutes" },
       { href: "/industries/teachers-tutors", label: "Marketing for teachers and tutors" },
       { href: "/industries/schools-preschools", label: "Schools and preschools" },
@@ -864,6 +865,9 @@ export const gapPages4 = [
       { q: "Can you make a save-the-date video from it?", a: "Yes. We can cut a short vertical save-the-date reel from the same shoot, with titles in Bengali or English." },
     ],
     moreLinks: [
+      { href: "/pre-wedding-shoot-location-charges-kolkata", label: "Pre-wedding shoot location charges" },
+      { href: "/haldi-photography-kolkata", label: "Haldi and gaye holud photography" },
+      { href: "/portfolio-photoshoot-kolkata", label: "Portfolio and model photoshoots" },
       { href: "/services/wedding-videography", label: "Wedding videography in Kolkata" },
       { href: "/videographer-kolkata", label: "Birthdays and family events" },
       { href: "/services/drone-shoots", label: "Drone shoots" },
@@ -970,6 +974,7 @@ export const gapPages4 = [
       { q: "Will you post our photos online?", a: "Only if you agree. Tell us when you book, or at any time later." },
     ],
     moreLinks: [
+      { href: "/pre-wedding-shoot-location-charges-kolkata", label: "Pre-wedding shoot location charges" },
       { href: "/services/wedding-videography", label: "Wedding videography" },
       { href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoot: price and places" },
       { href: "/haldi-photography-kolkata", label: "Haldi photography" },
@@ -1064,6 +1069,7 @@ export const gapPages4 = [
       { q: "Do you come home for a small ceremony?", a: "Yes. A room with one large window is enough. We'll ask for a phone photo of the space beforehand to plan the light." },
     ],
     moreLinks: [
+      { href: "/birthday-photographer-kolkata", label: "Birthday photographer" },
       { href: "/wedding-photographer-kolkata", label: "Wedding photography" },
       { href: "/videographer-kolkata", label: "Videographer for family events" },
       { href: "/services/wedding-videography", label: "Wedding videography" },
@@ -1218,6 +1224,7 @@ export const gapPages4 = [
       { q: "Can we get a haldi reel?", a: "Yes. We can film short clips during the ceremony and edit a reel. Ask when you book." },
     ],
     moreLinks: [
+      { href: "/pre-wedding-shoot-location-charges-kolkata", label: "Pre-wedding shoot location charges" },
       { href: "/wedding-photographer-kolkata", label: "Wedding photographer" },
       { href: "/pre-wedding-shoot-kolkata", label: "Pre-wedding shoots" },
       { href: "/photographer-in-kolkata", label: "All our photography" },
@@ -1311,6 +1318,7 @@ export const gapPages4 = [
       { q: "How many photos will I get?", a: "We agree the number of edited photos in the quote. You choose which ones from a preview." },
     ],
     moreLinks: [
+      { href: "/birthday-photographer-kolkata", label: "Birthday photographer" },
       { href: "/photographer-in-kolkata", label: "All our photography" },
       { href: "/services/personal-branding", label: "Personal branding" },
       { href: "/reel-shoot-kolkata", label: "Reel shoots" },

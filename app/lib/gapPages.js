@@ -167,6 +167,8 @@ export const gapPages = [
       },
     ],
     moreLinks: [
+      { href: "/logo-design-price-kolkata", label: "Logo design price" },
+      { href: "/shopify-developer-kolkata", label: "Shopify developer in Kolkata" },
       { href: "/website-banane-ka-kharcha", label: "Website banane ka kharcha (Hindi)" },
       { href: "/bn/website-toiri-khoroch", label: "ওয়েবসাইট তৈরির খরচ (বাংলা)" },
       { href: "/services/web-development", label: "Website design in Kolkata" },
@@ -705,6 +707,7 @@ export const gapPages = [
       },
     ],
     moreLinks: [
+      { href: "/portfolio-photoshoot-kolkata", label: "Portfolio and model photoshoots" },
       { href: "/reel-editing-price", label: "Reel editing price" },
       { href: "/services/videography-reels-shoots", label: "Corporate video and reels shoots" },
       { href: "/services/drone-shoots", label: "Drone shoots" },
@@ -810,6 +813,8 @@ export const gapPages = [
       { q: "Can you film in Bengali and add subtitles?", a: "Yes. Our team works in Bengali, Hindi and English, and we add captions in any of them." },
     ],
     moreLinks: [
+      { href: "/birthday-photographer-kolkata", label: "Birthday photographer" },
+      { href: "/haldi-photography-kolkata", label: "Haldi and gaye holud photography" },
       { href: "/reel-shoot-kolkata", label: "Reel shoots" },
       { href: "/services/wedding-videography", label: "Wedding videography" },
       { href: "/photographer-in-kolkata", label: "Photographer in Kolkata" },
@@ -828,7 +833,7 @@ export const gapPages = [
     eyebrow: "Brochure and catalogue design",
     metaTitle: "Brochure & Catalogue Design Company in Kolkata",
     metaDescription:
-      "Brochure and catalogue design in Kolkata and Howrah: company profiles, product catalogues, leaflets and menu cards, print-ready or as a WhatsApp PDF. Quote in 24 hours.",
+      "Brochure and catalogue design in Kolkata and Howrah: company profiles, catalogues, leaflets and menu cards, print-ready or as a WhatsApp PDF.",
     h1: "Brochure and Catalogue Design Company in Kolkata",
     lead:
       "A good brochure answers a buyer's questions when you're not in the room. SO Digital designs brochures, product catalogues, company profiles, leaflets and menu cards for businesses in Kolkata: print-ready for your printer, and as a light PDF you can send on WhatsApp. Tell us the number of pages and we'll send a fixed price within 24 hours.",
@@ -958,6 +963,8 @@ export const gapPages = [
       },
     ],
     moreLinks: [
+      { href: "/banner-design-kolkata", label: "Banner design in Kolkata" },
+      { href: "/logo-design-price-kolkata", label: "Logo design price" },
       { href: "/services/graphic-design", label: "Graphic design company in Kolkata" },
       { href: "/services/logo-brand-identity", label: "Logo and brand identity" },
       { href: "/b2b-digital-marketing-agency-kolkata", label: "B2B marketing" },

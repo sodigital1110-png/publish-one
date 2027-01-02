@@ -492,7 +492,7 @@ export const caseStudies = [
     cardTitle: "Sound design for Bengali audio dramas",
     metaTitle: "Kolom Kolkata: Sound Design for Audio Dramas",
     metaDescription:
-      "SO Digital designs the sound for Kolom Kolkata's Bengali audio dramas on YouTube and Facebook, including Third Person and the Anatabri series, delivered the same day.",
+      "SO Digital designs the sound for Kolom Kolkata's Bengali audio dramas on YouTube, including Third Person and the Anatabri series, delivered the same day.",
     summary: "Sound design for Kolom Kolkata's Bengali audio dramas on YouTube and Facebook, including “Third Person” and the “Anatabri” series. Every episode is delivered on the same day we get it.",
     website: "https://www.youtube.com/@KolomKolkataOfficial",
     websiteTerm: "YouTube",
@@ -522,5 +522,23 @@ export const caseStudies = [
 
 // What the general pages (Works, other case studies, llms.txt) may list.
 export const publicCaseStudies = caseStudies.filter((c) => !c.videoPagesOnly);
+
+// Three related projects for the foot of a case study: most services in common, then the same field of work.
+// Ties go to the next project in the list, so every case study gets linked from others.
+export function relatedCaseStudies(cs, count = 3) {
+  const words = (c) => new Set(c.industry.split(/[^A-Za-z-]+/).filter((w) => w.length > 3));
+  const mine = words(cs);
+  const start = caseStudies.indexOf(cs);
+  return publicCaseStudies
+    .filter((c) => c.slug !== cs.slug)
+    .map((c) => ({
+      c,
+      score: c.services.filter((s) => cs.services.includes(s)).length / Math.max(c.services.length, cs.services.length) + ([...words(c)].some((w) => mine.has(w)) ? 1 : 0),
+      gap: (caseStudies.indexOf(c) - start + caseStudies.length) % caseStudies.length,
+    }))
+    .sort((a, b) => b.score - a.score || a.gap - b.gap)
+    .slice(0, count)
+    .map((r) => r.c);
+}
 
 export const getCaseStudy = (slug) => caseStudies.find((c) => c.slug === slug);

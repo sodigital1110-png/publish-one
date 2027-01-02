@@ -30,7 +30,7 @@ export const gapPages3 = [
     eyebrow: "SEO prices in India",
     metaTitle: "SEO Charges Per Month in India: From ₹1,999",
     metaDescription:
-      "SEO charges in India explained: what a monthly SEO plan costs, what ₹1,999 a month covers, what makes SEO cost more, and the warning signs in cheap SEO packages.",
+      "SEO charges in India explained: what a monthly plan costs, what ₹1,999 a month covers, what makes SEO cost more, and warning signs in cheap packages.",
     h1: "SEO Charges Per Month in India, and What ₹1,999 Gets You",
     lead:
       "SEO charges depend on how many pages, keywords and locations you want to rank for, and on how much work your website needs first. At SO Digital a monthly SEO plan starts at ₹1,999, and every plan begins with a free SEO audit report, so you see the problems before you pay. Bigger plans are quoted in writing within 24 hours.",
@@ -176,7 +176,7 @@ export const gapPages3 = [
     eyebrow: "Digital marketing prices",
     metaTitle: "Digital Marketing Charges Per Month in India",
     metaDescription:
-      "Digital marketing charges per month in India, worked out from published prices: posts ₹199, reels ₹299, SEO ₹1,999 a month and websites ₹4,999. Sample monthly packages.",
+      "Digital marketing charges per month in India, from published prices: posts ₹199, reels ₹299, SEO ₹1,999 a month, websites ₹4,999. Sample packages.",
     h1: "Digital Marketing Charges Per Month: Sample Packages from Real Prices",
     lead:
       "Digital marketing charges depend on which work you need each month: SEO, social media posts, reels, ads or a website. SO Digital publishes its starting prices, so the packages on this page are simple sums you can check yourself: posts from ₹199, reels from ₹299, SEO from ₹1,999 a month and a starter website from ₹4,999, paid once. Ad management, shoots and anything custom are quoted in writing within 24 hours.",
@@ -286,6 +286,7 @@ export const gapPages3 = [
       { q: "Do you charge the same outside Kolkata?", a: "Yes. Our published prices are the same for businesses in Kolkata and across India. Shoots need us on location, so they're quoted for your place and date." },
     ],
     moreLinks: [
+      { href: "/logo-design-price-kolkata", label: "Logo design price" },
       { href: "/pricing", label: "All our prices" },
       { href: "/seo-charges-per-month", label: "SEO charges per month" },
       { href: "/social-media-handling-charges", label: "Social media page handling charges" },
@@ -303,7 +304,7 @@ export const gapPages3 = [
     eyebrow: "Design prices",
     metaTitle: "Poster & Banner Design Price in India: ₹199",
     metaDescription:
-      "Poster, banner and social media post design price in India: from ₹199 a design at SO Digital. Prices by type, monthly post costs, sizes and what to send for a faster design.",
+      "Poster, banner and social media post design price in India: from ₹199 a design. Prices by type, monthly post costs, sizes and what to send us.",
     h1: "Poster, Banner and Social Media Post Design Price in India",
     lead:
       "A single social media post, poster or banner design starts at ₹199 at SO Digital. The final price depends on the size, how many designs you need, and how much writing, illustration or photo editing goes into each one, and we confirm it in writing before we start. Designs are made in our Kolkata studio for businesses anywhere in India.",
@@ -438,6 +439,9 @@ export const gapPages3 = [
       { q: "Do you also make reels and run ads?", a: `Yes. Reel edits start at ${inr(reel)}, and we run Meta and Google ads for businesses across India.` },
     ],
     moreLinks: [
+      { href: "/banner-design-kolkata", label: "Banner design in Kolkata" },
+      { href: "/logo-design-price-kolkata", label: "Logo design price" },
+      { href: "/coaching-admission-banner-design", label: "Coaching admission banner design" },
       { href: "/services/graphic-design", label: "Graphic design company in Kolkata" },
       { href: "/social-media-handling-charges", label: "Social media page handling charges" },
       { href: "/reel-editing-price", label: "Reel editing price" },
@@ -458,7 +462,7 @@ export const gapPages3 = [
     eyebrow: "Sound design and audio editing",
     metaTitle: "Sound Design for Audio Dramas & YouTube, Kolkata",
     metaDescription:
-      "Sound design in Kolkata for Bengali audio dramas, YouTube videos, podcasts and ads. We design the sound for Kolom Kolkata's audio dramas, delivered the same day.",
+      "Sound design in Kolkata for Bengali audio dramas, YouTube videos, podcasts and ads. We design Kolom Kolkata's audio dramas, delivered the same day.",
     h1: "Sound Design in Kolkata for Audio Dramas, Audio Stories and YouTube Videos",
     lead:
       "Good sound turns a voice reading into a story people can see with their eyes closed. SO Digital adds the ambience, sound effects and music, cleans up the dialogue and mixes it all so it sounds right on a phone. We design the sound for Kolom Kolkata's Bengali audio dramas on YouTube and Facebook, and deliver every episode on the same day.",

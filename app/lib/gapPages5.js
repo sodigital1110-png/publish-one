@@ -379,6 +379,7 @@ export const gapPages5 = [
       { q: "Will you post our child's photos online?", a: "Not without your permission." },
     ],
     moreLinks: [
+      { href: "/portfolio-photoshoot-kolkata", label: "Portfolio and model photoshoots" },
       { href: "/annaprashan-photography-kolkata", label: "Annaprashan photography" },
       { href: "/videographer-kolkata", label: "Birthday videographer" },
       { href: "/photographer-in-kolkata", label: "All our photography" },

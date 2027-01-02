@@ -149,6 +149,7 @@ export const gapPages2 = [
       { q: "Will I get more followers?", a: "Usually, but slowly and honestly. We'd rather count messages, calls and visits, because followers don't pay the rent." },
     ],
     moreLinks: [
+      { href: "/banner-design-kolkata", label: "Banner design in Kolkata" },
       { href: "/facebook-instagram-boosting-price", label: "Facebook and Instagram boosting price" },
       { href: "/reel-editing-price", label: "Reel editing price" },
       { href: "/services/graphic-design", label: "Post and banner design" },
@@ -275,6 +276,7 @@ export const gapPages2 = [
       { q: "Can you boost my page for me?", a: "Yes. We'll choose the post, make it better, set the audience and watch it daily. The ad money is paid from your own account, so you can see every rupee." },
     ],
     moreLinks: [
+      { href: "/banner-design-kolkata", label: "Banner design in Kolkata" },
       { href: "/services/meta-ads", label: "Meta Ads agency in Kolkata" },
       { href: "/social-media-handling-charges", label: "Instagram and Facebook page handling" },
       { href: "/services/social-media-marketing", label: "Social media marketing" },
@@ -290,7 +292,7 @@ export const gapPages2 = [
     eyebrow: "Reviews and testimonials",
     metaTitle: "Reviews: What Our Clients in Kolkata Say",
     metaDescription:
-      "Read SO Digital reviews: 40+ on Google, plus what clients like Waggish Travels, Sougata Sir's Edutorial and Biswas Retail Group say, with the result behind each one.",
+      "Read SO Digital reviews: 40+ on Google, plus what Waggish Travels, Sougata Sir's Edutorial and Biswas Retail Group say, with the result behind each.",
     h1: "SO Digital Reviews from Our Clients",
     lead:
       "Checking us before you hire? Here is what our clients have said about working with SO Digital, word for word, with the result behind each review. You can also read our 40+ reviews on Google.",

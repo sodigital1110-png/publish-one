@@ -45,7 +45,7 @@ const baseContent = [
       { title: "Handoff", text: "Approved designs go to development with specs and components, ready to build without guesswork." },
     ],
     results: { client: "Waggish Travels", caseStudy: "waggish-travels", points: ["Complete brand identity and travel website delivered in under three weeks", "Tour package enquiries up 65% in the first month"] },
-    showPrototypes: true,
+    showPrototypes: ["waggish-travels-website", "travelsafe-app", "golobe-travel-booking"],
     benefits: [
       "Lower bounce rates: clear layouts keep visitors engaged long enough for your message to land.",
       "Higher conversion rates: visual hierarchy guides people toward booking, buying or enquiring.",
@@ -73,7 +73,7 @@ const baseContent = [
   },
   {
     slug: "web-development",
-    showPrototypes: "Website",
+    showPrototypes: ["waggish-travels-website", "hotel-booking-website"],
     priceName: "a website",
     name: "Web Development",
     metaTitle: "Website Design & Development Company Kolkata",
