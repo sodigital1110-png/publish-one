@@ -1,5 +1,6 @@
 import { site } from "./site";
 import { startingPrices } from "./pricing";
+import { creatives } from "./portfolio";
 
 // Landing pages for searches people in India really make that no page on the site answered (keyword-gap research,
 // 7 Dec 2026: Google India autocomplete for demand, then the results pages for competition). Every phrase below was
@@ -679,7 +680,7 @@ export const gapPages = [
         links: [{ href: "/areas-we-serve", label: "Areas we serve" }],
       },
     ],
-    reels: ["sc-solar-shoot-behind-the-scenes", "fortune-bib-expo-reel", "fortune-brand-activation-reel", "sc-solar-manufacturing-film"],
+    reels: ["sreedha-fashion-twin-reel", "sreedha-own-the-look-reel", "sc-solar-shoot-behind-the-scenes", "fortune-bib-expo-reel", "fortune-brand-activation-reel", "sc-solar-manufacturing-film"],
     reelsTitle: "Reels we've shot on location",
     faqs: [
       {
@@ -969,7 +970,7 @@ export const gapPages = [
   // ───────────── Local: Dum Dum ─────────────
   {
     slug: "digital-marketing-agency-dum-dum",
-    updated: "2026-12-28",
+    updated: "2027-01-02",
     name: "Dum Dum",
     eyebrow: "Dum Dum, Nagerbazar and VIP Road",
     areaId: "north-kolkata-dum-dum",
@@ -978,7 +979,7 @@ export const gapPages = [
       "Digital marketing agency for Dum Dum (Dumdum), Nagerbazar and VIP Road, from nearby Krishnapur: Google Maps, websites from ₹4,999, SEO, ads and Reels.",
     h1: "Digital Marketing Agency in Dum Dum, Kolkata",
     lead:
-      "SO Digital helps Dum Dum businesses get found and get called. Our office is in nearby Krishnapur, off VIP Road, and one of our clients is in South Dumdum: we created and run the Google Business Profile of Carbonex, a car-care workshop rated 4.8★ from 32 Google reviews (November 2026).",
+      "SO Digital helps Dum Dum businesses get found and get called. Our office is in nearby Krishnapur, off VIP Road, and two of our clients are close by: Sreedha, a saree brand in Dum Dum Park, whose full digital marketing we handle, and Carbonex, a car-care workshop in South Dumdum rated 4.8★ from 32 Google reviews (November 2026).",
     places: ["Dum Dum", "South Dumdum", "North Dumdum", "Dum Dum Cantonment", "Nagerbazar", "Dum Dum Park", "Motijheel", "Birati", "Lake Town", "Baguiati"],
     sections: [
       {
@@ -1016,6 +1017,15 @@ export const gapPages = [
           { href: "/reviews", label: "Read what our clients say" },
           { href: site.google.profile, label: "Read our 40+ Google reviews ↗" },
         ],
+      },
+      {
+        id: "sreedha",
+        h2: "Full digital marketing for a saree shop in Dum Dum Park",
+        paras: [
+          "Sreedha sells sarees and kurtis from its shop on Dum Dum Park Road. We do its video shoots, reel editing, banners and Meta Ads. The reels are shot inside the shop, in Bengali, and one starts from something every woman here knows: reaching a wedding and finding someone else in the same saree.",
+        ],
+        gallery: creatives.filter((c) => c.caseStudy === "sreedha"),
+        cases: ["sreedha"],
       },
       {
         id: "what-works",
@@ -1066,7 +1076,7 @@ export const gapPages = [
     faqs: [
       {
         q: "Which digital marketing agency near Dum Dum handles Google Maps, ads and websites together?",
-        a: "SO Digital, based in nearby Krishnapur, does all three with one team, plus reels, design and AI search. We run the Google Business Profile of Carbonex, a workshop in South Dumdum. SEO starts at ₹1,999 a month and websites at ₹4,999.",
+        a: "SO Digital, based in nearby Krishnapur, does all three with one team, plus reels, design and AI search. We handle full digital marketing for Sreedha, a saree brand in Dum Dum Park, and run the Google Business Profile of Carbonex in South Dumdum. SEO starts at ₹1,999 a month and websites at ₹4,999.",
       },
       {
         q: "Do you have an office in Dum Dum?",

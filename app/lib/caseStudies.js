@@ -332,6 +332,66 @@ export const caseStudies = [
       "Answered the usual worries beside the buy button: returns, cash on delivery, dispatch and secure checkout.",
     ],
   },
+  // Scope from the owner, 2 Jan 2027: full digital marketing (shoots, video editing, creatives, Meta Ads). Shop details from
+  // the brand's own Facebook page. No results are published because none were given.
+  {
+    slug: "sreedha",
+    updated: "2027-01-02",
+    client: "Sreedha",
+    website: "https://www.facebook.com/sreedhawow/",
+    websiteTerm: "Facebook",
+    websiteLabel: "Sreedha “womanly wow”",
+    industry: "Fashion · Sarees",
+    title: "Sreedha: Full Digital Marketing for a Saree Brand in Dum Dum Park",
+    cardTitle: "Reels, banners and Meta Ads for a saree brand",
+    metaTitle: "Sreedha: Saree Brand Marketing, Kolkata",
+    metaDescription:
+      "SO Digital handles full digital marketing for Sreedha, a saree brand in Dum Dum Park, Kolkata: video shoots, reel editing, festive banners and Meta Ads.",
+    summary: "Full digital marketing for Sreedha, a saree and kurti brand in Dum Dum Park, Kolkata: video shoots, reel editing, festive banners and Meta Ads, all by one team.",
+    image: "/images/work/sreedha-hero.webp",
+    imageAlt: "Two Sreedha saree reels and a Christmas banner made by SO Digital",
+    services: ["social-media-marketing", "videography-reels-shoots", "video-editing", "graphic-design", "meta-ads"],
+    scope: ["Video shoots", "Reel editing", "Banners and creatives", "Meta Ads"],
+    brief:
+      "Sreedha sells sarees and kurtis for women of all ages from its shop at Dum Dum Park. Every saree shop can post photos of its stock, so the brand needed a reason for people to stop scrolling: stories Bengali women recognise, told in their own language.",
+    approach: [
+      "Shot the reels inside the shop, with a presenter speaking Bengali in front of the saree shelves.",
+      "Built the “Fashion Twin” reel around a wedding-season fear: someone else turns up in the same saree.",
+      "Edited “Own the Look” as a countdown of ten sarees, each with its own mood.",
+      "Added bold Bengali titles and English subtitles, so the reels make sense with the sound off.",
+      "Designed festive banners around the product: a Christmas tree made of sarees, and a New Year 2027 greeting with silks.",
+      "Run the brand's Meta Ads on Facebook and Instagram.",
+    ],
+  },
+  // From the owner, 2 Jan 2027: we edit videos for them. Film lengths read from the final files the same day; neither final cut
+  // was on the channel yet, so no single film is linked. Place and business from the channel's own description.
+  {
+    slug: "sona-tour-and-travels",
+    updated: "2027-01-02",
+    client: "Sona Tour and Travels",
+    website: "https://www.youtube.com/@SonaGroupOfIndia",
+    websiteTerm: "YouTube",
+    websiteLabel: "@SonaGroupOfIndia",
+    industry: "Travel & Tourism",
+    title: "Sona Tour and Travels: Travel Video Editing for a Howrah Tour Operator",
+    cardTitle: "Long travel films for a Howrah tour operator",
+    metaTitle: "Sona Tour and Travels: Travel Video Editing",
+    metaDescription:
+      "SO Digital edits travel films for Sona Tour and Travels, a tour operator in Ramrajatala, Howrah, including Darjeeling and Shimla Manali tour films.",
+    summary: "Travel video editing for Sona Tour and Travels (Sona Group Of India), a tour operator in Ramrajatala, Howrah, including long films of its Darjeeling and Shimla Manali tours.",
+    services: ["video-editing"],
+    scope: ["Travel video editing", "Long-form YouTube films", "Logo and contact details on screen"],
+    results: [{ value: "35 min", label: "Of finished travel film across two tours" }],
+    brief:
+      "Sona Tour and Travels runs tours from Ramrajatala, Howrah, to places such as Darjeeling, Sikkim, North Bengal and Bhutan, and shows real trips on its YouTube channel. Travellers want to see the road, the views and the places before they book, so the films have to be long enough to be honest and edited well enough to keep watching.",
+    approach: [
+      "Edited the Darjeeling tour film, 20 minutes 47 seconds long.",
+      "Edited the Shimla and Manali tour film, 14 minutes 18 seconds long.",
+      "Kept the Sona logo and booking number on screen, so a viewer can call while the trip is still on their mind.",
+    ],
+    episodesTitle: "Watch Sona's travel videos",
+    episodes: [{ title: "Sona Group Of India on YouTube", href: "https://www.youtube.com/@SonaGroupOfIndia", note: "the client's own channel" }],
+  },
   {
     slug: "tumyto",
     client: "Tumyto",

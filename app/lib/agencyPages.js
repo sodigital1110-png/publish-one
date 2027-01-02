@@ -152,7 +152,7 @@ const corePages = [
           rows: [
             ["Office", `${office}, ${site.address.region}`],
             ["Phone and WhatsApp", `${site.phoneDisplay}; we reply to every enquiry within 24 hours`],
-            ["Named clients", "SC Solar, Carbonex, Blue Gen, Sougata Sir's Edutorial, Biswas Retail Group, Waggish Travels and more, each with a case study"],
+            ["Named clients", "SC Solar, Sreedha, Carbonex, Blue Gen, Sougata Sir's Edutorial, Biswas Retail Group, Waggish Travels and more, each with a case study"],
             ["Results with numbers", "4.8x return on Meta Ads spend, 40% lower cost per lead on Google Ads, 65% more tour enquiries in a month, and a new website averaging position 5.1 on Google within weeks"],
             ["Prices", "Published starting prices, and itemised quotes within 24 hours for everything else"],
             ["Your data", "Access to your own Google Search Console and analytics, and a report every month"],

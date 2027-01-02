@@ -238,7 +238,7 @@ const baseContent = [
     faqs: [
       {
         q: "Which industries do you edit videos for?",
-        a: "We edit for education brands (teaching Reels and parent testimonials for Sougata Sir's Edutorial), automobile and car care (Carbonex), solar and renewable energy (SC Solar), FMCG and food (Fortune's expo films) and e-commerce brands (a video ad for Blue Gen tea), among others.",
+        a: "We edit for education brands (teaching Reels and parent testimonials for Sougata Sir's Edutorial), automobile and car care (Carbonex), solar and renewable energy (SC Solar), FMCG and food (Fortune's expo films) sarees and fashion (Sreedha), travel (Sona Tour and Travels) and e-commerce brands (a video ad for Blue Gen tea), among others.",
       },
       {
         q: "Do you edit video ads for e-commerce brands?",
@@ -260,7 +260,7 @@ const baseContent = [
     ],
     relatedPosts: ["video-content-strategy-for-brands"],
     relatedServices: ["meta-ads", "graphic-design", "wedding-videography", "logo-brand-identity"],
-    relatedCaseStudies: ["sc-solar", "carbonex", "sougato-edutorial", "kolom-kolkata"],
+    relatedCaseStudies: ["sreedha", "sona-tour-and-travels", "sc-solar", "carbonex", "sougato-edutorial", "kolom-kolkata"],
   },
   {
     slug: "logo-brand-identity",
@@ -410,7 +410,7 @@ const baseContent = [
     ],
     relatedPosts: ["logo-is-not-your-brand", "video-content-strategy-for-brands"],
     relatedServices: ["logo-brand-identity", "video-editing", "meta-ads"],
-    relatedCaseStudies: ["blue-gen", "sougato-edutorial"],
+    relatedCaseStudies: ["sreedha", "blue-gen", "sougato-edutorial"],
   },
   {
     slug: "seo-geo-aeo",
@@ -655,7 +655,7 @@ const baseContent = [
     ],
     relatedPosts: ["how-to-choose-digital-marketing-agency-kolkata", "video-content-strategy-for-brands"],
     relatedServices: ["google-ads", "video-editing", "graphic-design", "lead-generation"],
-    relatedCaseStudies: ["sui-dhaga", "sougato-edutorial", "sc-solar"],
+    relatedCaseStudies: ["sui-dhaga", "sougato-edutorial", "sc-solar", "sreedha"],
   },
   {
     slug: "google-ads",
@@ -891,7 +891,7 @@ const baseContent = [
     ],
     relatedPosts: ["video-content-strategy-for-brands", "how-to-choose-digital-marketing-agency-kolkata"],
     relatedServices: ["meta-ads", "videography-reels-shoots", "graphic-design"],
-    relatedCaseStudies: ["sougato-edutorial", "biswas-retail-group"],
+    relatedCaseStudies: ["sreedha", "sougato-edutorial", "biswas-retail-group"],
   },
   {
     slug: "google-business-profile",
@@ -1056,7 +1056,7 @@ const baseContent = [
     ],
     relatedPosts: ["video-content-strategy-for-brands", "why-first-impressions-cost-customers"],
     relatedServices: ["video-editing", "wedding-videography", "drone-shoots", "product-photography", "social-media-marketing"],
-    relatedCaseStudies: ["sc-solar", "fortune-awl", "carbonex"],
+    relatedCaseStudies: ["sreedha", "sc-solar", "fortune-awl", "carbonex"],
   },
   {
     slug: "product-photography",

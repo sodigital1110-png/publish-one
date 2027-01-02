@@ -368,7 +368,7 @@ export const gapPages2 = [
       },
       {
         q: "Which businesses has SO Digital worked with?",
-        a: "Clients include Waggish Travels, Sougata Sir's Edutorial, Biswas Retail Group, K.C. Ghosh & Associates, Sui Dhaga, SC Solar, Carbonex, Blue Gen and Tumyto. Each has a case study on our Works page.",
+        a: "Clients include Waggish Travels, Sougata Sir's Edutorial, Biswas Retail Group, K.C. Ghosh & Associates, Sui Dhaga, SC Solar, Carbonex, Blue Gen, Tumyto, Sreedha and Sona Tour and Travels. Each has a case study on our Works page.",
       },
       {
         q: "How do I leave a review for SO Digital?",

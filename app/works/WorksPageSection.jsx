@@ -33,6 +33,13 @@ const featuredWorks = [
     alt: "Waggish Travels travel portal homepage designed by SO Digital",
   },
   {
+    slug: "sreedha",
+    client: "Sreedha",
+    tags: ["Reels & Shoots", "Banners", "Meta Ads"],
+    image: "/images/work/sreedha-hero.webp",
+    alt: "Saree reels and a Christmas banner SO Digital made for Sreedha in Dum Dum Park",
+  },
+  {
     slug: "tumyto",
     client: "Tumyto",
     tags: ["Food Delivery App", "Android & iOS"],

@@ -29,6 +29,8 @@ const SEO_TITLES = {
   "sougato-edutorial-10-ka-dum-reel": "Sougata Sir's Edutorial 10 Ka Dum Mock Test Reel",
   "sougato-edutorial-board-exam-reel": "Sougata Sir's Edutorial Board Exam Reel",
   "toxic-baabu-after-dark-reel": "Toxic Baabu After Dark: Cinematic Night Bike Reel",
+  "sreedha-fashion-twin-reel": "Sreedha Saree Reel: Fashion Twin at a Wedding",
+  "sreedha-own-the-look-reel": "Sreedha Saree Reel: Own the Look",
   "shaadi-season-gifting-ad": "Shaadi Season Gifting Ad: Dry Fruits and Seeds",
 };
 
@@ -253,6 +255,32 @@ export const videos = [
     duration: "PT24S",
     uploadDate: "2026-12-28",
   }),
+  reel({
+    slug: "sreedha-fashion-twin-reel",
+    services: ["video-editing", "videography-reels-shoots", "social-media-marketing"],
+    client: "Sreedha",
+    caseStudy: "sreedha",
+    title: "Fashion Twin: a wedding-season saree reel",
+    type: "Brand reel",
+    description:
+      "A one-minute Bengali reel for Sreedha, a saree brand in Dum Dum Park, Kolkata. You reach a wedding and someone is wearing the same saree: the presenter plays the moment for laughs, then shows the collection, with bold Bengali titles and English subtitles.",
+    duration: "PT1M",
+    language: "bn",
+    uploadDate: "2027-01-02",
+  }),
+  reel({
+    slug: "sreedha-own-the-look-reel",
+    services: ["video-editing", "videography-reels-shoots", "social-media-marketing"],
+    client: "Sreedha",
+    caseStudy: "sreedha",
+    title: "Own the Look: ten sarees, ten moods",
+    type: "Collection reel",
+    description:
+      "A 70-second Bengali reel for Sreedha, shot among the saree shelves. Ten numbered sarees each get a mood, from royal to sweet to fashion diva, with Bengali titles, English subtitles and a closing card with booking details.",
+    duration: "PT1M10S",
+    language: "bn",
+    uploadDate: "2027-01-02",
+  }),
   // Video editing work of our own, not made for a client: listed under SO Digital, with no case study.
   reel({
     slug: "shaadi-season-gifting-ad",
@@ -332,7 +360,7 @@ export const homepageReels = videosFor([
   "sc-solar-manufacturing-film",
   "sougato-edutorial-bijoya-2026",
   "blue-gen-ad-reel",
-  "shaadi-season-gifting-ad",
+  "sreedha-fashion-twin-reel",
   "carbonex-founder-reel",
 ]);
 const extraRules = {

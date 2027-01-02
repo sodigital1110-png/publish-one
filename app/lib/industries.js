@@ -93,6 +93,7 @@ const clientIndustries = [
     image: "/images/waggish-travel.webp",
     imageAlt: "Waggish Travels website homepage with hotel search, designed by SO Digital",
     caseStudy: "waggish-travels",
+    moreCaseStudies: ["sona-tour-and-travels"],
     proof: ["Complete brand identity and travel website delivered in under three weeks", "Tour package enquiries up 65% in the first month"],
     challenges: [
       "Travellers compare many agencies and online travel apps, so a dated website loses the enquiry before the first call.",
@@ -123,7 +124,7 @@ const clientIndustries = [
       { service: "seo-geo-aeo", heading: "SEO for travel agencies", text: "Destination and package pages that rank for searches like 'Darjeeling tour package from Kolkata', plus travel guides that AI assistants quote." },
       { service: "meta-ads", heading: "Meta Ads for tour packages", text: "Carousel and Reel ads that show destinations to travellers before peak seasons, with lead forms and click-to-WhatsApp." },
       { service: "social-media-marketing", heading: "Social media management for travel agencies", text: "Trip Reels, traveller stories and offer posts that keep your agency in mind until people are ready to book." },
-      { service: "video-editing", heading: "Video editing for travel brands", text: "Destination Reels and trip highlight films edited from your footage and travellers' clips." },
+      { service: "video-editing", heading: "Video editing for travel brands", text: "Destination Reels and full tour films edited from your footage and travellers' clips, like the Darjeeling and Shimla Manali films we edited for Sona Tour and Travels." },
       { service: "graphic-design", heading: "Banner and offer design for travel agencies", text: "Package posters, itinerary PDFs and seasonal offer banners for social media and WhatsApp." },
     ],
     faqs: [
@@ -161,7 +162,7 @@ const clientIndustries = [
     intro:
       "Digital marketing for retail stores means bringing more people through the door and into your online catalogue: appearing on Google Maps when they search nearby, showing new collections on Instagram and WhatsApp, and running ads that turn festive demand into visits and orders. SO Digital does this for retail, jewellery, saree and boutique businesses in Kolkata.",
     caseStudy: "biswas-retail-group",
-    moreCaseStudies: ["sui-dhaga", "kashmiri-assamese-jewellery"],
+    moreCaseStudies: ["sreedha", "sui-dhaga", "kashmiri-assamese-jewellery"],
     proof: ["Cost per lead cut by 40% with Google Ads", "Lead volume doubled", "Video and social reached a younger audience"],
     challenges: [
       "Most sales still happen in store, so online marketing has to drive footfall, calls and WhatsApp orders, not just likes.",
@@ -191,8 +192,8 @@ const clientIndustries = [
       { service: "google-business-profile", heading: "Google My Business for shops and showrooms", text: "Complete profiles for every outlet with photos, products, posts and reviews, so you show up on Google Maps." },
       { service: "product-photography", heading: "Product photography for jewellery, sarees and fashion", text: "Catalogue, close-up and model shots for your website, WhatsApp catalogue and Instagram." },
       { service: "social-media-marketing", heading: "Social media account handling for retail stores", text: "New-arrival posts, styling Reels and festive content, plus replies to every DM, so enquiries turn into store visits and orders." },
-      { service: "graphic-design", heading: "Festive banner and creative design for retailers", text: "Durga Puja, Poila Baisakh, Dhanteras and sale creatives for social media, ads, in-store displays and print." },
-      { service: "video-editing", heading: "Video editing for fashion and retail brands", text: "Try-on Reels, collection films and offer videos edited for Instagram and ads." },
+      { service: "graphic-design", heading: "Festive banner and creative design for retailers", text: "Durga Puja, Poila Baisakh, Dhanteras and sale creatives for social media, ads, in-store displays and print, like the Christmas and New Year banners we made for Sreedha." },
+      { service: "video-editing", heading: "Video editing for fashion and retail brands", text: "Try-on Reels, collection films and offer videos edited for Instagram and ads, like our two Bengali saree reels for Sreedha in Dum Dum Park." },
     ],
     faqs: [
       {

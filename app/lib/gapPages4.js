@@ -36,7 +36,7 @@ export const gapPages4 = [
   // ───────────── Local: Howrah ─────────────
   {
     slug: "digital-marketing-agency-howrah",
-    updated: "2026-12-27",
+    updated: "2027-01-02",
     name: "Howrah",
     eyebrow: "Howrah, Shibpur, Bally and Liluah",
     areaId: "howrah",
@@ -90,6 +90,18 @@ export const gapPages4 = [
         links: [
           { href: "/services/whatsapp-marketing", label: "WhatsApp marketing" },
           { href: "/services/product-photography", label: "Product photography" },
+        ],
+      },
+      {
+        id: "howrah-client",
+        h2: "Work for a Howrah business: Sona Tour and Travels",
+        paras: [
+          "Sona Tour and Travels runs tours from Ramrajatala, Howrah. We edit its travel films, including a 20-minute Darjeeling tour and a 14-minute Shimla and Manali tour, so people can see the trip before they book it.",
+        ],
+        cases: ["sona-tour-and-travels"],
+        links: [
+          { href: "/services/video-editing", label: "Video editing" },
+          { href: "/industries/travel-agencies", label: "Marketing for travel agencies" },
         ],
       },
       {

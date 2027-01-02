@@ -483,8 +483,9 @@ export const gapPages5 = [
         id: "designs",
         h2: "Banners we've designed for clients",
         paras: ["Tap a design to see it larger. All of these were made for real businesses."],
-        gallery: designs("high-bills-show-them-the-door", "one-tea-endless-creations", "educate-your-child-admissions", "power-cut-keep-life-on", "natures-blue-elixir", "cross-the-bridge", "grid-vs-solar", "independence-day"),
+        gallery: designs("christmas-saree-gift-post", "new-year-2027-post", "high-bills-show-them-the-door", "one-tea-endless-creations", "educate-your-child-admissions", "power-cut-keep-life-on", "natures-blue-elixir", "cross-the-bridge", "grid-vs-solar", "independence-day"),
         links: [
+          { href: "/works/sreedha", label: "Sreedha" },
           { href: "/works/sc-solar", label: "SC Solar" },
           { href: "/works/blue-gen", label: "Blue Gen" },
           { href: "/works/sougato-edutorial", label: "Sougata Sir's Edutorial" },
