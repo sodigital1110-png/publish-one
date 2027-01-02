@@ -1,7 +1,7 @@
 import Link from "next/link";
 import "./works.css";
 import { WorksPageSection } from "./WorksPageSection";
-import { caseStudies } from "../lib/caseStudies";
+import { publicCaseStudies } from "../lib/caseStudies";
 import { absoluteUrl } from "../lib/site";
 import { pageMetadata, JsonLd, graph, breadcrumbSchema, ORG_ID } from "../lib/seo";
 import styles from "../components/content.module.css";
@@ -31,7 +31,7 @@ const Works = () => {
             about: { "@id": ORG_ID },
             mainEntity: {
               "@type": "ItemList",
-              itemListElement: caseStudies.map((c, i) => ({
+              itemListElement: publicCaseStudies.map((c, i) => ({
                 "@type": "ListItem",
                 position: i + 1,
                 name: c.title,
@@ -45,7 +45,7 @@ const Works = () => {
           ])
         )}
       />
-      <WorksPageSection caseStudies={caseStudies}>
+      <WorksPageSection caseStudies={publicCaseStudies}>
         <section className={styles.container} style={{ paddingTop: 40 }} aria-labelledby="reels-title">
           <p className={styles.eyebrow}>Reels &amp; video</p>
           <h2 id="reels-title" className={styles.h2}>Reels, shoots and edits for Kolkata brands</h2>

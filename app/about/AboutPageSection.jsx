@@ -141,14 +141,14 @@ export const AboutPageSection = () => {
                     <div className="about-sticky-item-left">
                         <div className="about-sticky-item-left-textbox">
                             <h2 className="headline white" >Videography &amp; <br /> Event Shoots</h2>
-                            <p className="description about-sticky-item-left-textbox-description grey" >Factory films, expo coverage, founder interviews and reels, shot and edited in-house. We have filmed at IndusFood 2026 and BIB Expo for Fortune, inside SC Solar&apos;s factory, and teaching reels for Sougata Sir&apos;s Edutorial.</p>
+                            <p className="description about-sticky-item-left-textbox-description grey" >Factory films, expo coverage, founder interviews and reels, shot and edited in-house. We filmed inside SC Solar&apos;s factory, and edited founder reels for Carbonex and teaching reels for Sougata Sir&apos;s Edutorial.</p>
                             <Link href="/services/videography-reels-shoots" className="description white hover-text-white link-reset">Explore videography &amp; shoots →</Link>
                         </div>
                         <div className="headline white" style={{ fontWeight: "bold" }} aria-hidden="true" >(04)</div>
                     </div>
                     <div className="about-sticky-item-right">
                         <div className="about-sticky-item-right-imagebox">
-                            <img src="/images/work/featured/fortune-awl-mobile.webp" className="about-sticky-item-right-image" width={720} height={864} alt="Stills from SO Digital's expo shoots for Fortune (AWL Agri Business) at IndusFood 2026 and BIB Expo" loading="lazy" decoding="async" />
+                            <img src="/images/work/featured/sc-solar-mobile.webp" className="about-sticky-item-right-image" width={720} height={864} alt="SC Solar ad creatives and stills from the factory film SO Digital shot and edited" loading="lazy" decoding="async" />
                         </div>
                     </div>
                 </div>

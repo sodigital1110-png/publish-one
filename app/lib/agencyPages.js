@@ -152,7 +152,7 @@ const corePages = [
           rows: [
             ["Office", `${office}, ${site.address.region}`],
             ["Phone and WhatsApp", `${site.phoneDisplay}; we reply to every enquiry within 24 hours`],
-            ["Named clients", "Fortune (AWL Agri Business), SC Solar, Carbonex, Blue Gen, Sougata Sir's Edutorial, Biswas Retail Group, Waggish Travels and more, each with a case study"],
+            ["Named clients", "SC Solar, Carbonex, Blue Gen, Sougata Sir's Edutorial, Biswas Retail Group, Waggish Travels and more, each with a case study"],
             ["Results with numbers", "4.8x return on Meta Ads spend, 40% lower cost per lead on Google Ads, 65% more tour enquiries in a month, and a new website averaging position 5.1 on Google within weeks"],
             ["Prices", "Published starting prices, and itemised quotes within 24 hours for everything else"],
             ["Your data", "Access to your own Google Search Console and analytics, and a report every month"],
@@ -173,7 +173,7 @@ const corePages = [
       {
         id: "work",
         h2: "Case studies you can read",
-        cases: ["fortune-awl", "sc-solar", "carbonex", "kc-ghosh-associates"],
+        cases: ["sc-solar", "carbonex", "blue-gen", "kc-ghosh-associates"],
       },
     ],
     faqs: [
@@ -291,7 +291,7 @@ const corePages = [
       "B2B digital marketing in Kolkata for manufacturers, FMCG brands and consultancies: factory shoots, expo films, lead-generation ads, websites and branding.",
     h1: "B2B Digital Marketing Agency in Kolkata",
     lead:
-      "Selling to other businesses is different: fewer, bigger deals, longer decisions and buyers who check you out online before they ever call. SO Digital helps Kolkata manufacturers, FMCG brands and professional firms look credible and win enquiries, with B2B work for SC Solar, Fortune (AWL Agri Business) and K.C. Ghosh & Associates.",
+      "Selling to other businesses is different: fewer, bigger deals, longer decisions and buyers who check you out online before they ever call. SO Digital helps Kolkata manufacturers, FMCG brands and professional firms look credible and win enquiries, with B2B work for SC Solar and K.C. Ghosh & Associates.",
     sections: [
       {
         id: "b2b-different",
@@ -309,7 +309,7 @@ const corePages = [
         h2: "Our B2B marketing services",
         angles: [
           { heading: "Factory and on-location shoots", text: "Brand films and product reels shot at your factory or site, like our on-location shoot for SC Solar, a solar equipment manufacturer.", href: "/services/videography-reels-shoots", label: "Corporate video and reels shoots" },
-          { heading: "Expo and brand activation films", text: "Trade-show and activation videos edited for social media and sales teams, like our IndusFood 2026 and BIB Expo films for Fortune.", href: "/services/video-editing", label: "Video editing" },
+          { heading: "Expo and brand activation films", text: "Trade-show and activation videos edited for social media and sales teams.", href: "/services/video-editing", label: "Video editing" },
           { heading: "Lead generation campaigns", text: "Meta Ads and Google Ads aimed at business buyers, tracked to the enquiry, like the Meta Ads lead generation we handled for SC Solar.", href: "/services/lead-generation", label: "Lead generation" },
           { heading: "Websites and branding for firms", text: "A brand identity and a website that earn a buyer's trust, like the end-to-end branding and website for K.C. Ghosh & Associates.", href: "/services/web-development", label: "Website design and development" },
           { heading: "SEO and Google Business Profile", text: "So buyers who search for your product or service in Kolkata, or across India, find you before a competitor.", href: "/services/seo-geo-aeo", label: "SEO, GEO and AEO" },
@@ -318,7 +318,7 @@ const corePages = [
       {
         id: "b2b-work",
         h2: "B2B work for Kolkata brands",
-        cases: ["sc-solar", "fortune-awl", "kc-ghosh-associates"],
+        cases: ["sc-solar", "kc-ghosh-associates"],
       },
       {
         id: "b2b-industries",
@@ -340,7 +340,7 @@ const corePages = [
       },
       {
         q: "Can you make videos for trade shows and expos?",
-        a: "Yes. We have made expo and brand activation films for Fortune (AWL Agri Business) at IndusFood 2026 and BIB Expo, edited for social media.",
+        a: "Yes. We film expo stalls, product launches and brand activations, and edit them for social media.",
       },
       {
         q: "How do B2B companies get leads from digital marketing?",

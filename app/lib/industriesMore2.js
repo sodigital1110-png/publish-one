@@ -319,7 +319,7 @@ export const moreIndustries2 = [
         ],
         links: [
           { href: "/brochure-design-kolkata", label: "Brochure and catalogue design" },
-          { href: "/works/fortune-awl", label: "Our expo work for Fortune" },
+          { href: "/expo-event-video-shoot-kolkata", label: "Expo and event video shoots" },
         ],
       },
     ],
@@ -329,7 +329,6 @@ export const moreIndustries2 = [
       "Edited a brand film and product reels from the same footage",
       "Ran Meta Ads lead-generation campaigns to bring in enquiries",
     ],
-    moreCaseStudies: ["fortune-awl"],
     essentials: {
       title: "Manufacturer's marketing checklist",
       items: [

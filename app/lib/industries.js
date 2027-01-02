@@ -457,11 +457,11 @@ const clientIndustries = [
     h1: "Event Videos, Creatives and Marketing for FMCG and Food Brands",
     intro:
       "FMCG and food brands win on visibility: being seen at expos and activations, on shelves, in feeds and in ads, again and again. SO Digital produces expo and event videos, brand activation reels, product creatives and banners, and runs social media and ads for FMCG and food brands.",
-    image: "/images/work/fortune-hero.webp",
-    imageAlt: "Frames from SO Digital's expo and activation videos for Fortune",
-    caseStudy: "fortune-awl",
-    proof: ["Expo films from Fortune's stalls at IndusFood 2026 and BIB Expo", "A Fortune Rice Bran Health brand activation reel", "Product creatives, banners and a video ad for Blue Gen tea"],
-    moreCaseStudies: ["blue-gen", "tumyto"],
+    image: "/images/work/blue-gen-hero.webp",
+    imageAlt: "Blue Gen butterfly pea flower tea ad creatives designed by SO Digital",
+    caseStudy: "blue-gen",
+    proof: ["Product ad creatives, banners and social posts for Blue Gen tea", "A 10-second video ad and a presenter-led ad for Blue Gen", "The Tumyto tiffin and food delivery app"],
+    moreCaseStudies: ["tumyto"],
     challenges: [
       "Trade shows, expos and activations are expensive, and their impact disappears unless they're captured on video.",
       "Food has to look delicious on screen: lighting, styling and editing make or break it.",
@@ -486,7 +486,7 @@ const clientIndustries = [
       ],
     },
     serviceAngles: [
-      { service: "videography-reels-shoots", heading: "Event and expo videography for FMCG brands", text: "Stall films, live demo coverage and activation reels from trade shows and expos, like our videos from Fortune's stalls at IndusFood 2026 and BIB Expo." },
+      { service: "videography-reels-shoots", heading: "Event and expo videography for FMCG brands", text: "Stall films, live demo coverage and activation reels from trade shows and expos, ready to post while the event is still fresh." },
       { service: "video-editing", heading: "Video editing for food and FMCG brands", text: "Fast-turnaround edits of event footage, recipe clips and product videos, with titles, captions and footfall highlights, ready for social media and LinkedIn." },
       { service: "graphic-design", heading: "Ad creatives, banners and infographics for food brands", text: "Product ad creatives, campaign banners and benefit infographics, as we designed for the Blue Gen tea brand." },
       { service: "social-media-marketing", heading: "Social media management for FMCG brands", text: "Content calendars, Reels, recipe posts and community management that keep your brand visible every week." },
@@ -494,7 +494,7 @@ const clientIndustries = [
       { service: "seo-geo-aeo", heading: "SEO for food and FMCG brand websites", text: "Product and recipe pages, structured data and helpful content that rank on Google and get your products named in AI answers." },
     ],
     faqs: [
-      { q: "Do you cover expos and trade shows for FMCG brands?", a: "Yes. We produce stall films and activation reels from expos and trade shows. For Fortune, we produced videos from its stalls at IndusFood 2026 and BIB Expo and from a Fortune Rice Bran Health activation." },
+      { q: "Do you cover expos and trade shows for FMCG brands?", a: "Yes. We produce stall films and activation reels from expos and trade shows. We agree the shots, hours and turnaround with you before the event." },
       { q: "How quickly can you deliver event videos?", a: "Event highlight reels can be delivered soon after the event so you can post while it's still relevant. We agree turnaround times before the event." },
       { q: "Do you design ad creatives and banners for food brands?", a: "Yes. We design product ad creatives, campaign banners, infographics and social posts, like the full creative set we made for Blue Gen tea." },
     ],

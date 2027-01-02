@@ -2,10 +2,10 @@
 // as plain Markdown) from the same data the pages use, so they never go out of date.
 import { site, SITE_URL } from "./site";
 import { services } from "./services";
-import { caseStudies } from "./caseStudies";
+import { publicCaseStudies as caseStudies } from "./caseStudies";
 import { industries } from "./industries";
 import { agencyPages } from "./agencyPages";
-import { videos } from "./videos";
+import { publicVideos as videos } from "./videos";
 import { posts /*, AUTHOR */ } from "./posts";
 import { homeFaqs, contactFaqs, kolkataAreas } from "./faqs";
 import { CONTENT_UPDATED } from "./updated";

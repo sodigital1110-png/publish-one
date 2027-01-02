@@ -399,6 +399,7 @@ export const caseStudies = [
   },
   {
     slug: "fortune-awl",
+    videoPagesOnly: true, // owner's request, Jan 2027: shown only from the video service, shoot and watch pages
     client: "Fortune (AWL Agri Business)",
     industry: "FMCG & Food",
     title: "Fortune: Expo and Brand Activation Videos for an FMCG Brand",
@@ -458,5 +459,8 @@ export const caseStudies = [
     ],
   },
 ];
+
+// What the general pages (Works, other case studies, llms.txt) may list.
+export const publicCaseStudies = caseStudies.filter((c) => !c.videoPagesOnly);
 
 export const getCaseStudy = (slug) => caseStudies.find((c) => c.slug === slug);

@@ -4,7 +4,7 @@ import styles from "../../components/content.module.css";
 import { SectionFooter } from "../../Main/SectionFooter";
 import { Breadcrumbs } from "../../components/Breadcrumbs";
 import { ContactCta } from "../../components/ContactCta";
-import { caseStudies, getCaseStudy } from "../../lib/caseStudies";
+import { caseStudies, publicCaseStudies, getCaseStudy } from "../../lib/caseStudies";
 import { services } from "../../lib/services";
 import { absoluteUrl } from "../../lib/site";
 import { responsiveImage, imageSize } from "../../lib/images";
@@ -42,7 +42,7 @@ export default async function CaseStudyPage({ params }) {
     { name: cs.client, path },
   ];
   const usedServices = services.filter((s) => cs.services.includes(s.slug));
-  const others = caseStudies.filter((c) => c.slug !== cs.slug);
+  const others = publicCaseStudies.filter((c) => c.slug !== cs.slug);
   const reels = videosForCaseStudy(cs.slug);
   const protos = prototypesForCaseStudy(cs.slug);
   const creatives = creativesForCaseStudy(cs.slug).filter((c) => c.src !== cs.image);

@@ -33,14 +33,6 @@ export const projects = [
     href: "/works/blue-gen",
   },
   {
-    src: "/images/work/featured/fortune-awl.webp",
-    mobile: "/images/work/featured/fortune-awl-mobile.webp",
-    alt: "Stills from SO Digital's expo shoots for Fortune (AWL Agri Business) at IndusFood 2026 and BIB Expo",
-    label: "Fortune (AWL Agri Business)",
-    desc: "Expo shoots & event films",
-    href: "/works/fortune-awl",
-  },
-  {
     src: "/images/work/featured/sc-solar.webp",
     mobile: "/images/work/featured/sc-solar-mobile.webp",
     alt: "SC Solar ad creatives and stills from the factory brand film SO Digital shot and edited",

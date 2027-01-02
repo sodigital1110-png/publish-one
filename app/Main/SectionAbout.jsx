@@ -20,8 +20,8 @@ export const SectionAbout = () => (
         Ballygunge and Howrah. We also work with brands across India online. One team builds your website and apps, runs
         your SEO, GEO and AEO, Meta Ads, Google Ads and Google Business Profile, and handles social media, video editing,
         shoots, UI/UX, branding and graphic design. Our clients include e-commerce, education, solar, automobile, FMCG,
-        fashion, travel and professional-services brands, such as Fortune (AWL Agri Business), SC Solar, Carbonex and Blue
-        Gen. Recent results: a consistent 4.8x return on Meta Ads spend for{" "}
+        fashion, travel and professional-services brands, such as SC Solar, Carbonex, Blue Gen and
+        Tumyto. Recent results: a consistent 4.8x return on Meta Ads spend for{" "}
         <Link href="/works/sougato-edutorial" className="so-about-block-link">Sougata Sir&apos;s Edutorial</Link>, a 40% lower cost per
         lead for <Link href="/works/biswas-retail-group" className="so-about-block-link">Biswas Retail Group</Link>, and a
         full brand identity and travel website for{" "}

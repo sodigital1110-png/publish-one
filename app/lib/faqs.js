@@ -34,7 +34,7 @@ export const homeFaqs = [
   },
   {
     q: "Do you do B2B marketing for manufacturers and companies?",
-    a: "Yes. Besides shops and consumer brands we work with B2B companies: for SC Solar, a solar inverter manufacturer, we filmed at the factory, edited a brand film and product reels and ran Meta Ads lead generation, and we produced expo and trade-show films for Fortune (AWL Agri Business). B2B campaigns are measured on qualified leads and enquiries, not likes.",
+    a: "Yes. Besides shops and consumer brands we work with B2B companies: for SC Solar, a solar inverter manufacturer, we filmed at the factory, edited a brand film and product reels and ran Meta Ads lead generation. We also film expos and trade shows. B2B campaigns are measured on qualified leads and enquiries, not likes.",
   },
   {
     q: "Do you work with small businesses in Kolkata?",
