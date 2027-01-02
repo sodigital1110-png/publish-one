@@ -390,7 +390,7 @@ export const caseStudies = [
       "Kept the Sona logo and booking number on screen, so a viewer can call while the trip is still on their mind.",
     ],
     episodesTitle: "Watch Sona's travel videos",
-    episodes: [{ title: "Sona Group Of India on YouTube", href: "https://www.youtube.com/@SonaGroupOfIndia", note: "the client's own channel" }],
+    episodes: [{ title: "Sona Group Of India on YouTube", href: "https://www.youtube.com/@SonaGroupOfIndia", note: "the client's own channel. The new Darjeeling and Shimla Manali films are coming soon" }],
   },
   {
     slug: "tumyto",
